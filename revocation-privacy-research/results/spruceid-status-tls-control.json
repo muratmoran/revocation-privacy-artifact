@@ -1,0 +1,54 @@
+{
+  "claimBoundary": "This admits an experiment-only root-CA construction seam for later TLS collection. It is not a privacy, deployment, cache, or cross-stack result.",
+  "classification": "single-stack-infrastructure-admission-control-not-research-evidence",
+  "implementation": "spruceid-ssi",
+  "observedAt": "2026-12-01T20:46:28Z",
+  "originMetadataContamination": false,
+  "providerConstructionEquivalence": {
+    "comparison": "native plaintext versus root-CA seam plaintext",
+    "decisionFieldsIdentical": [
+      "decision",
+      "raw_status",
+      "status_index",
+      "status_list_url",
+      "expected_status_list_url",
+      "provider_result"
+    ],
+    "responseBytesIdentical": true,
+    "result": "pass",
+    "signedCredentialBytesIdentical": true,
+    "statusGetsPerExecution": 1
+  },
+  "result": "pass",
+  "schema": "vc-unlinkability.spruceid-tls-root-ca-equivalence/v1",
+  "sourceHashes": {
+    "cargoLock": "31729b8629e8cd4d4fc1df993da2d87fca4e51523174265959e726eabd8693f9",
+    "cargoToml": "f65457928710dc4c1fb9fbcade971bbfc237769e97eca3593f89178f94da1bc7",
+    "checker": "862c769ae6445db1ede9fb2a05a5c1b3813ca5dc5a994303c8fe57f0aa1b8d6e",
+    "runner": "229c4953235aaba12d9961f662198a35a055ef0d9d5be6e92aa1335b7aaa39c7",
+    "verifier": "2013ea5ee12a1aee549ad96cbdb9f80fc4ca81808a5ab05e003463352ac3a29c",
+    "verifyWrapper": "c505edf76a58f937c9686fcde543aa39b635fe16c4ff3b63170f4ab6854a258e"
+  },
+  "transportEquivalence": {
+    "cacheMode": "uncached in both cells",
+    "comparison": "root-CA seam plaintext versus root-CA seam TLS",
+    "differenceReason": "the signed status-list URL necessarily changes scheme and port",
+    "responseMediaType": "application/vc+ld+json",
+    "result": "pass",
+    "semanticFieldsIdentical": [
+      "decision",
+      "raw_status",
+      "status_index",
+      "provider_result"
+    ],
+    "signedCredentialBytesIdentical": false,
+    "statusGetsPerExecution": 1
+  },
+  "upstreamRevision": "89630368438c81b55335362b21621d3aadd48d93",
+  "validationControls": {
+    "certificateVerificationDisabled": false,
+    "hostnameMismatchRejectedBeforeStatusGet": true,
+    "hostnameVerificationDisabled": false,
+    "wrongRootRejectedBeforeStatusGet": true
+  }
+}

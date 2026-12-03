@@ -1,0 +1,683 @@
+{
+  "claim_boundary": "Signed matched controlled pilots on pinned SpruceID library composition and Procivis integration-server paths, private-CA localhost TLS, one or more declared seeds, and a previously frozen EDC-derived continuous rule. This is not a deployed-network or product-default population estimate.",
+  "classification": "signed-controlled-cross-stack-pilot-result",
+  "localisation_rule": {
+    "evaluation_match_tolerance_ms": 350.0,
+    "maximum_interpacket_cluster_gap_ms": 200.0,
+    "origin_endpoint_known_to_observer": true,
+    "server_to_client_byte_threshold": 975.5,
+    "source": "EDC held-out and blind-impaired calibration frozen before cross-stack collection",
+    "trial_windows_available_to_localiser": false
+  },
+  "observer_input": "continuous packet transcripts without trial windows or ground-truth labels",
+  "payload_decryption_performed": false,
+  "pooled": {
+    "procivis": {
+      "fetch_exposure_rate": 0.08333333333333333,
+      "fetch_exposure_wilson_95": [
+        0.02874861133599338,
+        0.2182669124927263
+      ],
+      "fetch_localisation_precision": 1.0,
+      "fetch_localisation_recall": 1.0,
+      "fetch_matches": 3,
+      "fetches": 3,
+      "predicted_events": 3,
+      "presentation_localisation_precision": 1.0,
+      "presentation_localisation_recall": 0.08333333333333333,
+      "presentation_matches": 3,
+      "presentations": 36,
+      "revocation_correctness_rate": 0.0,
+      "revocation_correctness_wilson_95": [
+        2.7755575615628914e-17,
+        0.24249400665524085
+      ],
+      "revoked": 12,
+      "revoked_correct": 0
+    },
+    "spruceid": {
+      "fetch_exposure_rate": 1.0,
+      "fetch_exposure_wilson_95": [
+        0.9035813714055363,
+        1.0
+      ],
+      "fetch_localisation_precision": 1.0,
+      "fetch_localisation_recall": 1.0,
+      "fetch_matches": 36,
+      "fetches": 36,
+      "predicted_events": 36,
+      "presentation_localisation_precision": 0.9444444444444444,
+      "presentation_localisation_recall": 0.9444444444444444,
+      "presentation_matches": 34,
+      "presentations": 36,
+      "revocation_correctness_rate": 1.0,
+      "revocation_correctness_wilson_95": [
+        0.7575059933447592,
+        1.0
+      ],
+      "revoked": 12,
+      "revoked_correct": 12
+    }
+  },
+  "runs": [
+    {
+      "actual_status_fetches": 12,
+      "fetch_exposure_rate": 1.0,
+      "fetch_exposure_wilson_95": [
+        0.7575059933447592,
+        1.0
+      ],
+      "fetch_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 12,
+        "mean_absolute_error_ms": 2.5151570638020835,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 12,
+        "recall": 1.0
+      },
+      "id": "matched-a-spruceid-direct",
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 44051,
+          "path": "experiments/evidence/cross-stack-pilot/spruceid-direct/analysis.json",
+          "sha256": "a46e20ab6ab4d54173350087f2437eef9fbc09899c697ee94f08443e67204b66"
+        },
+        "capture": {
+          "bytes": 1362,
+          "path": "experiments/evidence/cross-stack-pilot/spruceid-direct/capture.json",
+          "sha256": "acba1923871576ef41c61e3388761fc131ba672a22ebb1718cb706be8dc184b6"
+        },
+        "origin": {
+          "bytes": 8388,
+          "path": "experiments/evidence/cross-stack-pilot/spruceid-direct/origin.jsonl",
+          "sha256": "4df5248734d081e7cd3443011d0aa19d313296c09b6f64409df41a8574d7a067"
+        },
+        "transcript": {
+          "bytes": 46176,
+          "path": "experiments/evidence/cross-stack-pilot/spruceid-direct/packets.txt",
+          "sha256": "3cb9ca8bae6a481d282f1d32e5ed4b41724e7b998e396d7e685471956f450884"
+        }
+      },
+      "policy": "direct",
+      "predicted_events": [
+        {
+          "completed_timestamp": 1783888987.564248,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783888987.55931
+        },
+        {
+          "completed_timestamp": 1783888994.088891,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783888994.085294
+        },
+        {
+          "completed_timestamp": 1783889001.473942,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783889001.470547
+        },
+        {
+          "completed_timestamp": 1783889011.373788,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783889011.370166
+        },
+        {
+          "completed_timestamp": 1783889022.405114,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889022.401552
+        },
+        {
+          "completed_timestamp": 1783889027.119083,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889027.115632
+        },
+        {
+          "completed_timestamp": 1783889037.771722,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889037.76838
+        },
+        {
+          "completed_timestamp": 1783889041.990584,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889041.987292
+        },
+        {
+          "completed_timestamp": 1783889055.256462,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889055.253228
+        },
+        {
+          "completed_timestamp": 1783889060.420675,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889060.417448
+        },
+        {
+          "completed_timestamp": 1783889070.416978,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889070.413718
+        },
+        {
+          "completed_timestamp": 1783889075.814484,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783889075.811126
+        }
+      ],
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 1,
+        "matched_events": 11,
+        "mean_absolute_error_ms": 122.7708946574818,
+        "missed_events": 1,
+        "precision": 0.9166666666666666,
+        "predicted_events": 12,
+        "recall": 0.9166666666666666
+      },
+      "revocation_correctness_rate": 1.0,
+      "revocation_correctness_wilson_95": [
+        0.5101091635454027,
+        1.0
+      ],
+      "revoked_decisions_correct": 4,
+      "revoked_presentations": 4,
+      "status_presentations": 12
+    },
+    {
+      "actual_status_fetches": 1,
+      "fetch_exposure_rate": 0.08333333333333333,
+      "fetch_exposure_wilson_95": [
+        0.014865094404917095,
+        0.35387991114111694
+      ],
+      "fetch_localisation": {
+        "actual_events": 1,
+        "false_events": 0,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 6.2408447265625,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 1,
+        "recall": 1.0
+      },
+      "id": "matched-a-procivis-native-cache",
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 34484,
+          "path": "experiments/evidence/cross-stack-pilot/procivis-native-cache/analysis.json",
+          "sha256": "e3ac348eae9ae49c09393c842ffd326ae6e527869a10a017c4c09a4d8bc9f340"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/cross-stack-pilot/procivis-native-cache/capture.json",
+          "sha256": "2074beb63838686d0ca710afc9b9b68031d650ce8019803da6513e1c84a33787"
+        },
+        "origin": {
+          "bytes": 692,
+          "path": "experiments/evidence/cross-stack-pilot/procivis-native-cache/origin.jsonl",
+          "sha256": "85def3eb86993ee8c3c16b26b897fa0bc367cfd7640fa2b4f3e90758f1ddc753"
+        },
+        "transcript": {
+          "bytes": 5155,
+          "path": "experiments/evidence/cross-stack-pilot/procivis-native-cache/packets.txt",
+          "sha256": "2b7b25800833a85d8c64b8905d62acac5bdda76a94352375ce5942feb74aa1b9"
+        }
+      },
+      "policy": "native_cache",
+      "predicted_events": [
+        {
+          "completed_timestamp": 1783889635.570471,
+          "payload_packets": 5,
+          "server_to_client_encrypted_payload_bytes": 4011,
+          "timestamp": 1783889635.564222
+        }
+      ],
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 66.36309623718262,
+        "missed_events": 11,
+        "precision": 1.0,
+        "predicted_events": 1,
+        "recall": 0.08333333333333333
+      },
+      "revocation_correctness_rate": 0.0,
+      "revocation_correctness_wilson_95": [
+        0.0,
+        0.4898908364545973
+      ],
+      "revoked_decisions_correct": 0,
+      "revoked_presentations": 4,
+      "status_presentations": 12
+    },
+    {
+      "actual_status_fetches": 12,
+      "fetch_exposure_rate": 1.0,
+      "fetch_exposure_wilson_95": [
+        0.7575059933447592,
+        1.0
+      ],
+      "fetch_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 12,
+        "mean_absolute_error_ms": 2.4913549423217773,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 12,
+        "recall": 1.0
+      },
+      "id": "matched-b-spruceid-direct",
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 44044,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/spruceid-direct/analysis.json",
+          "sha256": "c6d676e483ec5ef7871665f1d3de4bba275dbe659f404c3cd8c0b4a931488b16"
+        },
+        "capture": {
+          "bytes": 1362,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/spruceid-direct/capture.json",
+          "sha256": "820272b0e1a4165b7a49fce215be2bba5d48e4cb0744c0aa9e71ae0c9d623991"
+        },
+        "origin": {
+          "bytes": 8387,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/spruceid-direct/origin.jsonl",
+          "sha256": "0f57617e56005fc7a8d35eace2941a94c4f8a4c4a33d1269f65936e11138341d"
+        },
+        "transcript": {
+          "bytes": 46508,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/spruceid-direct/packets.txt",
+          "sha256": "07fcc1279dfecfec122551687a04360637c1a41852850cde8a4b0f478b65c661"
+        }
+      },
+      "policy": "direct",
+      "predicted_events": [
+        {
+          "completed_timestamp": 1783889994.665113,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783889994.65966
+        },
+        {
+          "completed_timestamp": 1783890001.728424,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890001.724498
+        },
+        {
+          "completed_timestamp": 1783890009.695285,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890009.691988
+        },
+        {
+          "completed_timestamp": 1783890019.257552,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890019.2543
+        },
+        {
+          "completed_timestamp": 1783890029.331412,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890029.328107
+        },
+        {
+          "completed_timestamp": 1783890039.386286,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890039.382855
+        },
+        {
+          "completed_timestamp": 1783890042.240318,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890042.237134
+        },
+        {
+          "completed_timestamp": 1783890054.631177,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890054.627874
+        },
+        {
+          "completed_timestamp": 1783890062.350474,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890062.347266
+        },
+        {
+          "completed_timestamp": 1783890072.597998,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890072.594741
+        },
+        {
+          "completed_timestamp": 1783890078.095059,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890078.091842
+        },
+        {
+          "completed_timestamp": 1783890082.503669,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890082.500494
+        }
+      ],
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 1,
+        "matched_events": 11,
+        "mean_absolute_error_ms": 117.56095019253817,
+        "missed_events": 1,
+        "precision": 0.9166666666666666,
+        "predicted_events": 12,
+        "recall": 0.9166666666666666
+      },
+      "revocation_correctness_rate": 1.0,
+      "revocation_correctness_wilson_95": [
+        0.5101091635454027,
+        1.0
+      ],
+      "revoked_decisions_correct": 4,
+      "revoked_presentations": 4,
+      "status_presentations": 12
+    },
+    {
+      "actual_status_fetches": 1,
+      "fetch_exposure_rate": 0.08333333333333333,
+      "fetch_exposure_wilson_95": [
+        0.014865094404917095,
+        0.35387991114111694
+      ],
+      "fetch_localisation": {
+        "actual_events": 1,
+        "false_events": 0,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 5.481958389282227,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 1,
+        "recall": 1.0
+      },
+      "id": "matched-b-procivis-native-cache",
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 34487,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/procivis-native-cache/analysis.json",
+          "sha256": "caf9f862a033eaad818d943b8ea6057f50534c3b99fde112cde10c312233b3d9"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/procivis-native-cache/capture.json",
+          "sha256": "f18aaa7fb0cd4dac5df629b5d0e8836274ea3c3abbe3c7e2f3fa44ed6fc56f1e"
+        },
+        "origin": {
+          "bytes": 692,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/procivis-native-cache/origin.jsonl",
+          "sha256": "05dd37939b48e8766bc323795f8426a111df2bcf0690a7e324a9a7192570ab7a"
+        },
+        "transcript": {
+          "bytes": 5301,
+          "path": "experiments/evidence/cross-stack-pilot/replication-b/procivis-native-cache/packets.txt",
+          "sha256": "831ca240922fa89dcb46ed126d2ed525553a8d859eef02dece3434591c53b7ca"
+        }
+      },
+      "policy": "native_cache",
+      "predicted_events": [
+        {
+          "completed_timestamp": 1783890176.1993,
+          "payload_packets": 5,
+          "server_to_client_encrypted_payload_bytes": 4011,
+          "timestamp": 1783890176.193801
+        }
+      ],
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 54.762840270996094,
+        "missed_events": 11,
+        "precision": 1.0,
+        "predicted_events": 1,
+        "recall": 0.08333333333333333
+      },
+      "revocation_correctness_rate": 0.0,
+      "revocation_correctness_wilson_95": [
+        0.0,
+        0.4898908364545973
+      ],
+      "revoked_decisions_correct": 0,
+      "revoked_presentations": 4,
+      "status_presentations": 12
+    },
+    {
+      "actual_status_fetches": 12,
+      "fetch_exposure_rate": 1.0,
+      "fetch_exposure_wilson_95": [
+        0.7575059933447592,
+        1.0
+      ],
+      "fetch_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 12,
+        "mean_absolute_error_ms": 2.3855368296305337,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 12,
+        "recall": 1.0
+      },
+      "id": "matched-c-spruceid-direct",
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 44048,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/spruceid-direct/analysis.json",
+          "sha256": "6467ae1d1e2c4942d46ce9e4389e7a22fc4dd1473bf255def09b95774cb34340"
+        },
+        "capture": {
+          "bytes": 1362,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/spruceid-direct/capture.json",
+          "sha256": "1abf35007ad7e1d86ca1c92e416791a06d5eb8c90660bb43b9bd018f926adce3"
+        },
+        "origin": {
+          "bytes": 8387,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/spruceid-direct/origin.jsonl",
+          "sha256": "20128bb344ffac75283e901623ee52a2ef059fd76fd3f0ccd70ecffe03480e10"
+        },
+        "transcript": {
+          "bytes": 46624,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/spruceid-direct/packets.txt",
+          "sha256": "91cc1c0d4fa37a124b642e94d006d3a9bcfc9700e29e817d40bd4569861c4544"
+        }
+      },
+      "policy": "direct",
+      "predicted_events": [
+        {
+          "completed_timestamp": 1783890288.57153,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890288.567777
+        },
+        {
+          "completed_timestamp": 1783890295.745326,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890295.741906
+        },
+        {
+          "completed_timestamp": 1783890303.659507,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890303.656297
+        },
+        {
+          "completed_timestamp": 1783890308.183072,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3672,
+          "timestamp": 1783890308.179769
+        },
+        {
+          "completed_timestamp": 1783890321.436418,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890321.433173
+        },
+        {
+          "completed_timestamp": 1783890323.52929,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890323.526127
+        },
+        {
+          "completed_timestamp": 1783890336.16104,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890336.157811
+        },
+        {
+          "completed_timestamp": 1783890341.727707,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890341.724468
+        },
+        {
+          "completed_timestamp": 1783890354.243683,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890354.240509
+        },
+        {
+          "completed_timestamp": 1783890359.365007,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890359.3612
+        },
+        {
+          "completed_timestamp": 1783890367.471903,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890367.468676
+        },
+        {
+          "completed_timestamp": 1783890371.946435,
+          "payload_packets": 6,
+          "server_to_client_encrypted_payload_bytes": 3676,
+          "timestamp": 1783890371.943158
+        }
+      ],
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 12,
+        "mean_absolute_error_ms": 119.63615814844768,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 12,
+        "recall": 1.0
+      },
+      "revocation_correctness_rate": 1.0,
+      "revocation_correctness_wilson_95": [
+        0.5101091635454027,
+        1.0
+      ],
+      "revoked_decisions_correct": 4,
+      "revoked_presentations": 4,
+      "status_presentations": 12
+    },
+    {
+      "actual_status_fetches": 1,
+      "fetch_exposure_rate": 0.08333333333333333,
+      "fetch_exposure_wilson_95": [
+        0.014865094404917095,
+        0.35387991114111694
+      ],
+      "fetch_localisation": {
+        "actual_events": 1,
+        "false_events": 0,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 5.506992340087891,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 1,
+        "recall": 1.0
+      },
+      "id": "matched-c-procivis-native-cache",
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 34491,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/procivis-native-cache/analysis.json",
+          "sha256": "6a27e4cb464c1daa61d350053f26dcfe0585398b1cd880c634e25f658128724f"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/procivis-native-cache/capture.json",
+          "sha256": "b7e650bbd08e9f97ede3539b365397d0b772ea4ab03501ecc03a4bb452357952"
+        },
+        "origin": {
+          "bytes": 692,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/procivis-native-cache/origin.jsonl",
+          "sha256": "0405eeab2c553c98a299ca516a5a1c1a66759cb8bac909c007439227a4a31a0f"
+        },
+        "transcript": {
+          "bytes": 4894,
+          "path": "experiments/evidence/cross-stack-pilot/replication-c/procivis-native-cache/packets.txt",
+          "sha256": "bf9a924a0efd30ef1eb82e881cd1a4fb1aa534fa789b4d26865f7ccc356de954"
+        }
+      },
+      "policy": "native_cache",
+      "predicted_events": [
+        {
+          "completed_timestamp": 1783890467.44961,
+          "payload_packets": 5,
+          "server_to_client_encrypted_payload_bytes": 4011,
+          "timestamp": 1783890467.444076
+        }
+      ],
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 0,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 57.919979095458984,
+        "missed_events": 11,
+        "precision": 1.0,
+        "predicted_events": 1,
+        "recall": 0.08333333333333333
+      },
+      "revocation_correctness_rate": 0.0,
+      "revocation_correctness_wilson_95": [
+        0.0,
+        0.4898908364545973
+      ],
+      "revoked_decisions_correct": 0,
+      "revoked_presentations": 4,
+      "status_presentations": 12
+    }
+  ],
+  "schema": "vc-unlinkability.cross-stack-privacy-freshness-pilot/v1",
+  "source_sha256": "dd1490a12bc59be176a0cfec626bae722e0496c52c7c62a6c57f3d218febf078",
+  "study_manifest": {
+    "bytes": 2504,
+    "path": "experiments/evidence/cross-stack-pilot/study-manifest.json",
+    "sha256": "08d3fe30004de6240ee0d772da305c673874920cc41cb939212972429dbcf091"
+  }
+}

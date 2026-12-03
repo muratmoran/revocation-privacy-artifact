@@ -1,0 +1,40 @@
+{
+  "analysis": {
+    "bytes": 59069,
+    "path": "analysis.json",
+    "sha256": "59b84c89ec3137b73342d7363bfb441bf64984816f2a6103d9d2a3bff75175c3"
+  },
+  "captured_packet_count": 488,
+  "classification": "signed-randomized-controlled-pilot-capture",
+  "created_at": "2026-07-13T09:44:07.620169+00:00",
+  "ground_truth_available_to_packet_observer": false,
+  "implementation": "spruceid",
+  "origin_view": {
+    "bytes": 14980,
+    "path": "origin.jsonl",
+    "sha256": "4c120c7f51d450f530df72937c3cad2a8d556aad750dd74733383daf2f4a8f2c"
+  },
+  "packet_transcript": {
+    "bytes": 76592,
+    "path": "packets.txt",
+    "sha256": "801133d1d7a8a91b239d20b8d8d93c1a5cc4e531da2a0d82be55eae5696882ac"
+  },
+  "payload_decryption_performed": false,
+  "pcap": {
+    "bytes": 124292,
+    "path": "spruceid-scheduled-t5.pcap",
+    "sha256": "8de60b6676f5367b8b3ffac26311f24e61b2ebdcffc0c2b1d589dfa02fd97950"
+  },
+  "schema": "vc-unlinkability.cross-stack-pilot-capture/v1",
+  "signed_plan_manifest": {
+    "bytes": 2335,
+    "path": "manifest.json",
+    "sha256": "358acea459f8811f3f574698052baa7569a96a4be3eac838ef78f07cb72a0ef1"
+  },
+  "source_sha256": "30195e3d3f415f0c6e7565dc9e7d6a185714517bb98e851b97c4949a0a1b5c4b",
+  "tls_only_view": {
+    "bytes": 72522,
+    "path": "tls-view.jsonl",
+    "sha256": "f20a1ff47a9c6f07a41edbea6440516ae7cb3b8da6108ba5436711a957102486"
+  }
+}

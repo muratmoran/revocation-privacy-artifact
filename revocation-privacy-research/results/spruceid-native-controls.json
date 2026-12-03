@@ -1,0 +1,41 @@
+{
+  "classification": "native_component_admission_controls",
+  "date": "2026-12-02",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93",
+  "toolchain": {
+    "rustc": "1.89.0",
+    "cargo": "1.89.0",
+    "target": "aarch64-apple-darwin"
+  },
+  "cargo_test_profile": "unoptimized",
+  "test_source_sha256": "23d20512d5909e1f83f4e5fa3d4aeadf0abbcc718dbfb4064c9a659410cd589e",
+  "adapter_lock_sha256": "31729b8629e8cd4d4fc1df993da2d87fca4e51523174265959e726eabd8693f9",
+  "tests": {
+    "bitstring_decoder_preserves_explicit_ttl_and_supplies_default": "ok",
+    "cached_provider_reuses_fresh_list_and_applies_verifier_cap": "ok",
+    "signed_lifetime_controls_uncapped_cache_refresh": "ok",
+    "stock_resolver_reads_a_loopback_did_document": "ok",
+    "stock_resolver_rejects_non_local_ipv4_literal": "ok",
+    "verifier_reads_lifetime_from_a_signed_status_list": "ok"
+  },
+  "scope": "Synthetic signed-list decoding and uncapped cache refresh with an in-memory source, verifier cap, and stock loopback HTTP DID resolver.",
+  "signed_uncapped_cache_control": {
+    "elapsed_wait_seconds": 2,
+    "signed_ttl_ms": [
+      1000,
+      30000
+    ],
+    "source_reads_initial": [
+      1,
+      1
+    ],
+    "source_reads_after_wait_without_lookup": [
+      1,
+      1
+    ],
+    "source_reads_after_next_lookup": [
+      2,
+      1
+    ]
+  }
+}

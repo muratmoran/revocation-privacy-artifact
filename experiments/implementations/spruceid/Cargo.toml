@@ -1,0 +1,41 @@
+[package]
+name = "spruceid-admission-adapter"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1.0.98"
+clap = { version = "4.5.40", features = ["derive"] }
+iref = "3.2.2"
+reqwest = { version = "0.13", default-features = false, features = ["rustls"] }
+serde_json = "1.0.140"
+ssi-claims-core = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93" }
+ssi-data-integrity = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93", features = ["w3c"] }
+ssi-dids = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93" }
+ssi-jwk = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93" }
+ssi-jws = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93", features = ["secp256r1"] }
+ssi-status = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93" }
+ssi-verification-methods = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93" }
+ssi-vc = { git = "https://github.com/spruceid/ssi.git", rev = "89630368438c81b55335362b21621d3aadd48d93" }
+tokio = { version = "1.46.1", features = ["macros", "rt", "time"] }
+
+[[bin]]
+name = "spruceid-admission-adapter"
+path = "src/main.rs"
+
+[[bin]]
+name = "spruceid-fixture-generator"
+path = "src/bin/generate_fixture.rs"
+
+[[bin]]
+name = "spruceid-status-list-generator"
+path = "src/bin/generate_status_list.rs"
+
+[[bin]]
+name = "spruceid-presentation-adapter"
+path = "src/bin/verify_presentation.rs"
+
+[[bin]]
+name = "spruceid-presentation-fixture-generator"
+path = "src/bin/generate_presentation.rs"

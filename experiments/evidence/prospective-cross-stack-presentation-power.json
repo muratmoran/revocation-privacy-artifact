@@ -1,0 +1,52 @@
+{
+  "claim_boundary": "This selects resources for a controlled-localhost prospective replication. It is not evidence of privacy, product defaults, packet-loss robustness, Internet/mobile behavior, global-observer protection, or general unlinkability.",
+  "classification": "fixed-reference-informed-prospective-replication-power-plan-not-result",
+  "family_decision": "intersection rule: EDC, SpruceID, and Procivis must each pass; no stack may be substituted or pooled to rescue a failure",
+  "fixed_reference_basis": {
+    "maximum_observed_stack_recall": 0.15,
+    "path": "experiments/evidence/cross-stack-presentation-robustness-result/summary.json",
+    "role": "planning input only; none of its runs enter the prospective result",
+    "sha256": "c15eb820386299e09ed492bbfa8bdbf0fff314f46cdb6ad388b46bb5d54895a1"
+  },
+  "monte_carlo": {
+    "master_seed": 20260715,
+    "numpy_version": "1.26.4",
+    "scenarios": {
+      "10": {
+        "false_declaration_probability_at_boundary_0_30": 0.041525,
+        "power_at_planning_recall_0_15": 0.75506
+      },
+      "12": {
+        "false_declaration_probability_at_boundary_0_30": 0.039775,
+        "power_at_planning_recall_0_15": 0.825005
+      },
+      "15": {
+        "false_declaration_probability_at_boundary_0_30": 0.039055,
+        "power_at_planning_recall_0_15": 0.90052
+      },
+      "8": {
+        "false_declaration_probability_at_boundary_0_30": 0.041865,
+        "power_at_planning_recall_0_15": 0.660635
+      }
+    },
+    "scipy_version": "1.13.1",
+    "simulations_per_cell": 200000
+  },
+  "planning_alternative_recall": 0.15,
+  "planning_model": {
+    "beta_binomial_intracluster_correlation": 0.1,
+    "independent_unit": "fresh signed schedule seed/run",
+    "limitation": "The beta-binomial model is a resource calculation informed by the prior fixed-reference result, not a guarantee of achieved power or deployment behavior.",
+    "status_presentations_per_run": 12
+  },
+  "planning_question": "Can a fresh independent-seed replication on every stack bound the recall of presentation inference from localised scheduled TLS events below 0.30?",
+  "primary_endpoint": "per-stack mean run-level status-presentation inference recall; success requires the upper endpoint of a two-sided run-clustered 95% Student-t interval to be below 0.30",
+  "replication_bound": 0.3,
+  "schema": "vc-unlinkability.prospective-cross-stack-presentation-power/v1",
+  "selected_independent_runs_per_stack": 12,
+  "selected_total_stack_runs": 36,
+  "selected_total_windows": 1296,
+  "selection_basis": "Twelve independent runs per stack exceed 0.80 simulated power at recall 0.15 and keep simulated declaration probability below 0.05 at the 0.30 boundary.",
+  "source_sha256": "e10ddb982bf60c01d37478d560d38613fd1348092bc1e695368e6a66b4d3e7b9",
+  "target_power_per_stack": 0.8
+}

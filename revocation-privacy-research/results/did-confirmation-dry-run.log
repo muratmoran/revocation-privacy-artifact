@@ -1,0 +1,26 @@
+
+running 1 test
+D5_EVIDENCE={"planned_runs":3,"seed":202612021,"study":"dry-run","type":"start"}
+D5_EVIDENCE={"policy":"direct","run":0,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":0,"origin_arrival_us":[28258,155866,656350,1034009,1287483,1539984,1789639,2037645,2159455,2416029,2786136,2907278],"policy":"direct","proof_completed_us":[34151,164440,662063,1043338,1297803,1549943,1800178,2048413,2169401,2425705,2794694,2913744],"proof_path_fetches":12,"refresh_start_us":[]},"run":0,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"cache","run":0,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":0,"origin_arrival_us":[36649,665236,1037935,1536633,1789886,2152436,2411759,2786920],"policy":"cache","proof_completed_us":[47296,170401,675189,1047393,1283476,1546622,1800212,2042643,2161911,2421763,2797134,2910848],"proof_path_fetches":8,"refresh_start_us":[]},"run":0,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"scheduled","run":0,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":1,"origin_arrival_us":[2573,253254,503851,753596,1003602,1254098,1501980,1752554,2002660,2253079,2503096,2752606],"policy":"scheduled","proof_completed_us":[41017,169394,672467,1049272,1299726,1536958,1799872,2035577,2157463,2420314,2794817,2912651],"proof_path_fetches":0,"refresh_start_us":[2046,252492,502761,752564,1002243,1252585,1501342,1751440,2002000,2252561,2502429,2751709]},"run":0,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"cache","run":1,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":0,"origin_arrival_us":[284758,536897,1035775,1663424,2034490,2412326],"policy":"cache","proof_completed_us":[291186,546848,666272,1046385,1160335,1292515,1673350,1793124,1917022,2043751,2423420,2670124],"proof_path_fetches":6,"refresh_start_us":[]},"run":1,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"scheduled","run":1,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":1,"origin_arrival_us":[126367,377260,627077,876795,1127531,1376696,1629071,1876919,2127068,2377170,2628791,2877897],"policy":"scheduled","proof_completed_us":[298607,544122,661831,1046510,1169181,1294041,1674340,1792341,1916879,2044631,2416047,2673747],"proof_path_fetches":0,"refresh_start_us":[125681,376697,626010,876006,1126652,1376048,1626464,1876178,2126251,2376565,2626218,2876547]},"run":1,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"direct","run":1,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":0,"origin_arrival_us":[283165,533401,664748,1038299,1159356,1284159,1659298,1784584,1907009,2031305,2412400,2664515],"policy":"direct","proof_completed_us":[292585,541775,674388,1047914,1168638,1293366,1669232,1793721,1915541,2040740,2422860,2674366],"proof_path_fetches":12,"refresh_start_us":[]},"run":1,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"cache","run":2,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":0,"origin_arrival_us":[25039,1041872,1413867,1914776,2419178,2786224],"policy":"cache","proof_completed_us":[30706,156418,1052419,1169727,1423682,1546724,1670645,1925360,2044699,2429247,2672609,2795648],"proof_path_fetches":6,"refresh_start_us":[]},"run":2,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"direct","run":2,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":0,"origin_arrival_us":[34791,158502,1037868,1158700,1411812,1535751,1659745,1914537,2037691,2414408,2665754,2784956],"policy":"direct","proof_completed_us":[43913,168874,1048050,1169207,1421988,1545401,1669145,1924411,2047446,2424505,2675362,2794186],"proof_path_fetches":12,"refresh_start_us":[]},"run":2,"type":"arm_complete"}
+D5_EVIDENCE={"policy":"scheduled","run":2,"type":"arm_start"}
+D5_EVIDENCE={"arm":{"bootstrap_gets":1,"origin_arrival_us":[251814,502395,751498,1003171,1252438,1501439,1751804,2000971,2252004,2501766,2752690,3002079],"policy":"scheduled","proof_completed_us":[48408,170574,1048611,1172005,1413872,1531352,1662988,1914610,2049770,2422895,2668636,2794172],"proof_path_fetches":0,"refresh_start_us":[250930,501337,750131,1001397,1251171,1500955,1751088,2000071,2250418,2501025,2751786,3001607]},"run":2,"type":"arm_complete"}
+D5_EVIDENCE={"runs":3,"type":"complete"}
+test did_wall_clock_pilot::did_confirmation::run_frozen_did_workload ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 28.73s
+

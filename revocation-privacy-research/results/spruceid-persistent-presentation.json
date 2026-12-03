@@ -1,0 +1,35 @@
+{
+  "control_source": "../controls/persistent_presentation_control.rs",
+  "control_source_sha256": "9d2523782e66fcfc591a58819c3dd6e52afc6cbfee7da79e88861efded3e289f",
+  "evidence_class": "exploratory fixture control",
+  "observations": [
+    {
+      "cumulative_source_reads": 1,
+      "fixture": "cold",
+      "status": 0
+    },
+    {
+      "cumulative_source_reads": 1,
+      "fixture": "no-status",
+      "status": null
+    },
+    {
+      "cumulative_source_reads": 1,
+      "fixture": "warm",
+      "status": 0
+    },
+    {
+      "cumulative_source_reads": 1,
+      "fixture": "revoked",
+      "status": 1
+    }
+  ],
+  "observed_date": "2026-12-02",
+  "resolver": "did:jwk",
+  "result": "pass",
+  "run_id": "spruceid-persistent-presentation-2026-12-02",
+  "rust_version": "1.89.0",
+  "transport": "offline, in-memory status source",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93",
+  "verifier_maximum_ttl_ms": null
+}

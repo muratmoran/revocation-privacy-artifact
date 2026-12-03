@@ -1,0 +1,585 @@
+{
+  "claim_boundary": "The causal refresh rule, all 36 independent schedules, sources, thresholds, and the three-stack intersection decision are signed before collection. This can support a clean controlled-localhost prospective replication. It is not an equivalence test, native-product result, packet-loss experiment, Internet/mobile estimate, global-observer guarantee, or general unlinkability claim.",
+  "classification": "signed-frozen-clean-prospective-causal-boundary-three-stack-replication-plans-not-results",
+  "generated_at": "2026-07-14T08:47:18.605758+00:00",
+  "index_public_key_sha256": "758831fdf4e535b722e0ea2296aee025b4a306ae21961fddf7029ce1370a9f72",
+  "new_signed_manifests": 36,
+  "plan_revision": 4,
+  "power_plan": {
+    "path": "experiments/evidence/prospective-cross-stack-presentation-power.json",
+    "sha256": "1da63a2ea1f061635c56d240cb542c39fdcf942af428a3ed989682b98154e6fc"
+  },
+  "predeclared_analysis": {
+    "acquisition_failure_handling": "retain and report every failed pre-admission attempt; never substitute a new plan; a retry may use the same signed plan only when no outcome was admitted",
+    "admission": "all 36 fresh signed runs plus complete scheduler, cover, lifecycle, origin, proxy, native-decision, packet, and capture evidence",
+    "family_rule": "intersection across all three stacks; no pooling or substitution",
+    "fetch_localisation_sentinels": {
+      "minimum_pooled_precision_per_stack": 0.9,
+      "minimum_pooled_recall_per_stack": 0.95
+    },
+    "freshness_bound_seconds": 6.0,
+    "freshness_sentinels": {
+      "maximum_refresh_delay_seconds": 6.0,
+      "require_all_post_refresh_revoked_presentations_rejected": true
+    },
+    "primary_decision_rule": "replication succeeds only if the upper 95% interval endpoint is below 0.30 separately on EDC, SpruceID, and Procivis",
+    "primary_endpoint": "per-stack mean run-level status-presentation inference recall",
+    "primary_interval": "two-sided run-clustered 95% Student-t confidence interval",
+    "refresh_linearization_rule": {
+      "delay_seconds": "qualifying tick completed_epoch_seconds - revoked transition",
+      "post_refresh_presentation": "action_started_epoch >= refresh effective time",
+      "qualifying_request": "scheduled tick with started_epoch_seconds >= revoked transition",
+      "refresh_effective_time": "qualifying tick completed_epoch_seconds",
+      "straddling_request": "not a post-transition refresh"
+    },
+    "replication_bound": 0.3,
+    "status_minus_control_endpoint": "per-stack mean run-level difference over two-second windows; descriptive only, with no equivalence or leakage threshold",
+    "tls_localisation_rule": {
+      "evaluation_match_tolerance_ms": 350.0,
+      "maximum_interpacket_cluster_gap_ms": 200.0,
+      "server_to_client_byte_threshold": 975.5,
+      "trial_windows_available_to_localiser": false
+    }
+  },
+  "prior_runs_included": false,
+  "revision_4_change_control": {
+    "acquisition_sources_changed": false,
+    "analysis_rule_changed": true,
+    "change": "predeclare request-start causal eligibility for the refresh tick",
+    "family_rule_changed": false,
+    "freshness_threshold_changed": false,
+    "new_independent_schedules_required": true,
+    "outcomes_available_at_freeze": false,
+    "recall_threshold_changed": false,
+    "sample_size_changed": false,
+    "transport_profile_changed": false
+  },
+  "runs": [
+    {
+      "ordinal": 1,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "2de79aba06920ca24eb5b7d35015640acfee20ff11be92043447ce155e367e7a",
+          "manifest": "run-001/edc/manifest.json",
+          "manifest_sha256": "ba6356236e06ee7d37f2a9755caadbf373d24c24fcb79389422e953d16c9a84d",
+          "master_seed_hex": "05e95bfb51f13bcb5c53a18cd9eeadb570d9494789dd42920d8b9f5cc2d3f9ed",
+          "proxy_seed": "prospective-edc-presentation-001",
+          "run_id": "f03e0066-ef6d-4ba3-9988-6de6ab6a1b52",
+          "scheduler_sha256": "d840ba13ee978f09e54b97996aea78f44a9a650f3e22f333e4dc4776ac9d3a17"
+        },
+        "procivis": {
+          "ground_truth_sha256": "36e0c9fab25e51dae3e51beabde41b16a9632ba9a184116fb42d97ee171ee497",
+          "manifest": "run-001/procivis/manifest.json",
+          "manifest_sha256": "29ae2b5ab2883c63498057cc4e1e8f6132f96a05ce0c4857e456fa5a9503f5b1",
+          "master_seed_hex": "e5b1591d57f5ad2a207ae52a1a223db0c855bcf1620167963101e174b4761e7e",
+          "proxy_seed": "prospective-procivis-presentation-001",
+          "run_id": "a957f31f-259f-4f1b-bacf-180d2f0bd3a4",
+          "scheduler_sha256": "de90efe0c35ffec3ab89e14b965b6a77ca222cae44a441f8ace5e58e467e8fda"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "ced8df57221d36474f41d09228094a2c3550acc93f0c337475368db5287c3d5d",
+          "manifest": "run-001/spruceid/manifest.json",
+          "manifest_sha256": "898efe1401f1a6a1d932e44b169f120dd6840094add87936b9344709438de2a3",
+          "master_seed_hex": "3640be7c99c4a8f911c0457291b9fc2ee4eb9b8f1ed79bc57a646c9b7baae0d4",
+          "proxy_seed": "prospective-spruceid-presentation-001",
+          "run_id": "e96488b1-4320-4ceb-a402-7f24299b7978",
+          "scheduler_sha256": "c0ecc9d26df54e5620d93fd5b5db58740ebb989339f98485735cce467a6e1675"
+        }
+      }
+    },
+    {
+      "ordinal": 2,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "35296e20d5a265240fff44c90f9c3a50c31f69409a52a84cc62a3f2a9e6af2d3",
+          "manifest": "run-002/edc/manifest.json",
+          "manifest_sha256": "de913f783225593737b7fd3973e9b97683192b0be022adf5f6a853bc5c9ce3e4",
+          "master_seed_hex": "80f3dfa2e8abebb8e0bb471084e114aec5e73b59ae014a401450bceefb625b00",
+          "proxy_seed": "prospective-edc-presentation-002",
+          "run_id": "954a7c22-a6e1-4114-b217-e80d1bbb84c7",
+          "scheduler_sha256": "d9e5d5ed58605f5c4407fb08edf9d33fdfa903c8eafa1ef536f4d49f3852ca83"
+        },
+        "procivis": {
+          "ground_truth_sha256": "a99ced33258335ad157860e3a53a393de2b136a92abfb946c5d9ce388b00ae40",
+          "manifest": "run-002/procivis/manifest.json",
+          "manifest_sha256": "08fb7ceaea50899554c7340f49c33dce8d0c4c6cb13e9078bacfa70c6ea929de",
+          "master_seed_hex": "24a650478cf89d2fab97b8cf9abc2936413fb1b9b2ff43a1e5df4961139c0184",
+          "proxy_seed": "prospective-procivis-presentation-002",
+          "run_id": "c4ed638a-6f9d-4269-b3fb-a3ee55214e0b",
+          "scheduler_sha256": "5a43aa161618ea7de5d5e96686c7fbd6ab3ff2b7cc7d1133244963c3ac6c3705"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "961c2a864bc635f88d341414a58544cd62ac3f100a17f39a6889651a2b6cf0bc",
+          "manifest": "run-002/spruceid/manifest.json",
+          "manifest_sha256": "1b0c84ff08bf944174e43ebd3a9027e829ccaddfc16848ab2d66c0637e46e91f",
+          "master_seed_hex": "eb167d3d2436fd104d2500888fa91f0a17b8509a905e6a799641abb34335fa3a",
+          "proxy_seed": "prospective-spruceid-presentation-002",
+          "run_id": "9f9c6362-0354-4a03-875d-3317fda6ed0b",
+          "scheduler_sha256": "3045196a310607a15e4717b611e97a5a803454c9818f54eabce0f157656cbf05"
+        }
+      }
+    },
+    {
+      "ordinal": 3,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "435f502407182dd3523952a27a7215b5107da6a1687d992fb70b683bad447dad",
+          "manifest": "run-003/edc/manifest.json",
+          "manifest_sha256": "0119ea979f547fe454a761077173da3247ffcd77af50510ba9631b9c8808e332",
+          "master_seed_hex": "08bc8d695dee4a1bea9c4608b08f091b40e4515e9dbbbb6844ea3b88a021bdd2",
+          "proxy_seed": "prospective-edc-presentation-003",
+          "run_id": "01f97059-28f6-427e-b6d3-2931b6403062",
+          "scheduler_sha256": "98fa69f6f16d320a93535dcf8e170df80de3c321db6c3574f21c5ce8427d86c8"
+        },
+        "procivis": {
+          "ground_truth_sha256": "9ac4f77b108af6a618228b26203225ae2737df4d2a6ee435ae536a9901a173cc",
+          "manifest": "run-003/procivis/manifest.json",
+          "manifest_sha256": "67ff1c813c6b172948a4f343f59f2a1f3a7261400b2596f27d135fd7f5424c85",
+          "master_seed_hex": "c541ea0b9d873c93146dc53ebf7b91d5b3e7f6b236c9863b43e618dfb6658d99",
+          "proxy_seed": "prospective-procivis-presentation-003",
+          "run_id": "495666dc-a818-4020-8e31-85d0a457b1ff",
+          "scheduler_sha256": "1e3293ffe5bfcb3fe9333bb63afdfe854ded722b66d3e25d377d1ffebc1bb609"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "3e5369f7260655fc3adce3a786098035bcc36d74c28dc67c718b8317174a52c1",
+          "manifest": "run-003/spruceid/manifest.json",
+          "manifest_sha256": "e691c83a710d632201988ca3bc59489811bf4f1e04907107e39dfe93e0a2160c",
+          "master_seed_hex": "db9ca469c9407d813a94141075bd53b2a22eb9546df9c00cfa2fc6a02b0d6f1d",
+          "proxy_seed": "prospective-spruceid-presentation-003",
+          "run_id": "5769c6ba-c0a7-49ce-97bb-414b3ca689cc",
+          "scheduler_sha256": "8a52bd54ccf2e0f4f83b55dd51e8fb2ea55f14124ebdc27efe904babbee5ec12"
+        }
+      }
+    },
+    {
+      "ordinal": 4,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "1a3adbe9a2e0bbffd59ddce8a1a47c883b262bb0b1a40b264c5f96f4d5d9222a",
+          "manifest": "run-004/edc/manifest.json",
+          "manifest_sha256": "575dd68fccd9fa45dc2dcdd3deae623e16ac683a21e1efa269194af02cc175b3",
+          "master_seed_hex": "097a967fb12442c77ece97747b5de02b7f11a90afcf16864fc6686693f6c1bf3",
+          "proxy_seed": "prospective-edc-presentation-004",
+          "run_id": "3eb5db1a-74ff-4bec-9e1d-be1b109638dc",
+          "scheduler_sha256": "fcb5c8762beaa661684dd8513a241b0857308235ee2276138d10a8ef9a9e296f"
+        },
+        "procivis": {
+          "ground_truth_sha256": "cdd16bd19884a117387bbb783739bcc80b55c51c9e119e9bf9789b12139072b3",
+          "manifest": "run-004/procivis/manifest.json",
+          "manifest_sha256": "47edb41265aef60fecd15a5c2e1dc536cca9fa82c6650c550f4f01a53f8e5681",
+          "master_seed_hex": "0aae5ab74ae8f99a5abe2a92f735efaa41771739902dd86f7484e49cd59db0b7",
+          "proxy_seed": "prospective-procivis-presentation-004",
+          "run_id": "118cad1a-0a9b-43d7-a5df-ff6cc6ef1296",
+          "scheduler_sha256": "b64e3f3c167091f41c470acb5058a757a97915df3d4312c660dd7b837e73fb2a"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "5a02fc2e1d1c947d6b42b5c510f3c9ec1617c0ca1612fe37270825f2d5b2b85a",
+          "manifest": "run-004/spruceid/manifest.json",
+          "manifest_sha256": "9799fd5931276bb4ed5682deb4c36b0099e8f6b2f544db853792c74bd48b4756",
+          "master_seed_hex": "bdb81792d40607a581fd2677b74e4358adbc24ad4abcc80c2f230516c3c04d6e",
+          "proxy_seed": "prospective-spruceid-presentation-004",
+          "run_id": "d9aa9206-8444-4c80-b272-c6e31a1b712b",
+          "scheduler_sha256": "6152c9db522bd2c91399136c1ee66b34f5ccb2104580864e8316a506adbf49a5"
+        }
+      }
+    },
+    {
+      "ordinal": 5,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "35c79a0fcba868b642875b209b236390a4af270cba4ba6be89ac5ebc0e4206e2",
+          "manifest": "run-005/edc/manifest.json",
+          "manifest_sha256": "8d97ddb884c9f2f1d97f8abfb00b9b637992e9a5fbb47a83b258133bfccc0f34",
+          "master_seed_hex": "946e24b4ae8b1e627187deff5bf4ca64c8dda44af7e25ce9eb16e4e91c0d0579",
+          "proxy_seed": "prospective-edc-presentation-005",
+          "run_id": "1a1fd308-ef94-40e7-8d47-c3c57b3a7307",
+          "scheduler_sha256": "99a08631761a408c6dca09ba0b035c54f502287ba284ab17aa7e720237ab7650"
+        },
+        "procivis": {
+          "ground_truth_sha256": "8577fae62008ed732c618f64900bc2bbc248509add6ec384d6aa7bd924ff7fb0",
+          "manifest": "run-005/procivis/manifest.json",
+          "manifest_sha256": "b64294ea912f7511b7800f43c4e1faedcb16feea25e5d6367410be926b2d8af3",
+          "master_seed_hex": "0bfbb26c9ebfaf012ba92fea566352d1394f9a038cfed498294c692d54b89a90",
+          "proxy_seed": "prospective-procivis-presentation-005",
+          "run_id": "8a8a5bcd-4a3a-40be-b73f-c0b378730994",
+          "scheduler_sha256": "795e4f4a6709783c14216af4f9fc089b68703d1c8740b3505f38cdf6fbcbf846"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "f66ad0985ed98336336e7cfd0d6919a5e1a512fd6a87f286c1c11b8a6fe5b0c9",
+          "manifest": "run-005/spruceid/manifest.json",
+          "manifest_sha256": "50ddd99fdf1cfd4506366695a97acc9b9d2bc3f80c8a81589e88bb96928e0e12",
+          "master_seed_hex": "1bc6d5dc825787578c88c106fc143472a7cfd552cd28784b023c0ca800cbf698",
+          "proxy_seed": "prospective-spruceid-presentation-005",
+          "run_id": "59b8fe1d-c09b-4600-be63-8d27196fb72a",
+          "scheduler_sha256": "39850e7a194d4f961a6786c5f3de1db52b2d92cfa6580597ba033faf7de6e0d7"
+        }
+      }
+    },
+    {
+      "ordinal": 6,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "a5a5529ad2c56a24803cd3288667ebe8fc6f49ab9e8d67e220563037b70e650d",
+          "manifest": "run-006/edc/manifest.json",
+          "manifest_sha256": "950580413595569603e181c9025e8fd350013d8a0d029f2f9ab21fbd337b1e66",
+          "master_seed_hex": "a84ffa7d633433907a11b3695cbab8b40224755587732a4c9e8331452f42f9db",
+          "proxy_seed": "prospective-edc-presentation-006",
+          "run_id": "ee638c5b-6158-4251-9b51-f9e93f00bd22",
+          "scheduler_sha256": "e37ca528f5da5f7d50598cb9fc438122c9f61d99fbfd11556820b6a4e7e36238"
+        },
+        "procivis": {
+          "ground_truth_sha256": "00dccb8a3be08a6d06cdab5b4038add6841088989116b3295175ad184d557283",
+          "manifest": "run-006/procivis/manifest.json",
+          "manifest_sha256": "3d28b777c92f343c50d6c9983526cd80ed2746cb6588e4868902eb199ea1b54a",
+          "master_seed_hex": "fa6452fb64fd5f98368b3650ea8386f27339748a77cabdf7a46241e0b9ff977d",
+          "proxy_seed": "prospective-procivis-presentation-006",
+          "run_id": "27cd6052-d4b8-4ecc-ad7a-25ca68d23db5",
+          "scheduler_sha256": "632cd323817e8681a3c3190ee3e4c0ed77c9104bae6b415328a3e321bed113de"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "eab16d25c7aa12a8fdb0ad80e2386c231754e1e3d3cff1dcc6231bc30498e7a6",
+          "manifest": "run-006/spruceid/manifest.json",
+          "manifest_sha256": "a769914cc00bf3e8e3ecdb0ded1305db3df9ec3437b9e02bd96bbdc27aa27968",
+          "master_seed_hex": "095500fbf367b59d91c83b14030175fc743a9fd79c9d7c554a5f6cbd3a591e61",
+          "proxy_seed": "prospective-spruceid-presentation-006",
+          "run_id": "9ba649da-0cbd-4b4a-8a96-fbc0489e6900",
+          "scheduler_sha256": "51ddde13102fc49e70220d08d080f26fd82ff4864c00d1e382edc55800035f47"
+        }
+      }
+    },
+    {
+      "ordinal": 7,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "b16a9b6769e4288ac86c169badcbf63ee9fbc508242c5b46a08725480d891677",
+          "manifest": "run-007/edc/manifest.json",
+          "manifest_sha256": "33960b077688ce95dca5ecd04e0e8703e4ccdba6da462a473927348b46be64fd",
+          "master_seed_hex": "403bb7b836f37cf2dc5b64df15347243005cc23d2cd6054522f366def9b086c3",
+          "proxy_seed": "prospective-edc-presentation-007",
+          "run_id": "0be1e552-194b-4875-8e3d-f5cc27dc17f1",
+          "scheduler_sha256": "d56922e8b2fa90fdc496af4f9854e394948080cff30cad77b823388c7daedc9b"
+        },
+        "procivis": {
+          "ground_truth_sha256": "6612c21e98e68048b006048610ea680b663226ab4ad566ea49f37c2d56811e58",
+          "manifest": "run-007/procivis/manifest.json",
+          "manifest_sha256": "2b4514421e150c56f59b36928a32efbdef058cf0c1603c2248c6625b92e88bd6",
+          "master_seed_hex": "3b3dbc5a32b3952c6a376dc7685416656477a3debdf017ae34dcb8d85254ac06",
+          "proxy_seed": "prospective-procivis-presentation-007",
+          "run_id": "15cd4cd8-4b02-4f62-b0dd-69930feacec2",
+          "scheduler_sha256": "87051906c03b3371c9b0228abadcc22eeed175fb42e34d266eb4a738f8e7afc9"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "db421d19ae9e03896bb0880bc75fd8d91f676c33421914426f88ae76030bc4ac",
+          "manifest": "run-007/spruceid/manifest.json",
+          "manifest_sha256": "cce9a9f59965b9ca511f67803d91e2bae15b2da43a8f97c628dd81285909c105",
+          "master_seed_hex": "ba99b68052222bb52c7d3f003c1cc7935494009b4d9009f8162a3f7540476445",
+          "proxy_seed": "prospective-spruceid-presentation-007",
+          "run_id": "11ad189d-52fb-43cf-9b14-748e0513bb2b",
+          "scheduler_sha256": "658e4c092fbfb8fb49047d50b5c3b39335ad132d89a59209560731d99800bfca"
+        }
+      }
+    },
+    {
+      "ordinal": 8,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "11c2ba790c96991d2f2bdae624be3b8b0d3b8e108ebf8435014f1838c833b783",
+          "manifest": "run-008/edc/manifest.json",
+          "manifest_sha256": "53c893deb93e0a1b4dc67fedc1fe1c619dab4c6406b4075abff8091bf65a8585",
+          "master_seed_hex": "de55e47fb073f83103db7bc2cf6efe3ae7d2b42e5c540996476a84454de97278",
+          "proxy_seed": "prospective-edc-presentation-008",
+          "run_id": "ee5db4d1-64ca-4279-8c81-1ea4d7d4cc86",
+          "scheduler_sha256": "1a9049e1bdf11ac7e11245346042fb9cc5e03c5cab362fdffa60ead3c0939063"
+        },
+        "procivis": {
+          "ground_truth_sha256": "360d095c340ec87f872916462283e595bddddbc0e0fdb797ed4eed7f065a5a16",
+          "manifest": "run-008/procivis/manifest.json",
+          "manifest_sha256": "e411a4b519e7ff2f2f8ee2c6fb2bf983e7b1e1ffef259801f434718ba3d248e4",
+          "master_seed_hex": "cdb7b9e72656549a24b2468be510d3d239eeee01f8728245a09b14dc35bebd01",
+          "proxy_seed": "prospective-procivis-presentation-008",
+          "run_id": "32a0e2b0-2dc1-4f36-b8e6-deba1a12e6a9",
+          "scheduler_sha256": "ca2db49317293b4a0f44e3e69895b73c2b6c80a4d8e5a332741510f544a0a9b5"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "69dcbf15c29d59bbb8b548c510d500b3a0203003aa44232d23b6a2c30587bf89",
+          "manifest": "run-008/spruceid/manifest.json",
+          "manifest_sha256": "16b45b644202956422706fc05d9c9ae1cfc126b14909f4be013c812d8c640514",
+          "master_seed_hex": "04778ea6aaf2f835bee78ed3a018433562b642e7a0471d0fe4b838d6660e6228",
+          "proxy_seed": "prospective-spruceid-presentation-008",
+          "run_id": "5e1dd33a-e8b3-4c56-8016-4bac450cff99",
+          "scheduler_sha256": "d4ed65a18b45c5521e6a3839f6f6edc3e24407191f466e5dda0afe452e6d1d97"
+        }
+      }
+    },
+    {
+      "ordinal": 9,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "dcb1bc8329eeb17fa60cb7b438b309410e40c2c3bfe3576ee8d7983fdc79f30c",
+          "manifest": "run-009/edc/manifest.json",
+          "manifest_sha256": "bf6ac1c46b2a12eee5063ff046b094079ec416a4d967b7c3e42922631f399606",
+          "master_seed_hex": "29c44270280cc07a461d43698846acb726eefab8473adec07d9e5ead1af1ff8d",
+          "proxy_seed": "prospective-edc-presentation-009",
+          "run_id": "129abd5c-4a40-403a-9490-6fc77530b44d",
+          "scheduler_sha256": "2449c993be47a6cbf25ba10295d1ea51b831ae43a952dd0e02c0320edab9de8f"
+        },
+        "procivis": {
+          "ground_truth_sha256": "243fce2d17fc92e879155a4ff95767a207ef986de771aaa62e906a44e2203bb5",
+          "manifest": "run-009/procivis/manifest.json",
+          "manifest_sha256": "0edb3d06455ea480418a186ed17e5f3c780838fdd1ce6df717b1eb966b6d9813",
+          "master_seed_hex": "652688b8b0635ab4790aff60a2d54d4d4001459334b7e7d82083268b13206d10",
+          "proxy_seed": "prospective-procivis-presentation-009",
+          "run_id": "fb03cc93-1050-4474-80ea-509290b62856",
+          "scheduler_sha256": "4415635fe1234397b3a940f253683fc7fc23bc0fcaf67047e50263623cd2f17b"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "218bc345fdd2de26cac6425ed3d43cd5f41e72cdef0ff40b451476a1346f71c7",
+          "manifest": "run-009/spruceid/manifest.json",
+          "manifest_sha256": "ad8bf98f4c66509287778ed6c0fb5705f5ffaa3a64ae8803cb654bf5e4c585b2",
+          "master_seed_hex": "7dfbdeb483c1cc3ae8c32838161493a1e9f51a7d9b23b7225fc8c17954ea097c",
+          "proxy_seed": "prospective-spruceid-presentation-009",
+          "run_id": "3d992e74-be7a-487a-9fb3-e1b593d9fef5",
+          "scheduler_sha256": "9918e099f81b9beca25577828eda82fcd9fd1d8129af83ff59eb5ce4d75eec94"
+        }
+      }
+    },
+    {
+      "ordinal": 10,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "d4308174f0c9f1a539e315a50641dac1a54a0d293c3b2d39b6e71690a06e00a8",
+          "manifest": "run-010/edc/manifest.json",
+          "manifest_sha256": "1aabf949ce32756f6d971c284ea02102a7b1e506d1097e845259e850a67e3d44",
+          "master_seed_hex": "6fe196b99171a26d294c99cbd33539bccdfbae48b36889fbccde87b0c6207870",
+          "proxy_seed": "prospective-edc-presentation-010",
+          "run_id": "f37c05c3-301b-4125-8de5-ee3ee3fafff5",
+          "scheduler_sha256": "65b8dd358aeb8e375e7f59b271e611146a04f5f9084af4aaa15fd3000797cbd0"
+        },
+        "procivis": {
+          "ground_truth_sha256": "a1f013e54b9a104fb2d6153911e50f0ecd960208f47d867fd4deb4c83714567f",
+          "manifest": "run-010/procivis/manifest.json",
+          "manifest_sha256": "b871e4065404fce41229fb18b6aca98fd930505a66c02af2cd43547da9b27db3",
+          "master_seed_hex": "d054cfbc4d72defc0fae625c22e151ef2a2a6a026162cc0653e5e7f899ad8315",
+          "proxy_seed": "prospective-procivis-presentation-010",
+          "run_id": "80069527-1e29-44b1-ac84-039b627f54f7",
+          "scheduler_sha256": "38edf4a6a1804adc54e931f64c71fae1322a0c93c01deb1e794c90178a4ffd39"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "1efbcfe66e751e870f1f561c5717b25c78d0d59b4d3114586efdb6412a3fea33",
+          "manifest": "run-010/spruceid/manifest.json",
+          "manifest_sha256": "61b54300a7c52ad5154e0b85c4d411359e743846d6795adcc758ec5add1cfcb1",
+          "master_seed_hex": "a61e779f01589cc6db6619a1fc075f0d35c85186bde3095a19ce496c31888f00",
+          "proxy_seed": "prospective-spruceid-presentation-010",
+          "run_id": "84bb8ea5-d6a6-4e1c-a4be-98b0122985da",
+          "scheduler_sha256": "cdd6ba4673150671fc5353aaa255b5618e61f39476850f4222c184c6c02e61c1"
+        }
+      }
+    },
+    {
+      "ordinal": 11,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "cc9ca4e19e7fa5254404f60b7210e8f8b11e91184f3a03061eed60d7f988bf0e",
+          "manifest": "run-011/edc/manifest.json",
+          "manifest_sha256": "f67395ed452e0d183354e151ae557d713e5246892a0c1420e84ca40d8abf91a0",
+          "master_seed_hex": "9e1c8b8c3aa9e7b1bba07bbb7b665df9b4386cb3564c7c5f5e53fdf9ebfb7358",
+          "proxy_seed": "prospective-edc-presentation-011",
+          "run_id": "a95cd9da-5b71-481a-9279-110a80b7d8dd",
+          "scheduler_sha256": "17459cd3ada5f1aaee7053cc04a86dadf5e8be5a1cc3afa792dac56e7a3be9f6"
+        },
+        "procivis": {
+          "ground_truth_sha256": "88074b501c3084ff7cfc42d22d12e8d56954ce45f523f4bf4398cfcd60361ce1",
+          "manifest": "run-011/procivis/manifest.json",
+          "manifest_sha256": "330d0d0795b80ab8575c99781aff9a42bc87cb8a19b10de57be407704f54fdf9",
+          "master_seed_hex": "f362eb221771845549f95231ed99c69e337d69acc9ac4334be1d14ca4fecac1c",
+          "proxy_seed": "prospective-procivis-presentation-011",
+          "run_id": "695f8cc4-950f-4b77-afba-c031c851e640",
+          "scheduler_sha256": "c0e3f5190180b5d4003c4d5ef1f23134b549f0b92b551fe2deae0d31f58e655d"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "88f6bff9b82324ae506bbbb110ae12594293fe67b4b7ac503ee2416d13b067f3",
+          "manifest": "run-011/spruceid/manifest.json",
+          "manifest_sha256": "4e4f3d5d0478e988954378e3bb09a8f82952f842b895016d1a4f7615cc1fad78",
+          "master_seed_hex": "eea120fa9b5bf461bc5e8701af1e56140242687fe05f91cba283c99c08728a5d",
+          "proxy_seed": "prospective-spruceid-presentation-011",
+          "run_id": "750e265c-1b46-47a8-8020-3c789b2f151e",
+          "scheduler_sha256": "56a51136ce4036cae7669ec93da8b03f08e791a35054851c854dd118a62cccf0"
+        }
+      }
+    },
+    {
+      "ordinal": 12,
+      "plans": {
+        "edc": {
+          "ground_truth_sha256": "83f08a3fab29a52f8e5f95c165d129855f826bead90e47b01c10f46a7aaa0b3b",
+          "manifest": "run-012/edc/manifest.json",
+          "manifest_sha256": "6936bae570110418499427c2997be39134b2ed6f46ee82f792d1cdb27917c413",
+          "master_seed_hex": "a05b2c707d77a53e65abeddf17bdb6a246afa54ec71fb0089cfe44dd3eb5dd7a",
+          "proxy_seed": "prospective-edc-presentation-012",
+          "run_id": "90f7af3a-139f-4dee-997a-232cb190caf1",
+          "scheduler_sha256": "82efa1789d0f15572c10f6b6ee8a5e9f7569840864ce4fdda70fbff343b7afc5"
+        },
+        "procivis": {
+          "ground_truth_sha256": "cd8c1f146416d5795668a93eef32538e19c332a44f56eabe92d14a7ffdd46c9e",
+          "manifest": "run-012/procivis/manifest.json",
+          "manifest_sha256": "764adacfdf09d75ed85687d29e2a6cdc64f3bb38c989c08a6f80ed3582d43f35",
+          "master_seed_hex": "9ed8de1671abf1cef3bae756a070a0c922e64ad139640b90fcebd4dd1846a9cf",
+          "proxy_seed": "prospective-procivis-presentation-012",
+          "run_id": "23fbe478-5745-4cc8-9b54-3abf198dad33",
+          "scheduler_sha256": "74e150b99da2036a9545f4ff6235ca6c8429e0f7f6f9d31c51556cf0cb459658"
+        },
+        "spruceid": {
+          "ground_truth_sha256": "61e81a444a9ca9381139f67bab8edc4d79883b209f324e19a4fec662d2c9b2c7",
+          "manifest": "run-012/spruceid/manifest.json",
+          "manifest_sha256": "ba1361c0a0eda412fe496a5ee8fddf111de1e8339995bf9ebd9ea68df0e8e546",
+          "master_seed_hex": "e31ec780e575051065de7601e97ee2731419894448aca1155dcd7dda297f1835",
+          "proxy_seed": "prospective-spruceid-presentation-012",
+          "run_id": "f9c1f196-0aaa-410c-b669-181fbc7995a8",
+          "scheduler_sha256": "d1729667a5c6c7c6f4e6c6769185abf3462dd50fc67036a758111c18a222d53b"
+        }
+      }
+    }
+  ],
+  "runs_per_stack": 12,
+  "schedule_pairing_across_stacks": false,
+  "scheduled_interval_seconds": 5.0,
+  "scheduler_completion_contract": {
+    "changes_analysis_rule": false,
+    "changes_presentation_schedule": false,
+    "changes_scheduled_offsets": false,
+    "condition": "bootstrap plus every scheduler tick declared by the signed manifest is present before admission analysis",
+    "maximum_wait_seconds": 10.0,
+    "scope": "SpruceID acquisition only"
+  },
+  "schema": "vc-unlinkability.prospective-cross-stack-presentation-plan-set/v3",
+  "source_paths": {
+    "aggregate_analyzer": "experiments/common/analyze_prospective_cross_stack_presentation_v4.py",
+    "aggregate_analyzer_primitives": "experiments/common/analyze_prospective_cross_stack_presentation.py",
+    "batch_runner": "experiments/common/run_prospective_cross_stack_presentation_batch_v4.py",
+    "batch_runner_primitives": "experiments/common/run_prospective_cross_stack_presentation_batch.py",
+    "batch_runner_revision_3": "experiments/common/run_prospective_cross_stack_presentation_batch_v3.py",
+    "causal_refresh_analysis": "experiments/common/analyze_cross_stack_presentation_robustness_causal_v2.py",
+    "checker": "experiments/common/check_prospective_cross_stack_presentation_v4.py",
+    "checker_primitives": "experiments/common/check_prospective_cross_stack_presentation.py",
+    "checker_revision_3": "experiments/common/check_prospective_cross_stack_presentation_v3.py",
+    "controlled_origin": "experiments/common/status_origin.py",
+    "cover_generator": "experiments/common/run_scheduled_cover.py",
+    "cross_stack_analysis_primitives": "experiments/common/analyze_cross_stack_presentation_robustness.py",
+    "cross_stack_capture_finalizer": "experiments/common/finalize_cross_stack_capture.py",
+    "edc_admission_adapter": "experiments/implementations/edc/runner/src/main/java/org/vcunlinkability/edc/AdmissionAdapter.java",
+    "edc_base_executor": "experiments/implementations/edc/tests/run-signed-scheduled-pilot.py",
+    "edc_base_pilot_shell": "experiments/implementations/edc/tests/run-signed-scheduled-pilot.sh",
+    "edc_fixture_generator": "experiments/implementations/edc/tests/make-scheduled-fixtures.py",
+    "edc_robustness_shell": "experiments/implementations/edc/tests/run-signed-scheduled-presentation-robustness.sh",
+    "edc_robustness_wrapper": "experiments/implementations/edc/tests/run-signed-scheduled-presentation-robustness.py",
+    "edc_scheduler": "experiments/common/run_scheduled_retriever_jwt.py",
+    "lifecycle_controller": "experiments/common/run_lifecycle_controller.py",
+    "localisation_primitives": "experiments/common/analyze_cross_stack_pilot.py",
+    "plan_generator": "experiments/common/freeze_prospective_cross_stack_presentation_plans_v4.py",
+    "plan_generator_primitives": "experiments/common/freeze_prospective_cross_stack_presentation_plans.py",
+    "plan_generator_revision_3": "experiments/common/freeze_prospective_cross_stack_presentation_plans_v3.py",
+    "power_planner": "experiments/common/plan_prospective_cross_stack_presentation_power.py",
+    "procivis_base_analyzer": "experiments/implementations/procivis/tests/analyze-signed-scheduled-pilot.py",
+    "procivis_integration_patch": "experiments/implementations/procivis/source-overlay/integration-tests.patch",
+    "procivis_presentation_control": "experiments/implementations/procivis/source-overlay/apps/core-server/tests/procivis_presentation_control.rs",
+    "procivis_robustness_shell": "experiments/implementations/procivis/tests/run-signed-scheduled-presentation-robustness.sh",
+    "procivis_robustness_wrapper": "experiments/implementations/procivis/tests/analyze-signed-scheduled-presentation-robustness.py",
+    "procivis_scheduled_patch": "experiments/implementations/procivis/source-overlay/scheduled-cache-interval.patch",
+    "procivis_scheduler": "experiments/common/run_scheduled_retriever_application_jwt.py",
+    "scheduled_capture_finalizer": "experiments/common/finalize_scheduled_capture.py",
+    "spruceid_base_executor": "experiments/implementations/spruceid/tests/run-signed-scheduled-pilot.py",
+    "spruceid_common_runner": "experiments/implementations/spruceid/run-common-presentation.sh",
+    "spruceid_robustness_shell": "experiments/implementations/spruceid/tests/run-prospective-scheduled-presentation-robustness-v3.sh",
+    "spruceid_robustness_wrapper": "experiments/implementations/spruceid/tests/run-prospective-scheduled-presentation-robustness-v3.py",
+    "spruceid_scheduler": "experiments/common/run_scheduled_retriever.py",
+    "spruceid_scheduler_completion_wrapper": "experiments/implementations/spruceid/tests/run-prospective-scheduled-pilot-v3.py",
+    "spruceid_verifier": "experiments/implementations/spruceid/src/bin/verify_presentation.rs",
+    "spruceid_verify_wrapper": "experiments/implementations/spruceid/verify-presentation.sh",
+    "transparent_proxy": "experiments/common/tcp_impairment_proxy.py"
+  },
+  "source_sha256": {
+    "aggregate_analyzer": "8672fb206e225986a903e851fd3b18485cbb41607d4fea70120c16cde0219543",
+    "aggregate_analyzer_primitives": "538f8b83a7836ab03314b931f7d9863ac816470edf4b8af72192fb3e7a778ad7",
+    "batch_runner": "977cc9ea4fda96774bb127ba82191b61b048548b21c5b15a470038b9c769c96f",
+    "batch_runner_primitives": "bfa46b2bde621ad0bdf811dd5af09b1474bf824d1fef27cc487d81bd31ec54f2",
+    "batch_runner_revision_3": "b9bdeef2045b1b992b9308d860eacf178728329afe39c56814a54abd6ebeff3c",
+    "causal_refresh_analysis": "b89c555d098ad69c1528fda351f35d4705bd761c06548825620d91397d6e769c",
+    "checker": "05c926a14c94e9672af13230ba6ff3b2ceab2c29f2d96d14c814674f4865dfe3",
+    "checker_primitives": "8d845901257f97d692686c2eff50db4f1cfd04b949a111452826e906ab796136",
+    "checker_revision_3": "6355351be005cbc96bd02c7994ec6fc064bf6ec3a00be5d8c68334600d73f3ec",
+    "controlled_origin": "f38ad1b33f6f52f9fb6a4e8c2831b40b3e6291be568ccd5421525f7973539b1a",
+    "cover_generator": "f70312974fd908b634077717bf30e8690421af9b5b1ad0b7728f79be20ae26e3",
+    "cross_stack_analysis_primitives": "47268048eb426f9184cf8e746621d0e462d56a0b7d1b681ffcf37f2e5e766e84",
+    "cross_stack_capture_finalizer": "30195e3d3f415f0c6e7565dc9e7d6a185714517bb98e851b97c4949a0a1b5c4b",
+    "edc_admission_adapter": "f8d644061503705e1e9841b2cdfb07967ad19e998e88747ed60c1a5f8a343c17",
+    "edc_base_executor": "4e21fa189fbe58dbb87769d58c369d27b578025abae0333aecbc30e66206805c",
+    "edc_base_pilot_shell": "888600306b59e4991fbd7d5c1f9ca5154a41fda40a34a4be91a6d281c9d81263",
+    "edc_fixture_generator": "35aa84a4134f744c26d5c73f70cd5a058e0b75e845deaa1cceb627764a25450d",
+    "edc_robustness_shell": "9c48560ba6f76ca985be1e0c0c6c7ba18bfa1d69c655b3c9cc2e0b45d3b0af7c",
+    "edc_robustness_wrapper": "7e2889744f7fcc5c20cdd7236f3bf9490ac1cc980d44df92684c6214ddec1df3",
+    "edc_scheduler": "b48e605cae41b928e7bcc423799f0ddf221983708d91d1788ea852f39083a08c",
+    "lifecycle_controller": "42ee79aaa0563a661b6480b4de9b45d0dedc216364abd37641d8ed527a874cf2",
+    "localisation_primitives": "dd1490a12bc59be176a0cfec626bae722e0496c52c7c62a6c57f3d218febf078",
+    "plan_generator": "100b742e7581a73d9be01416b930e5b1169f92d0b57d79161d17d35401feb330",
+    "plan_generator_primitives": "fa598e49b67e251c1e60aea7f95d5d1e17e25a2f6140b3066751a2290aa39b3f",
+    "plan_generator_revision_3": "1adaa6a8b9095284d8493331b14fc95c23567d3687cad425dcf5756b9b52f26a",
+    "power_planner": "e10ddb982bf60c01d37478d560d38613fd1348092bc1e695368e6a66b4d3e7b9",
+    "procivis_base_analyzer": "ca10ff1f435d177d680d27f3959cb35c4dd6c6b8fb20602516fd7a7c6e500fa4",
+    "procivis_integration_patch": "e67152f489088a6ac7146ff2b34fe3fc524e2ee601d14a200df287f428ec90df",
+    "procivis_presentation_control": "103f368317011eceaa3e912c1027c84604501bab5bcc6f98b2055f9c20ac2467",
+    "procivis_robustness_shell": "e4621028d7239d63155b2b8823828f364f417d91b5718c618aec1c0c791d1859",
+    "procivis_robustness_wrapper": "11e8b6aa49e601b680f93a92a7ab838651363313f951ac39b5f9ee3d83ebc11f",
+    "procivis_scheduled_patch": "e16d5607232f0682f9bf50e5f3df4274706d15514e1b3a1d23c25932db149d3c",
+    "procivis_scheduler": "202cdd14e17010dfd87419db70ab91ff2dca2c390077fd370f8b9bcb561ab716",
+    "scheduled_capture_finalizer": "9923e5a258f2aa7a7cb789a31684732924d10d17722cbe63140d107d0625f7d8",
+    "spruceid_base_executor": "ba8bcb68cbc05fa94aba788fbe05107ae44fdcae536de807c04e187ef18b7a77",
+    "spruceid_common_runner": "79c6b7591d106e8fb0620e78b5c1414867806a123cfac97844f82b6aa826fcca",
+    "spruceid_robustness_shell": "c88c058ffbcfb9d573df88fdfce739c4e1c1550d917ceea63ddd1a895778d000",
+    "spruceid_robustness_wrapper": "ac713551b4331e090a25ad6f8812b08a95c10c74ae085e93742e8df5df234973",
+    "spruceid_scheduler": "714518158b06841b3f750cbad831f632e57ff637286a7e81267e8f7cb7a67917",
+    "spruceid_scheduler_completion_wrapper": "6e8f16403e94a61626a8e35d529f475329fdebe0490c9c6289f78f6b6e48e61d",
+    "spruceid_verifier": "2013ea5ee12a1aee549ad96cbdb9f80fc4ca81808a5ab05e003463352ac3a29c",
+    "spruceid_verify_wrapper": "c505edf76a58f937c9686fcde543aa39b635fe16c4ff3b63170f4ab6854a258e",
+    "transparent_proxy": "b8dcb4cb810e5a09aa21878b10f61996430852746950b32431c2ee6e2ee24f4d"
+  },
+  "stacks": [
+    "edc",
+    "spruceid",
+    "procivis"
+  ],
+  "supersedes": [
+    {
+      "reason": "plan/analyzer freshness-bound schema mismatch before aggregation",
+      "revision": 1,
+      "signed_index_sha256": "0bd625e6e2f97d4cdb9b7aac0c4c06b0284d7a5b0747f3829011f766d67e4221"
+    },
+    {
+      "reason": "scheduler completion race detected by SpruceID run-4 admission gate",
+      "revision": 2,
+      "signed_index_sha256": "42126819b458a62b73f8a9fb220c69256ce2a6f99aa6627bc573319d56ac6814"
+    },
+    {
+      "reason": "completion-time refresh predicate was causally ambiguous for a transition-straddling request",
+      "revision": 3,
+      "signed_index_sha256": "ee9714b6af42a46d2662cba54bbc6e532d3f704ac8e6596ca665c161401efaa9"
+    }
+  ],
+  "total_independent_schedule_seeds": 36,
+  "total_windows": 1296,
+  "transport_intervention": {
+    "cover_offset_seconds": 2.5,
+    "jitter_ms_per_read": 20.0,
+    "latency_ms_per_read": 25.0,
+    "packet_loss_injected": false,
+    "rate_bytes_per_second": 200000.0,
+    "same_origin_health_cover": true,
+    "tls_terminated_by_proxy": false,
+    "transparent_tcp_proxy": true
+  },
+  "window_seconds": 2.0,
+  "windows_per_run": {
+    "null": 12,
+    "presentation_no_status": 12,
+    "presentation_status": 12
+  }
+}

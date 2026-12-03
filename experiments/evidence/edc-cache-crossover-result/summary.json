@@ -1,0 +1,2304 @@
+{
+  "arms": {
+    "1": {
+      "b": 0.0,
+      "cache_validity_ms": 1,
+      "control_windows": 240,
+      "control_windows_with_fetch": 0,
+      "fetch_likelihood_ratio_q_over_b": {
+        "estimate": "positive-infinity",
+        "reason": "q>0 and b=0"
+      },
+      "independent_run_clusters": 30,
+      "mean_origin_gets_per_status_presentation": 1.0,
+      "mean_run_b": 0.0,
+      "mean_run_q": 1.0,
+      "posterior_after_fetch_at_experimental_prior": {
+        "absolute_advantage": 0.6666666666666666,
+        "estimate": 1.0,
+        "prior": 0.3333333333333333
+      },
+      "q": 1.0,
+      "status_windows": 120,
+      "status_windows_with_fetch": 120
+    },
+    "3000": {
+      "b": 0.0,
+      "cache_validity_ms": 3000,
+      "control_windows": 240,
+      "control_windows_with_fetch": 0,
+      "fetch_likelihood_ratio_q_over_b": {
+        "estimate": "positive-infinity",
+        "reason": "q>0 and b=0"
+      },
+      "independent_run_clusters": 30,
+      "mean_origin_gets_per_status_presentation": 0.4083333333333333,
+      "mean_run_b": 0.0,
+      "mean_run_q": 0.4083333333333333,
+      "posterior_after_fetch_at_experimental_prior": {
+        "absolute_advantage": 0.6666666666666666,
+        "estimate": 1.0,
+        "prior": 0.3333333333333333
+      },
+      "q": 0.4083333333333333,
+      "status_windows": 120,
+      "status_windows_with_fetch": 49
+    }
+  },
+  "claim_boundary": "Prospective same-stack configuration crossover at the pinned EDC native validation-service boundary. It isolates configured cache validity for exposure and request multiplicity, but is plaintext localhost, does not include lifecycle transitions, and is not a product-default, deployed-network, or general unlinkability experiment.",
+  "classification": "completed-prospective-same-stack-cache-crossover-result",
+  "inputs": {
+    "raw_artifacts": [
+      {
+        "bytes": 16384,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-1/analysis.json",
+        "sha256": "ad8ca1f823571bae12052cbc1a2f3b2c6973a8cf42a57dc129c8d226c4d5e146"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-1/origin.jsonl",
+        "sha256": "b0c1e766e9c232d8aba17185ff1d66324e4c0b26cd83406ed87fd6f37bdfaf74"
+      },
+      {
+        "bytes": 16186,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-3000/analysis.json",
+        "sha256": "641629ca26d3b2865b55d5b5ec839a840ad86db0aa6d8210c8c74b3eaccd83e4"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-3000/origin.jsonl",
+        "sha256": "6479073f1107e57fccf315b6ed6898ad082338f089a7a2ac825c64c7ffe9018c"
+      },
+      {
+        "bytes": 16381,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-1/analysis.json",
+        "sha256": "9f861eb3cff90cbba7584ff36251a315ff8d1e94afdab7d07f0314cf5791e0d5"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-1/origin.jsonl",
+        "sha256": "f7bfcc82416d12a648da7f7a602aa1dd0dfda23d4c260044a9c01445bcc5bb3b"
+      },
+      {
+        "bytes": 16092,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-3000/analysis.json",
+        "sha256": "b5330d6bb9bfe5e48a298b42fbc2a348e1623e0060bb7ce03e384a0835d62d0f"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-3000/origin.jsonl",
+        "sha256": "653842ddc0524c229ef0788fbf4e2e78e9f0e026c7af430879704e7011632905"
+      },
+      {
+        "bytes": 16387,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-1/analysis.json",
+        "sha256": "1f25fe273e29db195b8b42cb9796f83387415f03eb9f6e1b4cb9e339dd464b61"
+      },
+      {
+        "bytes": 3555,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-1/origin.jsonl",
+        "sha256": "9fbc0fa8a2f01fe492d1b4faab4b2bfdb51b3a543e22609ce15ca8cc6662f69e"
+      },
+      {
+        "bytes": 16186,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-3000/analysis.json",
+        "sha256": "bdc906204f72e1dd54c9d8e4122edb113a76bd9cf8967712a325bc07ad2a410c"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-3000/origin.jsonl",
+        "sha256": "f18073e6c49eeca57db0514c9620363f1552c2299b8a1b30757fe6bed6a9302c"
+      },
+      {
+        "bytes": 16383,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-1/analysis.json",
+        "sha256": "e335a9d2e6487bf28c749b6a7e3dfe89bdce2ea3d7fd434d04f973409f8000bc"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-1/origin.jsonl",
+        "sha256": "447cb7108cb5c2763a4f74bbfdd1c72d6023669dc7fcc0912d5202dda0c49d93"
+      },
+      {
+        "bytes": 16089,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-3000/analysis.json",
+        "sha256": "51f9e27c20e34a84484933780bbf19b04c974250fdcc39f2c19f402026e28440"
+      },
+      {
+        "bytes": 1345,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-3000/origin.jsonl",
+        "sha256": "d978d64487f9d14a05d066d829fc505ca1ebeb969647e7e9a6b2440dc79e3010"
+      },
+      {
+        "bytes": 16382,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-1/analysis.json",
+        "sha256": "85d4dbf2d8aa2495da5fcf57c1a99f5ba32bb018b0ab20c74672f0e5776b0a5c"
+      },
+      {
+        "bytes": 3555,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-1/origin.jsonl",
+        "sha256": "1def7638f31046c5452e0ad9d6298c67f2dc59881cd0ea9a099661309540179d"
+      },
+      {
+        "bytes": 16090,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-3000/analysis.json",
+        "sha256": "b826b8284930ae471aea511b54a8ab0265ff68ddd4ec5cd890e19eb73cd3c013"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-3000/origin.jsonl",
+        "sha256": "9ff9b8adfdbb9b604251c7a6a480bbcb486faabf69bee75c4c1e49bf55c5bcd6"
+      },
+      {
+        "bytes": 16384,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-1/analysis.json",
+        "sha256": "43c4ee284b19274e3b10f8c51a047528345be68c1dfae024134d67f04a3cc111"
+      },
+      {
+        "bytes": 3554,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-1/origin.jsonl",
+        "sha256": "ee34dbe383a43183dfecafa6345c84787ca95b18cf976e708825e318e1ba8e57"
+      },
+      {
+        "bytes": 16188,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-3000/analysis.json",
+        "sha256": "f81e53bc758429cd2237be5520974d1c015620f9a78b90db038491599babd1ed"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-3000/origin.jsonl",
+        "sha256": "11fb1a4a79fb7ffbb4d14d56d47623c5054f0586365bf4d32e695efd6f383469"
+      },
+      {
+        "bytes": 16381,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-1/analysis.json",
+        "sha256": "184ee08fde9cef00184a05e3e39f7eb5331c67ee06e13659dec2b5f8fb20aa08"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-1/origin.jsonl",
+        "sha256": "fe9798a4ec4506241cdb5449ce3cf77f7021916154d8dfe9c85fd3235dfe35c1"
+      },
+      {
+        "bytes": 16191,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-3000/analysis.json",
+        "sha256": "1271c70569a376f8dd19559f2e184d260a3de07e690beb019e4f6fcec221f3f0"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-3000/origin.jsonl",
+        "sha256": "d08984fd4b5c5f93cfdb126edab97cef6809c3e7529f63bce6b1d268d5ed1dda"
+      },
+      {
+        "bytes": 16382,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-1/analysis.json",
+        "sha256": "4f6d565c2e329f46e9f48b44c4ca1805d81b8926cd82f3b8d5e351101b88f8e8"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-1/origin.jsonl",
+        "sha256": "0fd0a0e0fa3264d1c9e3e13a0ba84f454592c2f0da3623458151b88832e85a91"
+      },
+      {
+        "bytes": 16091,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-3000/analysis.json",
+        "sha256": "8f7438ad675a0a544b4e38ddd2dab1c323dbeedacc03554c70f5f7f6df027670"
+      },
+      {
+        "bytes": 1345,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-3000/origin.jsonl",
+        "sha256": "489c0d84553b88e2bf1b4b73e7b206b71fb4d4bdd4895219ca57a2b468a97ddd"
+      },
+      {
+        "bytes": 16381,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-1/analysis.json",
+        "sha256": "af9b7598ca6c33d78fcfeadb6b46a9a857aff195b4eb33e6a9e71ec74f682079"
+      },
+      {
+        "bytes": 3555,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-1/origin.jsonl",
+        "sha256": "e4f432b9362b13aa402e2023ad0bef9bcc0df5d0890988f3d0784d3a8801260c"
+      },
+      {
+        "bytes": 16091,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-3000/analysis.json",
+        "sha256": "cad0a86d16a6ccefd45743280e3a988fe1eea21ad369887f851b9ba7ca19a1e9"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-3000/origin.jsonl",
+        "sha256": "c263e2fcc1920d7d5a8b1cd7190f196e9981583583682532d27e396521f84b36"
+      },
+      {
+        "bytes": 16385,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-1/analysis.json",
+        "sha256": "edfc42aa41f715426f645e749852930bfc1ac8e8a0c8d261cdfd9f795f001329"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-1/origin.jsonl",
+        "sha256": "94762ea8404c02821c202e0e37b9e0ff600cf602d54f35c77ada53aed56ceb01"
+      },
+      {
+        "bytes": 16189,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-3000/analysis.json",
+        "sha256": "036c924092a3a247e4351b562f3ae9b5073225f2124010da90cf2b3401c833b4"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-3000/origin.jsonl",
+        "sha256": "053daec5562192be19a951693b59a25d872445ec910e30bd892668643b4a43a5"
+      },
+      {
+        "bytes": 16386,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-1/analysis.json",
+        "sha256": "3e0290cabac5dd5d475482b01699af6b6adec377d448891ba15e011c8cd8f067"
+      },
+      {
+        "bytes": 3555,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-1/origin.jsonl",
+        "sha256": "a5809f0d80bbbec4fffa44fc1670e80d4c14d79e043a31bcec2ea0cabfa6c471"
+      },
+      {
+        "bytes": 16192,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-3000/analysis.json",
+        "sha256": "db28503ae58356888afa0cf2247560a803c58153a31f8a67151e83a515500bf6"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-3000/origin.jsonl",
+        "sha256": "9ca62984e2df53832f809f58c108a8b3bc63ed4d26ffdd74ebd523d5bb0dd6fa"
+      },
+      {
+        "bytes": 16387,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-1/analysis.json",
+        "sha256": "7a9932c2b174ae6235c457d78c19e7faca1b85accd75711fa29acf2fd8117638"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-1/origin.jsonl",
+        "sha256": "259a7b6012fbaeba084ec013607f909692d2fd2656ffe3c5060d13c86f7ebacc"
+      },
+      {
+        "bytes": 16186,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-3000/analysis.json",
+        "sha256": "2174c28ed33520f20e70b9394def16bc6d30c1a512b366bb7bad804bd5e2a4fd"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-3000/origin.jsonl",
+        "sha256": "0e29cda53ef75786d19a4fc3a6183dbc0d22be2c945c3053f6c157f983d1cd7c"
+      },
+      {
+        "bytes": 16387,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-1/analysis.json",
+        "sha256": "0f428a4fb74c66dcdda4cf77987a6daf0ddd666abc1588653ed820325ead687b"
+      },
+      {
+        "bytes": 3555,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-1/origin.jsonl",
+        "sha256": "615f7167367dd0d186d5db63e95bbfb62e0fafb62423150374c9b33c38e1d302"
+      },
+      {
+        "bytes": 16087,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-3000/analysis.json",
+        "sha256": "7e937ff05eb79c9f43dd2754e4ff4578cf8f5a5aaa2334b4601c2cb6e0a2dc4f"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-3000/origin.jsonl",
+        "sha256": "6dee6306821ca51b8ce4d8580231b270745e0a9cdeb1e0844d78b94586b2250b"
+      },
+      {
+        "bytes": 16390,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-1/analysis.json",
+        "sha256": "1106d1483a29a039b432c1432eff7750c83ecdc44a2aff31d5629b2bdcfc2c65"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-1/origin.jsonl",
+        "sha256": "22196887f723dd6eede4ddf9cefff06db8224255aefa2a8a3c0dd765b44db374"
+      },
+      {
+        "bytes": 16094,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-3000/analysis.json",
+        "sha256": "905cda24b6ea17a27a4729c49c8f097831c498244d2c8076275eb223fb609ccb"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-3000/origin.jsonl",
+        "sha256": "aecf730fbddfa806e3a8b3acec87d238d810f1b5984af19fe0ea7917a0c3bbd6"
+      },
+      {
+        "bytes": 16383,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-1/analysis.json",
+        "sha256": "df0ab0ac239518c3a4b57394883c16e262d15e59ee441e317f261a97847b6e04"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-1/origin.jsonl",
+        "sha256": "919c5f3d48b97a4a949b35a46b09c4e3a6ffbc9dc67dc150603a704ff96dfd34"
+      },
+      {
+        "bytes": 16092,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-3000/analysis.json",
+        "sha256": "17677c316560252c503b58826d67964884b75951a7576e4ec132cebc913955dc"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-3000/origin.jsonl",
+        "sha256": "16c00562ec73e6f2e3e0be52e8078df9124bfebd1a1ccc3781817b32f07ee839"
+      },
+      {
+        "bytes": 16386,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-1/analysis.json",
+        "sha256": "889e2090dbd181f796782f3b8b51c9281932dc7f4a30c1a8ae7a385408a558cb"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-1/origin.jsonl",
+        "sha256": "c181d7b9515ab6b4d3d8634467213273d493edf469a2bc19218015324dc5d5a2"
+      },
+      {
+        "bytes": 16187,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-3000/analysis.json",
+        "sha256": "f55f044743095030b7dfa33b82623fd0cd93f165453970969faf909c386f7030"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-3000/origin.jsonl",
+        "sha256": "1f1ed11145cd0a94599e28b5085f0cf64273e3ac6b0e9a4574aa7acd224b2398"
+      },
+      {
+        "bytes": 16380,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-1/analysis.json",
+        "sha256": "a3f649a745cb45a1bdd70e7c657a182a154efa78db498f066b2a352efdfee96c"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-1/origin.jsonl",
+        "sha256": "96031d968c120cc8366d017d6cbdf160204d653ab1e95ee9c53080ada2702fde"
+      },
+      {
+        "bytes": 16193,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-3000/analysis.json",
+        "sha256": "adad4e3e85cacedd236e78c4e0ac967f82e868dfbfcddd7ac87cd54004d7cfae"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-3000/origin.jsonl",
+        "sha256": "1e8673d85fcb56b7d0473c8ffb9b75faa35c9d9f33d906a3be8f84a4296bb862"
+      },
+      {
+        "bytes": 16380,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-1/analysis.json",
+        "sha256": "6b03af62829c1f5ec23bedee3824a291da245fa66cedd4b53a02614a12ff0284"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-1/origin.jsonl",
+        "sha256": "3e9926971dcf155a50d77511e3c1dc1cef652b3a124e3146cff48814354ede20"
+      },
+      {
+        "bytes": 16192,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-3000/analysis.json",
+        "sha256": "2c1e1270b93dcad4b2be97d3385db5f418619ab5b4a63c747a534f2fd49582f6"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-3000/origin.jsonl",
+        "sha256": "5d9b674a97d38b577dda15f8e893c37c25a29ae21a3a2459fe40c8760be9f063"
+      },
+      {
+        "bytes": 16382,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-1/analysis.json",
+        "sha256": "f6564ded10d7ae45da2bc77b4376995037631b4b608de50f605391608ac3fbbe"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-1/origin.jsonl",
+        "sha256": "0caa56ad29b2e4f9b1f0d25cf31c5e005259f615a865acfc5ef8506a2ea30e3a"
+      },
+      {
+        "bytes": 16092,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-3000/analysis.json",
+        "sha256": "76475849cb09356fce653d93d65b27120c64335982ae189e025b6e6e13a56445"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-3000/origin.jsonl",
+        "sha256": "47d11e9faa15b613d6975bf3bf1176f1bc23e1699c9bcbec31ae117342ca197f"
+      },
+      {
+        "bytes": 16382,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-1/analysis.json",
+        "sha256": "0354de7776f505a94ed5e14e613bf5745c1785376d71f256e9205a8fb776755b"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-1/origin.jsonl",
+        "sha256": "c555d2f280ffb24d44e2594fd9db0f743ebcf6960f03f7637fbf10746139a6fa"
+      },
+      {
+        "bytes": 16192,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-3000/analysis.json",
+        "sha256": "73230217930d4257c708d688a3f643603dae8a3e927a461f64d695774f1ee849"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-3000/origin.jsonl",
+        "sha256": "65a98b27df9536f40ddc69c2b80708dd9fb5bd5c4569bcda2cb244370a818c60"
+      },
+      {
+        "bytes": 16389,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-1/analysis.json",
+        "sha256": "fd775bd2ac42ee8bdfdffdf158862bfa0b7797509849cb396dec7a8253b837e7"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-1/origin.jsonl",
+        "sha256": "760bf0245e742cb52aab48c4338a8b7fabe6144caaa359ee0b02a9f2b1d96ac9"
+      },
+      {
+        "bytes": 16191,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-3000/analysis.json",
+        "sha256": "6aa3fdf088f7ad9cdc135c0ec7c30c239bcb110ee1f2700559965343fd312cd1"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-3000/origin.jsonl",
+        "sha256": "37b87e96f6988729891ae449413f9b6237520cff808fb234757208ce0ba9efac"
+      },
+      {
+        "bytes": 16381,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-1/analysis.json",
+        "sha256": "b576e3c6a10230477e70cb1d962f88815156f753396bfc7fada439f4ff373610"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-1/origin.jsonl",
+        "sha256": "7e6c71cd27c78e8c283a44b70437194b8c16c20e0a4f451e879cc02c0282811b"
+      },
+      {
+        "bytes": 16084,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-3000/analysis.json",
+        "sha256": "1e3039caafd48989584f05760f43920b8ce67f65d1afab17ec0380c7163af591"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-3000/origin.jsonl",
+        "sha256": "d432006824d8d0ae25c4bc3a3b65a2573be46ad09abc95eb8e5d06f04ffadbb0"
+      },
+      {
+        "bytes": 16377,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-1/analysis.json",
+        "sha256": "75190f2f18b1c1d7cb2a3fc01afe9dd9d90137917a5ae6cf5951563cf6c50150"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-1/origin.jsonl",
+        "sha256": "468d212b3f9c04337dbb6c905c5f8ecd898adcd543c641ae5b108e3ec19bf2e9"
+      },
+      {
+        "bytes": 16188,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-3000/analysis.json",
+        "sha256": "62d511cfe69f2a3c4343e1f65da4a923c43cc5fb8c07a9b86fcb4e7b9966d8f4"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-3000/origin.jsonl",
+        "sha256": "daa0c23fc247200ac68c40c4a0f486d6b2eb193a36a0b6828ed6a096f4a01a2f"
+      },
+      {
+        "bytes": 16383,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-1/analysis.json",
+        "sha256": "c204e92e28d77009590d0a62bfb9c7615a3d8aadfe9c0115bcd3bd2709877b11"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-1/origin.jsonl",
+        "sha256": "afdcff2649f4fa0b48fbffd3684ff1d898db4ee528bf28b6805e3ecff1e07d07"
+      },
+      {
+        "bytes": 16185,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-3000/analysis.json",
+        "sha256": "0c24e34caa3d5af092769348c42b77d7c7e7a6aad138faee7742a5df56ee8add"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-3000/origin.jsonl",
+        "sha256": "56f833aba57eaf0e69e3b33ef0105c4f589a993f38a7b15850f9d5790d4f4dbc"
+      },
+      {
+        "bytes": 16382,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-1/analysis.json",
+        "sha256": "8bafca43130b66309ca4136e71794295bb56ea60504953d79c03874051bb382c"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-1/origin.jsonl",
+        "sha256": "095734dec00452fff3acf48f8428bd10bec50a929420155d463be51c1832fbd2"
+      },
+      {
+        "bytes": 16185,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-3000/analysis.json",
+        "sha256": "04900a903d2205757a34df214845a72f214b7834a78b6b8ce1f9a2f9355691fc"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-3000/origin.jsonl",
+        "sha256": "0457d554f838ed4bc69d203997ea440c36add56b0c288a01a9f81ad35f7356cd"
+      },
+      {
+        "bytes": 16382,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-1/analysis.json",
+        "sha256": "3aaaa70bf15335a33d747108f358636313d85e7026b9f272fbf4e0d1bb2c0eb2"
+      },
+      {
+        "bytes": 3555,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-1/origin.jsonl",
+        "sha256": "0fae899d4979cef4a29cdbc0e381483fda07eb88d7d3db934ecaee65aa2258d1"
+      },
+      {
+        "bytes": 16084,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-3000/analysis.json",
+        "sha256": "5579a6c1ed0bb5949d8096fc7a4f38109bc4d03790db27bf45a7ccedda007974"
+      },
+      {
+        "bytes": 1346,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-3000/origin.jsonl",
+        "sha256": "b1ed7f92834e4c0326d6898af8def48a24010259a0d2da15de2004dffb052c63"
+      },
+      {
+        "bytes": 16378,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-1/analysis.json",
+        "sha256": "5fa9b384c45c6b41e2f4b17668648452ce6b972e676309a6629f4bfe129da22f"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-1/origin.jsonl",
+        "sha256": "2c425f153d65df2381e09c4b82ed2f6340bef3220e3102fa1de074a93e8fccae"
+      },
+      {
+        "bytes": 16185,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-3000/analysis.json",
+        "sha256": "73ae98b7a4a99c9c20185bb271d6b18f6bd6ac52a9313bd5860e10454bb49585"
+      },
+      {
+        "bytes": 2081,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-3000/origin.jsonl",
+        "sha256": "1fef7eb2492f16ee70bed8f26b50ea3049516931fc3ff41747c09b021be2682d"
+      },
+      {
+        "bytes": 16377,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-1/analysis.json",
+        "sha256": "05b23422fddf72c97f417e89e1dd87ccb75e8016dfb7a011c8ba1f8b2ae18c87"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-1/origin.jsonl",
+        "sha256": "dc0fcdeca08d004d2483623f1d35066f221633caa8f15ef2fb50f10e066676ad"
+      },
+      {
+        "bytes": 16185,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-3000/analysis.json",
+        "sha256": "eaee873d54db45d2ebde496fba726d0272576b99b94ef0db271d96e0d6ccd8a4"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-3000/origin.jsonl",
+        "sha256": "069e3a70695f82bc69fbcd4cf95b8b65e0850cc524ae91a4598f5f52eab68e5e"
+      },
+      {
+        "bytes": 16379,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-1/analysis.json",
+        "sha256": "57b7066ec5e161aba553decd396e36e67601b2e23b5b2dc2b252dfc9bdf3c320"
+      },
+      {
+        "bytes": 3557,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-1/origin.jsonl",
+        "sha256": "886a1b8eb9a225fe67439bf7482b28c7fade54896afa5bf172b59c739377c5f1"
+      },
+      {
+        "bytes": 16184,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-3000/analysis.json",
+        "sha256": "32c1acd17e7978cdcded50a3edc3767f11616c74f5c47270f5ad2bb73c422313"
+      },
+      {
+        "bytes": 2083,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-3000/origin.jsonl",
+        "sha256": "468c982c9c1281953c173df99513da657c6e05f60689d04494343f3e658284fe"
+      },
+      {
+        "bytes": 16381,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-1/analysis.json",
+        "sha256": "24da3b10973f4cbeb45514bfc88a21c5c1cffb1e7eb139f3c0b6a19843cfe19b"
+      },
+      {
+        "bytes": 3556,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-1/origin.jsonl",
+        "sha256": "a0e54ce9ebd16eb52539be444fe3f04ca90466b8ba01a1de1d73e5c95e58827a"
+      },
+      {
+        "bytes": 16186,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-3000/analysis.json",
+        "sha256": "3dceddf6f358d49f9916ff4756afd1389ccd47dd6e94bd52fec10b35c3bd6b9f"
+      },
+      {
+        "bytes": 2082,
+        "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-3000/origin.jsonl",
+        "sha256": "0fa7287c0cf7bb841551e7ad52cd061db1f48e6a856ef2028a0d8b330a187c99"
+      }
+    ],
+    "study_plan": {
+      "path": "experiments/evidence/edc-cache-crossover-plan/study-plan.json",
+      "sha256": "a93b48b0dacba2e45f577659e3cb88c7fe287c3656ffe3254f6dd63b179fac71"
+    }
+  },
+  "interpretation": "This same-stack prospective crossover identifies the effect of the configured cache-validity change on exposure frequency and request multiplicity. If both b estimates are zero, reducing q does not make a residual observed fetch less presentation-specific at the empirical point.",
+  "pair_level_results": [
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16384,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-1/analysis.json",
+            "sha256": "ad8ca1f823571bae12052cbc1a2f3b2c6973a8cf42a57dc129c8d226c4d5e146"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-1/origin.jsonl",
+            "sha256": "b0c1e766e9c232d8aba17185ff1d66324e4c0b26cd83406ed87fd6f37bdfaf74"
+          },
+          "q": 1.0,
+          "run_id": "ee3c999f-c6be-4fd3-9956-9f3e42e3a0ad",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16186,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-3000/analysis.json",
+            "sha256": "641629ca26d3b2865b55d5b5ec839a840ad86db0aa6d8210c8c74b3eaccd83e4"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-001/cache-3000/origin.jsonl",
+            "sha256": "6479073f1107e57fccf315b6ed6898ad082338f089a7a2ac825c64c7ffe9018c"
+          },
+          "q": 0.5,
+          "run_id": "c2ea7ac6-9397-47ae-b146-5c86f533ec90",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 1,
+      "pair_id": "0bc4864a-c177-c5eb-f7ad-9d27106f0721",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-001-a287dbf3810c47c1aea22a5815469968"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16381,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-1/analysis.json",
+            "sha256": "9f861eb3cff90cbba7584ff36251a315ff8d1e94afdab7d07f0314cf5791e0d5"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-1/origin.jsonl",
+            "sha256": "f7bfcc82416d12a648da7f7a602aa1dd0dfda23d4c260044a9c01445bcc5bb3b"
+          },
+          "q": 1.0,
+          "run_id": "51b125d6-072c-4f0c-8022-e83776310889",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16092,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-3000/analysis.json",
+            "sha256": "b5330d6bb9bfe5e48a298b42fbc2a348e1623e0060bb7ce03e384a0835d62d0f"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-002/cache-3000/origin.jsonl",
+            "sha256": "653842ddc0524c229ef0788fbf4e2e78e9f0e026c7af430879704e7011632905"
+          },
+          "q": 0.25,
+          "run_id": "66ccf7b4-1986-4917-91f8-42856da62ddb",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 2,
+      "pair_id": "fca0ed47-1988-eccc-fe9a-9063d21d3ca2",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-002-c1bde80abb63ddfa6c79fe3ad8ee462d"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16387,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-1/analysis.json",
+            "sha256": "1f25fe273e29db195b8b42cb9796f83387415f03eb9f6e1b4cb9e339dd464b61"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3555,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-1/origin.jsonl",
+            "sha256": "9fbc0fa8a2f01fe492d1b4faab4b2bfdb51b3a543e22609ce15ca8cc6662f69e"
+          },
+          "q": 1.0,
+          "run_id": "1605c9de-476c-4262-a98e-9fae88bda094",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16186,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-3000/analysis.json",
+            "sha256": "bdc906204f72e1dd54c9d8e4122edb113a76bd9cf8967712a325bc07ad2a410c"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-003/cache-3000/origin.jsonl",
+            "sha256": "f18073e6c49eeca57db0514c9620363f1552c2299b8a1b30757fe6bed6a9302c"
+          },
+          "q": 0.5,
+          "run_id": "1dcb4e33-4748-4e81-8147-5a17c360aff5",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 3,
+      "pair_id": "64de614a-0c3a-3789-7b3a-1527105914c6",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-003-3b36063d7e5a8103ef46a24b6b65e55f"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16383,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-1/analysis.json",
+            "sha256": "e335a9d2e6487bf28c749b6a7e3dfe89bdce2ea3d7fd434d04f973409f8000bc"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-1/origin.jsonl",
+            "sha256": "447cb7108cb5c2763a4f74bbfdd1c72d6023669dc7fcc0912d5202dda0c49d93"
+          },
+          "q": 1.0,
+          "run_id": "632f6cb1-e4d5-4b63-9432-d5df82818d60",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16089,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-3000/analysis.json",
+            "sha256": "51f9e27c20e34a84484933780bbf19b04c974250fdcc39f2c19f402026e28440"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1345,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-004/cache-3000/origin.jsonl",
+            "sha256": "d978d64487f9d14a05d066d829fc505ca1ebeb969647e7e9a6b2440dc79e3010"
+          },
+          "q": 0.25,
+          "run_id": "86a549f6-6e36-4e22-a483-00913842e8a3",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 4,
+      "pair_id": "06ebeed5-cc4f-111f-5645-1067aebb44b9",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-004-685465f2aa7561e0446d52ff7bcbd4ba"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16382,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-1/analysis.json",
+            "sha256": "85d4dbf2d8aa2495da5fcf57c1a99f5ba32bb018b0ab20c74672f0e5776b0a5c"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3555,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-1/origin.jsonl",
+            "sha256": "1def7638f31046c5452e0ad9d6298c67f2dc59881cd0ea9a099661309540179d"
+          },
+          "q": 1.0,
+          "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16090,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-3000/analysis.json",
+            "sha256": "b826b8284930ae471aea511b54a8ab0265ff68ddd4ec5cd890e19eb73cd3c013"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-3000/origin.jsonl",
+            "sha256": "9ff9b8adfdbb9b604251c7a6a480bbcb486faabf69bee75c4c1e49bf55c5bcd6"
+          },
+          "q": 0.25,
+          "run_id": "5876f27a-a2a3-4b6b-9ad5-f2404d3e9968",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 5,
+      "pair_id": "7341ecb7-2356-e73d-cf8e-b0eac04c65d2",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-005-5dcf9d18fc4109434e97922c5f40bf0f"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16384,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-1/analysis.json",
+            "sha256": "43c4ee284b19274e3b10f8c51a047528345be68c1dfae024134d67f04a3cc111"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3554,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-1/origin.jsonl",
+            "sha256": "ee34dbe383a43183dfecafa6345c84787ca95b18cf976e708825e318e1ba8e57"
+          },
+          "q": 1.0,
+          "run_id": "2c3511c2-7a3d-428d-b67e-0d02b4dfc3e5",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16188,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-3000/analysis.json",
+            "sha256": "f81e53bc758429cd2237be5520974d1c015620f9a78b90db038491599babd1ed"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-006/cache-3000/origin.jsonl",
+            "sha256": "11fb1a4a79fb7ffbb4d14d56d47623c5054f0586365bf4d32e695efd6f383469"
+          },
+          "q": 0.5,
+          "run_id": "529435d2-79fd-4727-967f-4ba8bc6b225f",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 6,
+      "pair_id": "f044f6a8-2e4c-356d-04a3-27f5acb4ef01",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-006-0b360ab9132dd41373b7a53669e72142"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16381,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-1/analysis.json",
+            "sha256": "184ee08fde9cef00184a05e3e39f7eb5331c67ee06e13659dec2b5f8fb20aa08"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-1/origin.jsonl",
+            "sha256": "fe9798a4ec4506241cdb5449ce3cf77f7021916154d8dfe9c85fd3235dfe35c1"
+          },
+          "q": 1.0,
+          "run_id": "04f08cda-3efb-4fa1-9bc6-a9a85e71b8db",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16191,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-3000/analysis.json",
+            "sha256": "1271c70569a376f8dd19559f2e184d260a3de07e690beb019e4f6fcec221f3f0"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-007/cache-3000/origin.jsonl",
+            "sha256": "d08984fd4b5c5f93cfdb126edab97cef6809c3e7529f63bce6b1d268d5ed1dda"
+          },
+          "q": 0.5,
+          "run_id": "84b22c9e-3628-4172-900d-397e544c3093",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 7,
+      "pair_id": "bcfbe914-75cf-f848-8aa7-c606da9df038",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-007-45236edf630cd406b4f8e947759e03ee"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16382,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-1/analysis.json",
+            "sha256": "4f6d565c2e329f46e9f48b44c4ca1805d81b8926cd82f3b8d5e351101b88f8e8"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-1/origin.jsonl",
+            "sha256": "0fd0a0e0fa3264d1c9e3e13a0ba84f454592c2f0da3623458151b88832e85a91"
+          },
+          "q": 1.0,
+          "run_id": "f9dc1ffc-36f4-41f7-8872-4a86d84994e7",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16091,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-3000/analysis.json",
+            "sha256": "8f7438ad675a0a544b4e38ddd2dab1c323dbeedacc03554c70f5f7f6df027670"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1345,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-008/cache-3000/origin.jsonl",
+            "sha256": "489c0d84553b88e2bf1b4b73e7b206b71fb4d4bdd4895219ca57a2b468a97ddd"
+          },
+          "q": 0.25,
+          "run_id": "703026e8-284a-4c53-8856-3c59cf6e7579",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 8,
+      "pair_id": "ff33fc45-7358-c9ac-bdf2-ae50993e62c3",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-008-a11fcc1db9e280a0cafad7f3ae7c4005"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16381,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-1/analysis.json",
+            "sha256": "af9b7598ca6c33d78fcfeadb6b46a9a857aff195b4eb33e6a9e71ec74f682079"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3555,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-1/origin.jsonl",
+            "sha256": "e4f432b9362b13aa402e2023ad0bef9bcc0df5d0890988f3d0784d3a8801260c"
+          },
+          "q": 1.0,
+          "run_id": "d30ce921-421f-43f8-a6a9-bf362e5a80e5",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16091,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-3000/analysis.json",
+            "sha256": "cad0a86d16a6ccefd45743280e3a988fe1eea21ad369887f851b9ba7ca19a1e9"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-009/cache-3000/origin.jsonl",
+            "sha256": "c263e2fcc1920d7d5a8b1cd7190f196e9981583583682532d27e396521f84b36"
+          },
+          "q": 0.25,
+          "run_id": "e3d97614-29db-4061-a8ba-c3883d2fca46",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 9,
+      "pair_id": "92cf3a15-9737-3d2f-1ca9-765989e36700",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-009-a4b297fc5e527d4ccebb7bde083235ff"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16385,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-1/analysis.json",
+            "sha256": "edfc42aa41f715426f645e749852930bfc1ac8e8a0c8d261cdfd9f795f001329"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-1/origin.jsonl",
+            "sha256": "94762ea8404c02821c202e0e37b9e0ff600cf602d54f35c77ada53aed56ceb01"
+          },
+          "q": 1.0,
+          "run_id": "92a3560a-bec4-4ead-89b6-05ea3133bbf0",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16189,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-3000/analysis.json",
+            "sha256": "036c924092a3a247e4351b562f3ae9b5073225f2124010da90cf2b3401c833b4"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-010/cache-3000/origin.jsonl",
+            "sha256": "053daec5562192be19a951693b59a25d872445ec910e30bd892668643b4a43a5"
+          },
+          "q": 0.5,
+          "run_id": "58ebaf71-6448-438d-b459-c0663aabcede",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 10,
+      "pair_id": "5a2c8dfd-d68a-e427-2879-7f0c8faef59f",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-010-46a7963fcf4dfebbf66621e7c614100b"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16386,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-1/analysis.json",
+            "sha256": "3e0290cabac5dd5d475482b01699af6b6adec377d448891ba15e011c8cd8f067"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3555,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-1/origin.jsonl",
+            "sha256": "a5809f0d80bbbec4fffa44fc1670e80d4c14d79e043a31bcec2ea0cabfa6c471"
+          },
+          "q": 1.0,
+          "run_id": "32feb363-3b08-4aec-9d4d-4124cdbabde9",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16192,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-3000/analysis.json",
+            "sha256": "db28503ae58356888afa0cf2247560a803c58153a31f8a67151e83a515500bf6"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-011/cache-3000/origin.jsonl",
+            "sha256": "9ca62984e2df53832f809f58c108a8b3bc63ed4d26ffdd74ebd523d5bb0dd6fa"
+          },
+          "q": 0.5,
+          "run_id": "7e62203b-7dbe-4df5-acc4-891205ef84bf",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 11,
+      "pair_id": "d19fff30-b20f-9ac2-ae91-782543162d5d",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-011-dafcb4644e6bd9be291ce8c5271351c6"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16387,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-1/analysis.json",
+            "sha256": "7a9932c2b174ae6235c457d78c19e7faca1b85accd75711fa29acf2fd8117638"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-1/origin.jsonl",
+            "sha256": "259a7b6012fbaeba084ec013607f909692d2fd2656ffe3c5060d13c86f7ebacc"
+          },
+          "q": 1.0,
+          "run_id": "97809e24-e3bc-47ba-9cb7-82a796d344a2",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16186,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-3000/analysis.json",
+            "sha256": "2174c28ed33520f20e70b9394def16bc6d30c1a512b366bb7bad804bd5e2a4fd"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-012/cache-3000/origin.jsonl",
+            "sha256": "0e29cda53ef75786d19a4fc3a6183dbc0d22be2c945c3053f6c157f983d1cd7c"
+          },
+          "q": 0.5,
+          "run_id": "acaeaaf1-8dfc-4a69-9b00-1f568c2a1d39",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 12,
+      "pair_id": "f3e3eda0-f392-5633-dbe0-2d0b390a1898",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-012-526ebb7a21f84436baa161d5769fd8b9"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16387,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-1/analysis.json",
+            "sha256": "0f428a4fb74c66dcdda4cf77987a6daf0ddd666abc1588653ed820325ead687b"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3555,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-1/origin.jsonl",
+            "sha256": "615f7167367dd0d186d5db63e95bbfb62e0fafb62423150374c9b33c38e1d302"
+          },
+          "q": 1.0,
+          "run_id": "cd227f1e-1918-402e-970f-ba1f0b737e43",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16087,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-3000/analysis.json",
+            "sha256": "7e937ff05eb79c9f43dd2754e4ff4578cf8f5a5aaa2334b4601c2cb6e0a2dc4f"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-013/cache-3000/origin.jsonl",
+            "sha256": "6dee6306821ca51b8ce4d8580231b270745e0a9cdeb1e0844d78b94586b2250b"
+          },
+          "q": 0.25,
+          "run_id": "93ea6285-8d7a-4b2c-a428-a16958eb4087",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 13,
+      "pair_id": "0fcac2a5-a724-ae47-ef9c-af655499ca70",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-013-d4c11123638a7e0ac9b9b91058a8ccbc"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16390,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-1/analysis.json",
+            "sha256": "1106d1483a29a039b432c1432eff7750c83ecdc44a2aff31d5629b2bdcfc2c65"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-1/origin.jsonl",
+            "sha256": "22196887f723dd6eede4ddf9cefff06db8224255aefa2a8a3c0dd765b44db374"
+          },
+          "q": 1.0,
+          "run_id": "bc88d02c-80da-4d64-9c47-5cda24a7ef96",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16094,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-3000/analysis.json",
+            "sha256": "905cda24b6ea17a27a4729c49c8f097831c498244d2c8076275eb223fb609ccb"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-014/cache-3000/origin.jsonl",
+            "sha256": "aecf730fbddfa806e3a8b3acec87d238d810f1b5984af19fe0ea7917a0c3bbd6"
+          },
+          "q": 0.25,
+          "run_id": "fd937693-5f0a-4c28-a233-2a8cbefea27d",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 14,
+      "pair_id": "12f7b299-c960-5d26-52e2-610222385331",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-014-930c722ba5bf3748495efd537e4eba68"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16383,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-1/analysis.json",
+            "sha256": "df0ab0ac239518c3a4b57394883c16e262d15e59ee441e317f261a97847b6e04"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-1/origin.jsonl",
+            "sha256": "919c5f3d48b97a4a949b35a46b09c4e3a6ffbc9dc67dc150603a704ff96dfd34"
+          },
+          "q": 1.0,
+          "run_id": "07b0777c-f2e8-4e4c-8316-d10d33ff58e4",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16092,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-3000/analysis.json",
+            "sha256": "17677c316560252c503b58826d67964884b75951a7576e4ec132cebc913955dc"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-015/cache-3000/origin.jsonl",
+            "sha256": "16c00562ec73e6f2e3e0be52e8078df9124bfebd1a1ccc3781817b32f07ee839"
+          },
+          "q": 0.25,
+          "run_id": "733c1325-866e-4340-b961-f4062756f806",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 15,
+      "pair_id": "44d9726c-32bc-3b1b-dc5d-a650db8287c8",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-015-82d1190b8573692119a033b41ad88085"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16386,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-1/analysis.json",
+            "sha256": "889e2090dbd181f796782f3b8b51c9281932dc7f4a30c1a8ae7a385408a558cb"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-1/origin.jsonl",
+            "sha256": "c181d7b9515ab6b4d3d8634467213273d493edf469a2bc19218015324dc5d5a2"
+          },
+          "q": 1.0,
+          "run_id": "01605df9-94dc-4981-9eb7-d6d730453750",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16187,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-3000/analysis.json",
+            "sha256": "f55f044743095030b7dfa33b82623fd0cd93f165453970969faf909c386f7030"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-016/cache-3000/origin.jsonl",
+            "sha256": "1f1ed11145cd0a94599e28b5085f0cf64273e3ac6b0e9a4574aa7acd224b2398"
+          },
+          "q": 0.5,
+          "run_id": "222dfcf9-bed8-4761-b669-5da45710b964",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 16,
+      "pair_id": "5cb2eed9-411e-d54e-8679-b4496d1f54b1",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-016-cccc0533a058811ddd89f1415728f08d"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16380,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-1/analysis.json",
+            "sha256": "a3f649a745cb45a1bdd70e7c657a182a154efa78db498f066b2a352efdfee96c"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-1/origin.jsonl",
+            "sha256": "96031d968c120cc8366d017d6cbdf160204d653ab1e95ee9c53080ada2702fde"
+          },
+          "q": 1.0,
+          "run_id": "9170ebc6-d461-4ab2-8454-274b5a3d77cb",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16193,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-3000/analysis.json",
+            "sha256": "adad4e3e85cacedd236e78c4e0ac967f82e868dfbfcddd7ac87cd54004d7cfae"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-017/cache-3000/origin.jsonl",
+            "sha256": "1e8673d85fcb56b7d0473c8ffb9b75faa35c9d9f33d906a3be8f84a4296bb862"
+          },
+          "q": 0.5,
+          "run_id": "bc9b6b4b-6604-4267-b986-1a196a843fb0",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 17,
+      "pair_id": "b17306a1-de81-4067-753b-4afac762bb86",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-017-f356b248f3bed85bdc0336e1d050703a"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16380,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-1/analysis.json",
+            "sha256": "6b03af62829c1f5ec23bedee3824a291da245fa66cedd4b53a02614a12ff0284"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-1/origin.jsonl",
+            "sha256": "3e9926971dcf155a50d77511e3c1dc1cef652b3a124e3146cff48814354ede20"
+          },
+          "q": 1.0,
+          "run_id": "a1a533e5-5d39-44cc-9905-5e00070aa1c6",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16192,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-3000/analysis.json",
+            "sha256": "2c1e1270b93dcad4b2be97d3385db5f418619ab5b4a63c747a534f2fd49582f6"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-018/cache-3000/origin.jsonl",
+            "sha256": "5d9b674a97d38b577dda15f8e893c37c25a29ae21a3a2459fe40c8760be9f063"
+          },
+          "q": 0.5,
+          "run_id": "0989c900-b6d2-430f-8023-99720f845df4",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 18,
+      "pair_id": "072672d8-3bde-96bc-7139-6bafd7a9108f",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-018-7432b57f7d44aa2a0781a8498d817da5"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16382,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-1/analysis.json",
+            "sha256": "f6564ded10d7ae45da2bc77b4376995037631b4b608de50f605391608ac3fbbe"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-1/origin.jsonl",
+            "sha256": "0caa56ad29b2e4f9b1f0d25cf31c5e005259f615a865acfc5ef8506a2ea30e3a"
+          },
+          "q": 1.0,
+          "run_id": "75e439af-e750-4960-8b5e-4af7e043078d",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16092,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-3000/analysis.json",
+            "sha256": "76475849cb09356fce653d93d65b27120c64335982ae189e025b6e6e13a56445"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-019/cache-3000/origin.jsonl",
+            "sha256": "47d11e9faa15b613d6975bf3bf1176f1bc23e1699c9bcbec31ae117342ca197f"
+          },
+          "q": 0.25,
+          "run_id": "52f34270-786c-4a4b-9a1f-f9c1153f1e20",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 19,
+      "pair_id": "9e03f348-7067-ea60-e2bc-42f3f8464606",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-019-d90f4b904e2a15c3b9d71c38f29c5eb2"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16382,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-1/analysis.json",
+            "sha256": "0354de7776f505a94ed5e14e613bf5745c1785376d71f256e9205a8fb776755b"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-1/origin.jsonl",
+            "sha256": "c555d2f280ffb24d44e2594fd9db0f743ebcf6960f03f7637fbf10746139a6fa"
+          },
+          "q": 1.0,
+          "run_id": "bc48e3f6-c60c-4683-b73e-4009f26db99f",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16192,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-3000/analysis.json",
+            "sha256": "73230217930d4257c708d688a3f643603dae8a3e927a461f64d695774f1ee849"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-020/cache-3000/origin.jsonl",
+            "sha256": "65a98b27df9536f40ddc69c2b80708dd9fb5bd5c4569bcda2cb244370a818c60"
+          },
+          "q": 0.5,
+          "run_id": "1269dd58-504f-4b89-8675-6e5d15ee6dbe",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 20,
+      "pair_id": "df0e0058-7c8d-9176-39c2-2ee92d0c8e4c",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-020-9687f62b1bbafc0d31f63cd60d99e0a5"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16389,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-1/analysis.json",
+            "sha256": "fd775bd2ac42ee8bdfdffdf158862bfa0b7797509849cb396dec7a8253b837e7"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-1/origin.jsonl",
+            "sha256": "760bf0245e742cb52aab48c4338a8b7fabe6144caaa359ee0b02a9f2b1d96ac9"
+          },
+          "q": 1.0,
+          "run_id": "993cc145-8ef5-426a-be29-8e8c61ddc6dd",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16191,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-3000/analysis.json",
+            "sha256": "6aa3fdf088f7ad9cdc135c0ec7c30c239bcb110ee1f2700559965343fd312cd1"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-021/cache-3000/origin.jsonl",
+            "sha256": "37b87e96f6988729891ae449413f9b6237520cff808fb234757208ce0ba9efac"
+          },
+          "q": 0.5,
+          "run_id": "16a547b5-9e16-4d88-b457-a092bfeac509",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 21,
+      "pair_id": "2c6a8f02-69b7-1277-aa42-51fcde49247b",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-021-576bdd4dbb2c63990b9a33e156f33f6c"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16381,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-1/analysis.json",
+            "sha256": "b576e3c6a10230477e70cb1d962f88815156f753396bfc7fada439f4ff373610"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-1/origin.jsonl",
+            "sha256": "7e6c71cd27c78e8c283a44b70437194b8c16c20e0a4f451e879cc02c0282811b"
+          },
+          "q": 1.0,
+          "run_id": "b71a73d6-5942-4beb-b4e2-1c5339cc62cf",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16084,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-3000/analysis.json",
+            "sha256": "1e3039caafd48989584f05760f43920b8ce67f65d1afab17ec0380c7163af591"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-022/cache-3000/origin.jsonl",
+            "sha256": "d432006824d8d0ae25c4bc3a3b65a2573be46ad09abc95eb8e5d06f04ffadbb0"
+          },
+          "q": 0.25,
+          "run_id": "d43a9a2e-dfa4-4437-a7f2-397e919cf483",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 22,
+      "pair_id": "a3add7fe-32c2-5271-633a-7030f553b92c",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-022-efa10d397c37dcedf8da6c3d86212ff9"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16377,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-1/analysis.json",
+            "sha256": "75190f2f18b1c1d7cb2a3fc01afe9dd9d90137917a5ae6cf5951563cf6c50150"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-1/origin.jsonl",
+            "sha256": "468d212b3f9c04337dbb6c905c5f8ecd898adcd543c641ae5b108e3ec19bf2e9"
+          },
+          "q": 1.0,
+          "run_id": "4a42f828-2bb3-4592-beed-5ca00e38820d",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16188,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-3000/analysis.json",
+            "sha256": "62d511cfe69f2a3c4343e1f65da4a923c43cc5fb8c07a9b86fcb4e7b9966d8f4"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-023/cache-3000/origin.jsonl",
+            "sha256": "daa0c23fc247200ac68c40c4a0f486d6b2eb193a36a0b6828ed6a096f4a01a2f"
+          },
+          "q": 0.5,
+          "run_id": "4fa2350f-542b-4e1f-a873-7c870be4968f",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 23,
+      "pair_id": "78171974-8a5c-01a7-7e0c-1e5bab31078f",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-023-3127125f3f82613d7e8773802f6b1201"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16383,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-1/analysis.json",
+            "sha256": "c204e92e28d77009590d0a62bfb9c7615a3d8aadfe9c0115bcd3bd2709877b11"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-1/origin.jsonl",
+            "sha256": "afdcff2649f4fa0b48fbffd3684ff1d898db4ee528bf28b6805e3ecff1e07d07"
+          },
+          "q": 1.0,
+          "run_id": "cc974b80-1854-4731-9e8e-83d2d5068231",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16185,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-3000/analysis.json",
+            "sha256": "0c24e34caa3d5af092769348c42b77d7c7e7a6aad138faee7742a5df56ee8add"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-024/cache-3000/origin.jsonl",
+            "sha256": "56f833aba57eaf0e69e3b33ef0105c4f589a993f38a7b15850f9d5790d4f4dbc"
+          },
+          "q": 0.5,
+          "run_id": "7fc42fbc-625f-4572-a163-3b443b1eec3b",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 24,
+      "pair_id": "49ee6af7-d28f-4a3e-5896-a7ab3bd3c26e",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-024-04315a97cfaa6bea754f1de2c199c864"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16382,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-1/analysis.json",
+            "sha256": "8bafca43130b66309ca4136e71794295bb56ea60504953d79c03874051bb382c"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-1/origin.jsonl",
+            "sha256": "095734dec00452fff3acf48f8428bd10bec50a929420155d463be51c1832fbd2"
+          },
+          "q": 1.0,
+          "run_id": "c2b3bc11-7595-4bb4-8bc5-0d914479801a",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16185,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-3000/analysis.json",
+            "sha256": "04900a903d2205757a34df214845a72f214b7834a78b6b8ce1f9a2f9355691fc"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-025/cache-3000/origin.jsonl",
+            "sha256": "0457d554f838ed4bc69d203997ea440c36add56b0c288a01a9f81ad35f7356cd"
+          },
+          "q": 0.5,
+          "run_id": "59a8c27a-8498-4767-b969-cf172fc7bab0",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 25,
+      "pair_id": "9d6d36f1-81fc-1423-2939-07058f5f1aef",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-025-7d96158e92c44bde8830dcae9fe70e5b"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16382,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-1/analysis.json",
+            "sha256": "3aaaa70bf15335a33d747108f358636313d85e7026b9f272fbf4e0d1bb2c0eb2"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3555,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-1/origin.jsonl",
+            "sha256": "0fae899d4979cef4a29cdbc0e381483fda07eb88d7d3db934ecaee65aa2258d1"
+          },
+          "q": 1.0,
+          "run_id": "d6dcbb0c-9d8f-4a5f-b10a-646c17e0b4f3",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16084,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-3000/analysis.json",
+            "sha256": "5579a6c1ed0bb5949d8096fc7a4f38109bc4d03790db27bf45a7ccedda007974"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 1346,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-026/cache-3000/origin.jsonl",
+            "sha256": "b1ed7f92834e4c0326d6898af8def48a24010259a0d2da15de2004dffb052c63"
+          },
+          "q": 0.25,
+          "run_id": "eedd7cc2-3bfa-4e58-8eb0-424741885330",
+          "status_origin_gets": 1,
+          "status_windows": 4,
+          "status_windows_with_fetch": 1
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.25,
+      "ordinal": 26,
+      "pair_id": "d694325b-e121-5044-8eed-1457067c091e",
+      "paired_q_difference": 0.75,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.25,
+      "schedule_seed": "edc-cache-crossover-026-f5c34b9706ccd72501d3c2ed5cdbc2c9"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16378,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-1/analysis.json",
+            "sha256": "5fa9b384c45c6b41e2f4b17668648452ce6b972e676309a6629f4bfe129da22f"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-1/origin.jsonl",
+            "sha256": "2c425f153d65df2381e09c4b82ed2f6340bef3220e3102fa1de074a93e8fccae"
+          },
+          "q": 1.0,
+          "run_id": "9824ff38-ecbc-4896-8c82-502207a2b0ab",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16185,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-3000/analysis.json",
+            "sha256": "73ae98b7a4a99c9c20185bb271d6b18f6bd6ac52a9313bd5860e10454bb49585"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2081,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-027/cache-3000/origin.jsonl",
+            "sha256": "1fef7eb2492f16ee70bed8f26b50ea3049516931fc3ff41747c09b021be2682d"
+          },
+          "q": 0.5,
+          "run_id": "f058a3b8-d458-4fbb-bd7c-cbf9a2129d7c",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 27,
+      "pair_id": "24d87fc2-7e84-8d6a-96ae-ee83df51cd66",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-027-29f37639335b74609d3e204089084b07"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16377,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-1/analysis.json",
+            "sha256": "05b23422fddf72c97f417e89e1dd87ccb75e8016dfb7a011c8ba1f8b2ae18c87"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-1/origin.jsonl",
+            "sha256": "dc0fcdeca08d004d2483623f1d35066f221633caa8f15ef2fb50f10e066676ad"
+          },
+          "q": 1.0,
+          "run_id": "5ce8f438-f5ae-4643-8507-adff0456bd43",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16185,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-3000/analysis.json",
+            "sha256": "eaee873d54db45d2ebde496fba726d0272576b99b94ef0db271d96e0d6ccd8a4"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-028/cache-3000/origin.jsonl",
+            "sha256": "069e3a70695f82bc69fbcd4cf95b8b65e0850cc524ae91a4598f5f52eab68e5e"
+          },
+          "q": 0.5,
+          "run_id": "4306124e-d735-4aa4-a960-17fb125d653a",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 28,
+      "pair_id": "ba5be0ab-c4a1-5f80-43b6-e5601fe3d99e",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-028-4bd3fb1b54a960128a41a85988e65b4b"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16379,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-1/analysis.json",
+            "sha256": "57b7066ec5e161aba553decd396e36e67601b2e23b5b2dc2b252dfc9bdf3c320"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3557,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-1/origin.jsonl",
+            "sha256": "886a1b8eb9a225fe67439bf7482b28c7fade54896afa5bf172b59c739377c5f1"
+          },
+          "q": 1.0,
+          "run_id": "7c0ecaaa-9879-4aee-b120-dfa0a7089d60",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16184,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-3000/analysis.json",
+            "sha256": "32c1acd17e7978cdcded50a3edc3767f11616c74f5c47270f5ad2bb73c422313"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2083,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-029/cache-3000/origin.jsonl",
+            "sha256": "468c982c9c1281953c173df99513da657c6e05f60689d04494343f3e658284fe"
+          },
+          "q": 0.5,
+          "run_id": "c830970a-5943-4b68-ad99-259c84f626ec",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 29,
+      "pair_id": "c6c3d5eb-411b-a407-8e0f-992f639fad86",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-029-a800a2771b1959353a43a0ead2298e54"
+    },
+    {
+      "b_1ms": 0.0,
+      "b_3000ms": 0.0,
+      "cells": {
+        "1": {
+          "analysis": {
+            "bytes": 16381,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-1/analysis.json",
+            "sha256": "24da3b10973f4cbeb45514bfc88a21c5c1cffb1e7eb139f3c0b6a19843cfe19b"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 3556,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-1/origin.jsonl",
+            "sha256": "a0e54ce9ebd16eb52539be444fe3f04ca90466b8ba01a1de1d73e5c95e58827a"
+          },
+          "q": 1.0,
+          "run_id": "5968d6cf-ecf1-495e-804e-a82175d62326",
+          "status_origin_gets": 4,
+          "status_windows": 4,
+          "status_windows_with_fetch": 4
+        },
+        "3000": {
+          "analysis": {
+            "bytes": 16186,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-3000/analysis.json",
+            "sha256": "3dceddf6f358d49f9916ff4756afd1389ccd47dd6e94bd52fec10b35c3bd6b9f"
+          },
+          "b": 0.0,
+          "control_windows": 8,
+          "control_windows_with_fetch": 0,
+          "origin": {
+            "bytes": 2082,
+            "path": "experiments/evidence/edc-cache-crossover-result/pair-030/cache-3000/origin.jsonl",
+            "sha256": "0fa7287c0cf7bb841551e7ad52cd061db1f48e6a856ef2028a0d8b330a187c99"
+          },
+          "q": 0.5,
+          "run_id": "5cd5a210-28f3-47a2-a7ef-248dac8701ef",
+          "status_origin_gets": 2,
+          "status_windows": 4,
+          "status_windows_with_fetch": 2
+        }
+      },
+      "gets_per_status_1ms": 1.0,
+      "gets_per_status_3000ms": 0.5,
+      "ordinal": 30,
+      "pair_id": "0e236aac-7073-b961-6b72-7f967a453f3a",
+      "paired_q_difference": 0.5,
+      "q_1ms": 1.0,
+      "q_3000ms": 0.5,
+      "schedule_seed": "edc-cache-crossover-030-b9f67de8c7f14127f05796fcc8137c76"
+    }
+  ],
+  "primary_result": {
+    "bootstrap_replicates": 100000,
+    "decision": "pass",
+    "decision_rule": "lower endpoint of the two-sided 95% nonparametric paired-cluster bootstrap interval exceeds 0.25",
+    "estimand": "paired mean difference q_1ms-q_3000ms in status-presentation windows containing at least one origin GET",
+    "minimum_mean_reduction": 0.25,
+    "paired_cluster_bootstrap_95": [
+      0.55,
+      0.6333333333333333
+    ],
+    "paired_mean_q_1ms_minus_q_3000ms": 0.5916666666666667
+  },
+  "schema": "vc-unlinkability.edc-cache-crossover-result/v1",
+  "secondary_results": {
+    "freshness": "not measured; no lifecycle transition occurs in this crossover",
+    "paired_mean_gets_per_status_difference_1ms_minus_3000ms": 0.5916666666666667,
+    "pairs": 30,
+    "pairs_with_q_1ms_greater_than_q_3000ms": 30,
+    "zero_background_boundary": true
+  },
+  "source_sha256": {
+    "analyzer": "88cf05b9a7d7f1ef083507aac4623e7a644473fff32effffcf971e2e4dbaaed4"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "analysis": {
+    "bytes": 49631,
+    "path": "analysis.json",
+    "sha256": "1217633bb4750aed5ade395eecacb59a8a4536d24bb9c3d9f1e59b6d5054b2f9"
+  },
+  "captured_packet_count": 480,
+  "classification": "signed-controlled-scheduled-policy-pilot-capture",
+  "created_at": "2026-07-13T07:45:48.073569+00:00",
+  "ground_truth_available_to_packet_observer": false,
+  "implementation": "procivis",
+  "origin_view": {
+    "bytes": 14699,
+    "path": "origin.jsonl",
+    "sha256": "e1aafea05b0d9e1d6cd3f852f5bc43b01f7064b4ea749ff2dee44122eb5ec7b7"
+  },
+  "packet_transcript": {
+    "bytes": 75331,
+    "path": "packets.txt",
+    "sha256": "833f77b3323e34661817cec7e4f65a79ffb2c2596d8b5bfad6c341948d643ea2"
+  },
+  "payload_decryption_performed": false,
+  "pcap": {
+    "bytes": 131046,
+    "path": "procivis-scheduled-t5.pcap",
+    "sha256": "d803c4c2424966f8fb67760bbcc8709264429fc86e8558a21d715fc31f0f25b9"
+  },
+  "schema": "vc-unlinkability.scheduled-policy-capture/v1",
+  "signed_plan_manifest": {
+    "bytes": 2335,
+    "path": "manifest.json",
+    "sha256": "ec4b37e0cfcb594716946e1b5d3d7cc38b372f940c364f5264819087a6cdd908"
+  },
+  "source_sha256": "9923e5a258f2aa7a7cb789a31684732924d10d17722cbe63140d107d0625f7d8",
+  "tls_only_view": {
+    "bytes": 71332,
+    "path": "tls-view.jsonl",
+    "sha256": "e680c870743a4179afa981fe5811db9a8636ae26831c60830175d8e2c295e73d"
+  }
+}

@@ -1,0 +1,14 @@
+diff --git a/apps/core-server/tests/integration_tests.rs b/apps/core-server/tests/integration_tests.rs
+index 953593d..8f6e408 100644
+--- a/apps/core-server/tests/integration_tests.rs
++++ b/apps/core-server/tests/integration_tests.rs
+@@ -5,6 +5,9 @@
+ #[cfg(test)]
+ mod utils;
+ 
++#[path = "procivis_presentation_control.rs"]
++mod procivis_presentation_control;
++
+ #[path = "api/organisation/mod.rs"]
+ mod api_organisation_tests;
+ 

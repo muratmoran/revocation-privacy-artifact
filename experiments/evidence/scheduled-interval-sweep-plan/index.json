@@ -1,0 +1,51 @@
+{
+  "cells": [
+    {
+      "cell": "t02000ms",
+      "index": "t02000ms/index.json",
+      "index_sha256": "9fba646046baa54b164f86bd424a58ece6d41562409ffedd126ad9d6a1eb8a42",
+      "scheduled_interval_seconds": 2.0
+    },
+    {
+      "cell": "t10000ms",
+      "index": "t10000ms/index.json",
+      "index_sha256": "6c6d353f0f6052e014c8cc003295b5b7b40fffc4f6cad6564e1aba923f613857",
+      "scheduled_interval_seconds": 10.0
+    }
+  ],
+  "claim_boundary": "The paired two- and ten-second cells are a separately signed post-confirmatory extension. They test directional mechanism predictions and must not be pooled into, or described as a replication of, the preregistered five-second equivalence result.",
+  "classification": "signed-frozen-paired-post-confirmatory-extension-plans-not-results",
+  "design": "paired fresh-seed scheduled-interval sweep",
+  "generated_at": "2026-07-13T18:20:08.060722+00:00",
+  "index_public_key_sha256": "af35c1bdb3d3f85c9244886d721e045c8dec6cfb6fe72e34eb5fc7c4c250e029",
+  "intervals_seconds": [
+    2.0,
+    10.0
+  ],
+  "pairing": {
+    "same_master_seed_run_id_ground_truth_across_intervals": true,
+    "scheduler_varies_only_with_interval": true
+  },
+  "predeclared_checks": {
+    "freshness": "revocation refresh delay is nonnegative and no greater than interval plus 0.5 seconds",
+    "presentation_independence": "report status-minus-control issuer-fetch probability by stack and interval with a run-clustered 90% interval; do not claim equivalence from these five-run cells",
+    "retrieval_load": "scheduled fetch count and response bytes per second decrease as interval increases",
+    "traffic_observability": "report issuer-fetch and presentation localisation separately"
+  },
+  "primary_evidence_excluded": true,
+  "primary_reference": {
+    "completed_result": "experiments/evidence/scheduled-confirmatory-result/progress-summary.json",
+    "completed_result_sha256": "59338a8a57712fd9d3b06c5a879228f2857575a6ed9ce82f53d4eb08494f6778",
+    "plan_index": "experiments/evidence/scheduled-confirmatory-plan/index.json",
+    "plan_index_sha256": "4a9ebfb2e9e50325da8356a9941f71db6147079f2084d3c816b2d1b28d5adbd7",
+    "scheduled_interval_seconds": 5.0
+  },
+  "runs_per_interval_per_stack": 5,
+  "schema": "vc-unlinkability.scheduled-interval-extension-plan-set/v1",
+  "source_sha256": "ab5e43f620ced6440d3aef91ce495ebc0715b66361b97f50d37792907747f93f",
+  "stacks": [
+    "spruceid",
+    "edc",
+    "procivis"
+  ]
+}

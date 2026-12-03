@@ -1,0 +1,125 @@
+{
+  "observed_date": "2026-12-02",
+  "origin_requests": [
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/status/1",
+      "response_body_bytes": 1362,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/issuer/did.json",
+      "response_body_bytes": 540,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/issuer/did.json",
+      "response_body_bytes": 540,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/issuer/did.json",
+      "response_body_bytes": 540,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "status.fixture.invalid",
+      "path": "/status/1",
+      "response_body_bytes": 1362,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/issuer/did.json",
+      "response_body_bytes": 540,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/issuer/did.json",
+      "response_body_bytes": 540,
+      "tls_version": "TLSv1.3"
+    },
+    {
+      "origin": "issuer.fixture.invalid",
+      "path": "/issuer/did.json",
+      "response_body_bytes": 540,
+      "tls_version": "TLSv1.3"
+    }
+  ],
+  "outcomes": [
+    {
+      "has_status": true,
+      "issuer_document_gets_during_proof": 1,
+      "mode": "on-demand",
+      "topology": "shared",
+      "verified": true
+    },
+    {
+      "has_status": false,
+      "issuer_document_gets_during_proof": 1,
+      "mode": "on-demand",
+      "topology": "shared",
+      "verified": true
+    },
+    {
+      "has_status": true,
+      "issuer_document_gets_during_proof": 0,
+      "mode": "prefetched",
+      "topology": "shared",
+      "verified": true
+    },
+    {
+      "has_status": false,
+      "issuer_document_gets_during_proof": 0,
+      "mode": "prefetched",
+      "topology": "shared",
+      "verified": true
+    },
+    {
+      "has_status": true,
+      "issuer_document_gets_during_proof": 1,
+      "mode": "on-demand",
+      "topology": "separate",
+      "verified": true
+    },
+    {
+      "has_status": false,
+      "issuer_document_gets_during_proof": 1,
+      "mode": "on-demand",
+      "topology": "separate",
+      "verified": true
+    },
+    {
+      "has_status": true,
+      "issuer_document_gets_during_proof": 0,
+      "mode": "prefetched",
+      "topology": "separate",
+      "verified": true
+    },
+    {
+      "has_status": false,
+      "issuer_document_gets_during_proof": 0,
+      "mode": "prefetched",
+      "topology": "separate",
+      "verified": true
+    }
+  ],
+  "python_tls_server": "OpenSSL 3.6.3",
+  "result": "pass",
+  "run_id": "spruceid-named-https-2026-12-02",
+  "rust_version": "1.89.0",
+  "scope": "named HTTPS loopback conformance with synthetic fixtures, fixture-only roots, and native SSI proofs",
+  "sources_sha256": {
+    "controls/did_document_policies.rs": "269a762cf972303e4752132a3ddd2c6fb2f03ecc1ec286826584e308a4e3a796",
+    "controls/named_https_fixture.py": "820fa1a07e93261a834ce3b107f798bd15bee4a6ee7b3eb21abe0a0ddfee4356",
+    "controls/named_https_presentation.rs": "1952aacac7974c747d19be9cc25de5afe6d2421df42e8dc981d61a9e840fec09"
+  },
+  "tls_client": "Reqwest 0.13.4 / Rustls 0.23.41 with fixture-only root",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93",
+  "wrong_hostname_refused": true,
+  "wrong_root_refused": true
+}

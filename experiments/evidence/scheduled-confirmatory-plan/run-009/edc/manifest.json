@@ -1,0 +1,66 @@
+{
+  "artifacts": {
+    "ground_truth": {
+      "path": "ground-truth.jsonl",
+      "sha256": "e618c3a2f266332ef6a2114cc69dbfa49df4bc2ecb37a891e7dfe4f39cec4107"
+    },
+    "lifecycle": {
+      "path": "lifecycle.jsonl",
+      "sha256": "079259f08a40878720a4aa0fdc1006f0de10028fcf2ad9fee1e355de6e0a2040"
+    },
+    "scheduler": {
+      "path": "scheduler.jsonl",
+      "sha256": "4cf7140759b0a1ff2e4f467224a1b11903859e67e1448127f3cf16b772c25aa3"
+    }
+  },
+  "classification": "prepilot-plan-not-research-result",
+  "design": {
+    "conditions": [
+      "presentation_status",
+      "presentation_no_status",
+      "null"
+    ],
+    "credentials_per_holder": 2,
+    "cycles": 3,
+    "expected_scheduler_ticks": 19,
+    "expected_windows": 36,
+    "guard_seconds": 0.5,
+    "holders": 2,
+    "lifecycle_schedule": [
+      "valid",
+      "revoked",
+      "reissued"
+    ],
+    "reset_seconds": 3.0,
+    "scheduled_interval_seconds": 5.0,
+    "total_duration_seconds": 95.5,
+    "verifier_identities": 1,
+    "window_seconds": 2.0
+  },
+  "generated_at": "2026-07-12T23:04:57+00:00",
+  "implementation": "edc",
+  "integrity": {
+    "manifest_signature": "ed25519-detached",
+    "note": "Detached Ed25519 signature over the exact manifest.json bytes.",
+    "public_key_path": "manifest-public-key.pem",
+    "public_key_sha256": "4d9696620ccf522977887a89e1e94bcb48fa6e9af7444fd550a0ac631d235394",
+    "signature_path": "manifest.ed25519"
+  },
+  "master_seed_hex": "550ad7c7402ffdef85d058a3a27964c1f43f03403bffd85b593ed52a6b7e7f4d",
+  "policy": "scheduled",
+  "run_id": "2cfadda1-9d36-4814-a8fb-995e791da95a",
+  "schema_version": "1",
+  "seed_domains": {
+    "ground_truth_identifiers_hex": "97a6084870a5a71dacedfeb951e0cce937f2089dfcbb1b098fb37d45100104c9",
+    "presentation_assignment_hex": "fcb28610825ea2d609e06dfc22cf1d4f4f9ee3a36e14130d7f13e99f76529761",
+    "retrieval_schedule_hex": "3a465dd5b5eb9f7d702158341860d68d7245f9ad75e877da204e19a8608dfae9",
+    "view_separation_canary_sha256": "39af81b61f8a116a4a2ef705d7a25f81f01872bec267ccfbc80535a4295ef5a0"
+  },
+  "separation": {
+    "join_tier": "analysis-only",
+    "lifecycle_controller_receives_presentation_schedule": false,
+    "origin_receives_ground_truth": false,
+    "scheduler_receives_presentation_schedule": false,
+    "tls_observer_receives_ground_truth": false
+  }
+}

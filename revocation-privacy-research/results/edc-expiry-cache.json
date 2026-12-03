@@ -1,0 +1,25 @@
+{
+  "control_source": "../controls/EdcExpiryCacheControl.java",
+  "control_source_sha256": "d599bb4b50f0fe388a7e520dcf2bc02007de6806f51edaf62d28da9a7a0aa306",
+  "evidence_class": "exploratory fixture control",
+  "far_initial_validity_seconds": 600,
+  "java_version": "21.0.7",
+  "near_initial_validity_seconds": 3,
+  "observed_date": "2026-12-02",
+  "reads_after_boundary": {
+    "far": 1,
+    "near": 2
+  },
+  "reads_before_boundary": {
+    "far": 1,
+    "near": 1
+  },
+  "result": "pass",
+  "run_id": "edc-expiry-cache-2026-12-02",
+  "runtime_metamodel_revision": "4150d223bab65e2f2aaa6909ef83be383f874b66",
+  "signed_field": "vc.validUntil",
+  "status_checks_succeeded": 7,
+  "transport": "in-memory EdcHttpClient responses",
+  "upstream_revision": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6",
+  "verifier_cache_ms": 60000
+}

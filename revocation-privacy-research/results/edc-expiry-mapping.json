@@ -1,0 +1,19 @@
+{
+  "classification": "edc_status_list_model_mapping_control",
+  "date": "2026-12-02",
+  "upstream_revision": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6",
+  "runtime": {
+    "java": "21.0.7",
+    "jackson": "2.22.0",
+    "nimbus_jose_jwt": "10.9.1"
+  },
+  "fixture": "legacy nested vc claim containing a VCDM 2.0 Bitstring Status List",
+  "fixture_outer_exp_present": false,
+  "control_source_sha256": "bd1102af7cab066a68f26bd62a030750e798988b29021e6beb2076a0c8435489",
+  "edc_model_sha256": "1f5c3df65f5754ed23557f20b497ed2392df4a033a8936e5c104d5256f679f6b",
+  "scope": "EDC model mapping of the nested VC, without cache or HTTP execution",
+  "validUntil_maps_to": "2035-01-01T00:00:00Z",
+  "expirationDate_maps_to": "2035-01-01T00:00:00Z",
+  "missing_expiration_yields_null": true,
+  "result": "pass"
+}

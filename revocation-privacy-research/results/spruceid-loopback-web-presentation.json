@@ -1,0 +1,29 @@
+{
+  "control_source": "../controls/loopback_web_presentation.rs",
+  "control_source_sha256": "39b066fa2dff5783410027249d92c3be1b46fda8cdf1621c476ebe46b2bf9e74",
+  "evidence_class": "exploratory loopback fixture control",
+  "holder_method": "did:jwk",
+  "issuer_document_path": "/issuer/did.json",
+  "issuer_method": "did:web",
+  "observations": [
+    {
+      "fixture": "status",
+      "issuer_document_gets_during_credential_proof": 1,
+      "issuer_document_gets_during_holder_proof": 0,
+      "status": "active"
+    },
+    {
+      "fixture": "no-status",
+      "issuer_document_gets_during_credential_proof": 1,
+      "issuer_document_gets_during_holder_proof": 0,
+      "status": "absent"
+    }
+  ],
+  "observed_date": "2026-12-02",
+  "result": "pass",
+  "run_id": "spruceid-loopback-web-presentation-2026-12-02",
+  "rust_version": "1.89.0",
+  "status_source": "signed list verified and preloaded in memory before either presentation",
+  "transport": "loopback HTTP",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93"
+}

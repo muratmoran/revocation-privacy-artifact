@@ -1,0 +1,40 @@
+{
+  "analysis": {
+    "bytes": 69460,
+    "path": "analysis.json",
+    "sha256": "0a4dbb9ffd43eb4f7810501c63345d401ce69f61a16b8380e7e98b9ec0f26378"
+  },
+  "captured_packet_count": 479,
+  "classification": "signed-controlled-scheduled-policy-pilot-capture",
+  "created_at": "2026-11-26T18:35:14.275194+00:00",
+  "ground_truth_available_to_packet_observer": false,
+  "implementation": "edc",
+  "origin_view": {
+    "bytes": 14819,
+    "path": "origin.jsonl",
+    "sha256": "e09f7d10e63577dfeb410d78b50ed2ae2413603f15e46b1fd8454e5a665be100"
+  },
+  "packet_transcript": {
+    "bytes": 75543,
+    "path": "packets.txt",
+    "sha256": "79c8593fdad57933e585c3008f96aeffdf8592ccf8d882752d98150f1257f341"
+  },
+  "payload_decryption_performed": false,
+  "pcap": {
+    "bytes": 163444,
+    "path": "edc-scheduled-t5.pcap",
+    "sha256": "e30a806f87e310da95c251af97eacb91d5daa0af9dab1991cad3be75fb96e6ec"
+  },
+  "schema": "vc-unlinkability.scheduled-policy-capture/v1",
+  "signed_plan_manifest": {
+    "bytes": 2330,
+    "path": "manifest.json",
+    "sha256": "f5eff4d0716e52008e3df1490ca01b1d876080384e2ea84a9d51c54ca7301c75"
+  },
+  "source_sha256": "9923e5a258f2aa7a7cb789a31684732924d10d17722cbe63140d107d0625f7d8",
+  "tls_only_view": {
+    "bytes": 71201,
+    "path": "tls-view.jsonl",
+    "sha256": "483ba8692d9e6df884e906b1f9130c2739c2795776ac99ddc8b332e7063044c4"
+  }
+}

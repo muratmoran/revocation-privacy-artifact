@@ -1,0 +1,807 @@
+{
+  "bootstrap": {
+    "replicates": 100000,
+    "seed": 20261126
+  },
+  "build": {
+    "build_manifest_sha256": "3529a1ce6c10555b8be1e945653d91d3dfc383e8d0f2758f547e9ce993cf62b2",
+    "description": "EDC source revision 311eb862, unchanged, built against its 0.19.0-SNAPSHOT build dependencies (runtime-metamodel and the autodoc plugin) rebuilt from eclipse-edc/Runtime-Metamodel at the commit that produced the purged snapshot used in July; no released version is substituted",
+    "distribution_digest": "44b19fa9fb6a5d002302cbbd594ff7b2c716f9d90f6cc5f66ce7d6b0493c912b",
+    "edc_commit": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6",
+    "rule": "every run checks the runner distribution against this digest before it starts; a mismatch stops the batch",
+    "runtime_metamodel_commit": "4150d223bab65e2f2aaa6909ef83be383f874b66"
+  },
+  "claim_boundary": "Single engine (EDC), single-host TLS, five-second scale; no network-observer endpoint and no maximum-age cutoff.",
+  "classification": "signed-analysis-plan-before-data-collection",
+  "decision_rules": {
+    "admission": "every run must pass signed-plan admission with a TLS origin view and a TLS-only packet view; a run that exits non-zero or fails admission is moved aside, logged, and repeated under the same plan, at most three attempts",
+    "no_hypothesis_threshold": "E1-E4 are estimates with intervals; no equivalence or superiority margin is tested",
+    "reproduction": "R1 is reported as observed; any run outside tolerance is listed; the cache-versus-scheduled comparison uses only the new runs on the frozen build either way"
+  },
+  "design": {
+    "cache_arm": "70 new EDC runs, native cache lifetime 5000 ms, credentials naming the issuer TLS origin",
+    "native_cache_lifetime_ms": 5000,
+    "order": "the two runs of a pair are consecutive; 35 pairs chosen at random (seed 20261126) run the cache arm first",
+    "pairing": "each cache plan reuses the master seed and run identifier of one primary plan; ground truth and lifecycle are byte-identical",
+    "pairs": 70,
+    "reproduction_reference": "the 70 July EDC runs of the primary study, on the purged-snapshot build",
+    "scheduled_arm": "70 new EDC runs repeating the signed primary five-second scheduled-refresh plans",
+    "unit": "matched schedule pair"
+  },
+  "endpoints": {
+    "E1": "issuer-observer q, b, likelihood ratio q/b and posterior at prior 1/3 per arm; 95% pair-bootstrap intervals; zero background reported with a one-sided 95% exact upper bound on b",
+    "E2": "issuer requests and bytes per run; paired cache/scheduled request ratio with 95% pair-bootstrap interval",
+    "E3": "stale acceptances per arm out of 280 revoked status-bearing presentations; paired per-run difference with 95% pair-bootstrap interval",
+    "E4": "list age at each status-bearing presentation, from the last issuer download before the decision (descriptive): mean, median, maximum per arm, over all presentations and over presentations planned at least 5 s into the workload; the second set removes the scheduled arm's set-up bootstrap, which precedes the workload clock, and drops the same presentations in both arms",
+    "R1": "reproduction of the July scheduled runs by the new scheduled arm: per run, issuer requests within 1, window download indicators agreeing in at least 35 of 36 windows, stale acceptances within 1; number of runs meeting all three, and E1-E4 for the July runs beside the new arm"
+  },
+  "expectations_stated_in_advance": [
+    "The cache arm downloads only when a status-bearing presentation finds the cache missing or expired, so its background rate b is expected to be zero and its likelihood ratio unbounded.",
+    "The cache arm is expected to make fewer issuer requests than the scheduled arm.",
+    "Cache misses fetch a current list, so the cache arm may show fewer stale acceptances and a lower mean list age than the scheduled arm.",
+    "The new scheduled arm is expected to reproduce the July runs within the R1 tolerances."
+  ],
+  "inputs": {
+    "cache_plan_index_sha256": "bfc392bb96c4a4e0599061cfbf38afeb73839adda19efab0a55f40f689c0f0c8",
+    "scheduled_plan_index_sha256": "4a9ebfb2e9e50325da8356a9941f71db6147079f2084d3c816b2d1b28d5adbd7"
+  },
+  "question": "At a matched maximum list age of five seconds, on the same presentation schedules and one EDC build, how do EDC's built-in status-list cache and scheduled refresh compare in what an issuer-side observer can infer from a download, issuer traffic, stale acceptances, and list age?",
+  "run_order": [
+    {
+      "arm": "scheduled",
+      "pair": 1,
+      "position": 1
+    },
+    {
+      "arm": "cache",
+      "pair": 1,
+      "position": 2
+    },
+    {
+      "arm": "scheduled",
+      "pair": 2,
+      "position": 3
+    },
+    {
+      "arm": "cache",
+      "pair": 2,
+      "position": 4
+    },
+    {
+      "arm": "scheduled",
+      "pair": 3,
+      "position": 5
+    },
+    {
+      "arm": "cache",
+      "pair": 3,
+      "position": 6
+    },
+    {
+      "arm": "scheduled",
+      "pair": 4,
+      "position": 7
+    },
+    {
+      "arm": "cache",
+      "pair": 4,
+      "position": 8
+    },
+    {
+      "arm": "cache",
+      "pair": 5,
+      "position": 9
+    },
+    {
+      "arm": "scheduled",
+      "pair": 5,
+      "position": 10
+    },
+    {
+      "arm": "scheduled",
+      "pair": 6,
+      "position": 11
+    },
+    {
+      "arm": "cache",
+      "pair": 6,
+      "position": 12
+    },
+    {
+      "arm": "cache",
+      "pair": 7,
+      "position": 13
+    },
+    {
+      "arm": "scheduled",
+      "pair": 7,
+      "position": 14
+    },
+    {
+      "arm": "scheduled",
+      "pair": 8,
+      "position": 15
+    },
+    {
+      "arm": "cache",
+      "pair": 8,
+      "position": 16
+    },
+    {
+      "arm": "cache",
+      "pair": 9,
+      "position": 17
+    },
+    {
+      "arm": "scheduled",
+      "pair": 9,
+      "position": 18
+    },
+    {
+      "arm": "scheduled",
+      "pair": 10,
+      "position": 19
+    },
+    {
+      "arm": "cache",
+      "pair": 10,
+      "position": 20
+    },
+    {
+      "arm": "cache",
+      "pair": 11,
+      "position": 21
+    },
+    {
+      "arm": "scheduled",
+      "pair": 11,
+      "position": 22
+    },
+    {
+      "arm": "scheduled",
+      "pair": 12,
+      "position": 23
+    },
+    {
+      "arm": "cache",
+      "pair": 12,
+      "position": 24
+    },
+    {
+      "arm": "scheduled",
+      "pair": 13,
+      "position": 25
+    },
+    {
+      "arm": "cache",
+      "pair": 13,
+      "position": 26
+    },
+    {
+      "arm": "cache",
+      "pair": 14,
+      "position": 27
+    },
+    {
+      "arm": "scheduled",
+      "pair": 14,
+      "position": 28
+    },
+    {
+      "arm": "scheduled",
+      "pair": 15,
+      "position": 29
+    },
+    {
+      "arm": "cache",
+      "pair": 15,
+      "position": 30
+    },
+    {
+      "arm": "cache",
+      "pair": 16,
+      "position": 31
+    },
+    {
+      "arm": "scheduled",
+      "pair": 16,
+      "position": 32
+    },
+    {
+      "arm": "cache",
+      "pair": 17,
+      "position": 33
+    },
+    {
+      "arm": "scheduled",
+      "pair": 17,
+      "position": 34
+    },
+    {
+      "arm": "scheduled",
+      "pair": 18,
+      "position": 35
+    },
+    {
+      "arm": "cache",
+      "pair": 18,
+      "position": 36
+    },
+    {
+      "arm": "cache",
+      "pair": 19,
+      "position": 37
+    },
+    {
+      "arm": "scheduled",
+      "pair": 19,
+      "position": 38
+    },
+    {
+      "arm": "scheduled",
+      "pair": 20,
+      "position": 39
+    },
+    {
+      "arm": "cache",
+      "pair": 20,
+      "position": 40
+    },
+    {
+      "arm": "scheduled",
+      "pair": 21,
+      "position": 41
+    },
+    {
+      "arm": "cache",
+      "pair": 21,
+      "position": 42
+    },
+    {
+      "arm": "scheduled",
+      "pair": 22,
+      "position": 43
+    },
+    {
+      "arm": "cache",
+      "pair": 22,
+      "position": 44
+    },
+    {
+      "arm": "cache",
+      "pair": 23,
+      "position": 45
+    },
+    {
+      "arm": "scheduled",
+      "pair": 23,
+      "position": 46
+    },
+    {
+      "arm": "cache",
+      "pair": 24,
+      "position": 47
+    },
+    {
+      "arm": "scheduled",
+      "pair": 24,
+      "position": 48
+    },
+    {
+      "arm": "scheduled",
+      "pair": 25,
+      "position": 49
+    },
+    {
+      "arm": "cache",
+      "pair": 25,
+      "position": 50
+    },
+    {
+      "arm": "cache",
+      "pair": 26,
+      "position": 51
+    },
+    {
+      "arm": "scheduled",
+      "pair": 26,
+      "position": 52
+    },
+    {
+      "arm": "cache",
+      "pair": 27,
+      "position": 53
+    },
+    {
+      "arm": "scheduled",
+      "pair": 27,
+      "position": 54
+    },
+    {
+      "arm": "scheduled",
+      "pair": 28,
+      "position": 55
+    },
+    {
+      "arm": "cache",
+      "pair": 28,
+      "position": 56
+    },
+    {
+      "arm": "cache",
+      "pair": 29,
+      "position": 57
+    },
+    {
+      "arm": "scheduled",
+      "pair": 29,
+      "position": 58
+    },
+    {
+      "arm": "scheduled",
+      "pair": 30,
+      "position": 59
+    },
+    {
+      "arm": "cache",
+      "pair": 30,
+      "position": 60
+    },
+    {
+      "arm": "scheduled",
+      "pair": 31,
+      "position": 61
+    },
+    {
+      "arm": "cache",
+      "pair": 31,
+      "position": 62
+    },
+    {
+      "arm": "cache",
+      "pair": 32,
+      "position": 63
+    },
+    {
+      "arm": "scheduled",
+      "pair": 32,
+      "position": 64
+    },
+    {
+      "arm": "scheduled",
+      "pair": 33,
+      "position": 65
+    },
+    {
+      "arm": "cache",
+      "pair": 33,
+      "position": 66
+    },
+    {
+      "arm": "cache",
+      "pair": 34,
+      "position": 67
+    },
+    {
+      "arm": "scheduled",
+      "pair": 34,
+      "position": 68
+    },
+    {
+      "arm": "cache",
+      "pair": 35,
+      "position": 69
+    },
+    {
+      "arm": "scheduled",
+      "pair": 35,
+      "position": 70
+    },
+    {
+      "arm": "scheduled",
+      "pair": 36,
+      "position": 71
+    },
+    {
+      "arm": "cache",
+      "pair": 36,
+      "position": 72
+    },
+    {
+      "arm": "cache",
+      "pair": 37,
+      "position": 73
+    },
+    {
+      "arm": "scheduled",
+      "pair": 37,
+      "position": 74
+    },
+    {
+      "arm": "cache",
+      "pair": 38,
+      "position": 75
+    },
+    {
+      "arm": "scheduled",
+      "pair": 38,
+      "position": 76
+    },
+    {
+      "arm": "scheduled",
+      "pair": 39,
+      "position": 77
+    },
+    {
+      "arm": "cache",
+      "pair": 39,
+      "position": 78
+    },
+    {
+      "arm": "scheduled",
+      "pair": 40,
+      "position": 79
+    },
+    {
+      "arm": "cache",
+      "pair": 40,
+      "position": 80
+    },
+    {
+      "arm": "cache",
+      "pair": 41,
+      "position": 81
+    },
+    {
+      "arm": "scheduled",
+      "pair": 41,
+      "position": 82
+    },
+    {
+      "arm": "cache",
+      "pair": 42,
+      "position": 83
+    },
+    {
+      "arm": "scheduled",
+      "pair": 42,
+      "position": 84
+    },
+    {
+      "arm": "scheduled",
+      "pair": 43,
+      "position": 85
+    },
+    {
+      "arm": "cache",
+      "pair": 43,
+      "position": 86
+    },
+    {
+      "arm": "scheduled",
+      "pair": 44,
+      "position": 87
+    },
+    {
+      "arm": "cache",
+      "pair": 44,
+      "position": 88
+    },
+    {
+      "arm": "cache",
+      "pair": 45,
+      "position": 89
+    },
+    {
+      "arm": "scheduled",
+      "pair": 45,
+      "position": 90
+    },
+    {
+      "arm": "scheduled",
+      "pair": 46,
+      "position": 91
+    },
+    {
+      "arm": "cache",
+      "pair": 46,
+      "position": 92
+    },
+    {
+      "arm": "cache",
+      "pair": 47,
+      "position": 93
+    },
+    {
+      "arm": "scheduled",
+      "pair": 47,
+      "position": 94
+    },
+    {
+      "arm": "scheduled",
+      "pair": 48,
+      "position": 95
+    },
+    {
+      "arm": "cache",
+      "pair": 48,
+      "position": 96
+    },
+    {
+      "arm": "cache",
+      "pair": 49,
+      "position": 97
+    },
+    {
+      "arm": "scheduled",
+      "pair": 49,
+      "position": 98
+    },
+    {
+      "arm": "cache",
+      "pair": 50,
+      "position": 99
+    },
+    {
+      "arm": "scheduled",
+      "pair": 50,
+      "position": 100
+    },
+    {
+      "arm": "cache",
+      "pair": 51,
+      "position": 101
+    },
+    {
+      "arm": "scheduled",
+      "pair": 51,
+      "position": 102
+    },
+    {
+      "arm": "scheduled",
+      "pair": 52,
+      "position": 103
+    },
+    {
+      "arm": "cache",
+      "pair": 52,
+      "position": 104
+    },
+    {
+      "arm": "scheduled",
+      "pair": 53,
+      "position": 105
+    },
+    {
+      "arm": "cache",
+      "pair": 53,
+      "position": 106
+    },
+    {
+      "arm": "scheduled",
+      "pair": 54,
+      "position": 107
+    },
+    {
+      "arm": "cache",
+      "pair": 54,
+      "position": 108
+    },
+    {
+      "arm": "cache",
+      "pair": 55,
+      "position": 109
+    },
+    {
+      "arm": "scheduled",
+      "pair": 55,
+      "position": 110
+    },
+    {
+      "arm": "cache",
+      "pair": 56,
+      "position": 111
+    },
+    {
+      "arm": "scheduled",
+      "pair": 56,
+      "position": 112
+    },
+    {
+      "arm": "cache",
+      "pair": 57,
+      "position": 113
+    },
+    {
+      "arm": "scheduled",
+      "pair": 57,
+      "position": 114
+    },
+    {
+      "arm": "cache",
+      "pair": 58,
+      "position": 115
+    },
+    {
+      "arm": "scheduled",
+      "pair": 58,
+      "position": 116
+    },
+    {
+      "arm": "scheduled",
+      "pair": 59,
+      "position": 117
+    },
+    {
+      "arm": "cache",
+      "pair": 59,
+      "position": 118
+    },
+    {
+      "arm": "cache",
+      "pair": 60,
+      "position": 119
+    },
+    {
+      "arm": "scheduled",
+      "pair": 60,
+      "position": 120
+    },
+    {
+      "arm": "cache",
+      "pair": 61,
+      "position": 121
+    },
+    {
+      "arm": "scheduled",
+      "pair": 61,
+      "position": 122
+    },
+    {
+      "arm": "scheduled",
+      "pair": 62,
+      "position": 123
+    },
+    {
+      "arm": "cache",
+      "pair": 62,
+      "position": 124
+    },
+    {
+      "arm": "cache",
+      "pair": 63,
+      "position": 125
+    },
+    {
+      "arm": "scheduled",
+      "pair": 63,
+      "position": 126
+    },
+    {
+      "arm": "scheduled",
+      "pair": 64,
+      "position": 127
+    },
+    {
+      "arm": "cache",
+      "pair": 64,
+      "position": 128
+    },
+    {
+      "arm": "cache",
+      "pair": 65,
+      "position": 129
+    },
+    {
+      "arm": "scheduled",
+      "pair": 65,
+      "position": 130
+    },
+    {
+      "arm": "scheduled",
+      "pair": 66,
+      "position": 131
+    },
+    {
+      "arm": "cache",
+      "pair": 66,
+      "position": 132
+    },
+    {
+      "arm": "scheduled",
+      "pair": 67,
+      "position": 133
+    },
+    {
+      "arm": "cache",
+      "pair": 67,
+      "position": 134
+    },
+    {
+      "arm": "cache",
+      "pair": 68,
+      "position": 135
+    },
+    {
+      "arm": "scheduled",
+      "pair": 68,
+      "position": 136
+    },
+    {
+      "arm": "cache",
+      "pair": 69,
+      "position": 137
+    },
+    {
+      "arm": "scheduled",
+      "pair": 69,
+      "position": 138
+    },
+    {
+      "arm": "scheduled",
+      "pair": 70,
+      "position": 139
+    },
+    {
+      "arm": "cache",
+      "pair": 70,
+      "position": 140
+    }
+  ],
+  "schema": "vc-unlinkability.edc-matched-cache-analysis-plan/v2",
+  "signed_at": "2026-11-26T16:54:07.319620+00:00",
+  "sources": {
+    "admission_adapter": {
+      "path": "experiments/implementations/edc/runner/src/main/java/org/vcunlinkability/edc/AdmissionAdapter.java",
+      "sha256": "f8d644061503705e1e9841b2cdfb07967ad19e998e88747ed60c1a5f8a343c17"
+    },
+    "admission_checker": {
+      "path": "experiments/common/check_pilot_run.py",
+      "sha256": "6e600da4f7a7affa465247efbd2c35d0f4382973234ff6d188858814b9da8602"
+    },
+    "analyzer": {
+      "path": "experiments/common/analyze_edc_matched_cache.py",
+      "sha256": "9c61e583017da0c6d619e2a63a1c2a47cc4e0ad2e76aad424486133ab8c1f17b"
+    },
+    "build_freezer": {
+      "path": "experiments/common/freeze_edc_build.py",
+      "sha256": "d8479ad5a745cc612ee7257b595164423ab25ece96dfce25947db827d94b4c84"
+    },
+    "cache_runner_executor": {
+      "path": "experiments/implementations/edc/tests/run-signed-native-cache-matched.py",
+      "sha256": "4672481bab45e8e2ea9e972f540c644ed0cc9a437160dc7c7a0c206bd48514f2"
+    },
+    "cache_runner_shell": {
+      "path": "experiments/implementations/edc/tests/run-signed-native-cache-matched.sh",
+      "sha256": "bc62d0a524a45c47a5a3649332613b8da57f333c1d5bedde8b9d47c5bdfb1d5c"
+    },
+    "edc_prepare": {
+      "path": "experiments/implementations/edc/prepare.sh",
+      "sha256": "919ac0c241477d7b04d7d7dec30462df6c21254395d10d45f8a38d58b71cb520"
+    },
+    "pair_batch": {
+      "path": "experiments/common/run_edc_matched_pairs_batch.py",
+      "sha256": "7ac36245bd2b9e441ee7dca2df720477e850d7135403bc7672254401945cc762"
+    },
+    "plan_freezer": {
+      "path": "experiments/common/freeze_edc_matched_cache_plans.py",
+      "sha256": "9fa0468e905f1adbc308fdc85b50ffe66c154d460fb1758c75df925537ff015f"
+    },
+    "plan_generator": {
+      "path": "experiments/common/pilot_plan.py",
+      "sha256": "fcb842390fcc7831fc86aa0b1558b0876217aacd6ff0cd9b45d2b24fe7989b15"
+    },
+    "scheduled_runner_executor": {
+      "path": "experiments/implementations/edc/tests/run-signed-scheduled-pilot.py",
+      "sha256": "4e21fa189fbe58dbb87769d58c369d27b578025abae0333aecbc30e66206805c"
+    },
+    "scheduled_runner_shell": {
+      "path": "experiments/implementations/edc/tests/run-signed-scheduled-pilot.sh",
+      "sha256": "888600306b59e4991fbd7d5c1f9ca5154a41fda40a34a4be91a6d281c9d81263"
+    },
+    "snapshot_rebuild_init_script": {
+      "path": "experiments/implementations/edc/gradle/snapshot-rebuild.init.gradle.kts",
+      "sha256": "a14773c15b3d71867216eb09463e23ee9994e5b214cb30c8e98a579f2de8ee18"
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "period_ms": 375,
+  "presentation_offset_ms": 15,
+  "runs": [
+    {
+      "order": [
+        "cache",
+        "scheduled",
+        "direct"
+      ],
+      "phase_ms": 61,
+      "run": 0,
+      "windows": [
+        "no-status",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "no-status",
+        "status",
+        "no-status",
+        "status",
+        "status"
+      ]
+    },
+    {
+      "order": [
+        "scheduled",
+        "cache",
+        "direct"
+      ],
+      "phase_ms": 325,
+      "run": 1,
+      "windows": [
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "status",
+        "status",
+        "no-status",
+        "no-status",
+        "empty",
+        "no-status",
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "order": [
+        "direct",
+        "scheduled",
+        "cache"
+      ],
+      "phase_ms": 233,
+      "run": 2,
+      "windows": [
+        "no-status",
+        "empty",
+        "status",
+        "no-status",
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "no-status"
+      ]
+    },
+    {
+      "order": [
+        "scheduled",
+        "cache",
+        "direct"
+      ],
+      "phase_ms": 135,
+      "run": 3,
+      "windows": [
+        "no-status",
+        "no-status",
+        "no-status",
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "status"
+      ]
+    },
+    {
+      "order": [
+        "cache",
+        "scheduled",
+        "direct"
+      ],
+      "phase_ms": 44,
+      "run": 4,
+      "windows": [
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "empty",
+        "no-status",
+        "no-status",
+        "status",
+        "no-status",
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "order": [
+        "cache",
+        "scheduled",
+        "direct"
+      ],
+      "phase_ms": 297,
+      "run": 5,
+      "windows": [
+        "empty",
+        "no-status",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "status",
+        "status",
+        "no-status",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "order": [
+        "cache",
+        "direct",
+        "scheduled"
+      ],
+      "phase_ms": 316,
+      "run": 6,
+      "windows": [
+        "status",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "empty",
+        "empty",
+        "empty",
+        "no-status",
+        "status",
+        "empty",
+        "no-status"
+      ]
+    },
+    {
+      "order": [
+        "direct",
+        "cache",
+        "scheduled"
+      ],
+      "phase_ms": 163,
+      "run": 7,
+      "windows": [
+        "status",
+        "status",
+        "empty",
+        "empty",
+        "no-status",
+        "empty",
+        "empty",
+        "no-status",
+        "empty",
+        "no-status",
+        "empty",
+        "status"
+      ]
+    },
+    {
+      "order": [
+        "scheduled",
+        "cache",
+        "direct"
+      ],
+      "phase_ms": 350,
+      "run": 8,
+      "windows": [
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "no-status",
+        "no-status",
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty"
+      ]
+    },
+    {
+      "order": [
+        "direct",
+        "cache",
+        "scheduled"
+      ],
+      "phase_ms": 242,
+      "run": 9,
+      "windows": [
+        "no-status",
+        "no-status",
+        "status",
+        "empty",
+        "no-status",
+        "status",
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "order": [
+        "scheduled",
+        "cache",
+        "direct"
+      ],
+      "phase_ms": 332,
+      "run": 10,
+      "windows": [
+        "empty",
+        "empty",
+        "empty",
+        "no-status",
+        "no-status",
+        "status",
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "no-status"
+      ]
+    },
+    {
+      "order": [
+        "direct",
+        "scheduled",
+        "cache"
+      ],
+      "phase_ms": 53,
+      "run": 11,
+      "windows": [
+        "status",
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "status",
+        "no-status",
+        "no-status",
+        "empty",
+        "empty",
+        "no-status",
+        "empty"
+      ]
+    }
+  ],
+  "seed": 120226,
+  "window_ms": 125
+}

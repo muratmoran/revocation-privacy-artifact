@@ -1,0 +1,28 @@
+{
+  "cache_validity_ms": 60000,
+  "control_source": "../controls/EdcDidRegistryControl.java",
+  "control_source_sha256": "1e0a771eeb14fb96973c4d3681ddc8d6e6c454db39fe8df88bee8fa1072bd502",
+  "evidence_class": "exploratory native-proof component control",
+  "issuer_document_url": "https://issuer.fixture.invalid/.well-known/did.json",
+  "java_version": "21.0.7",
+  "observations": [
+    {
+      "cumulative_did_reads": 1,
+      "fixture": "cold-status"
+    },
+    {
+      "cumulative_did_reads": 1,
+      "fixture": "warm-no-status"
+    },
+    {
+      "cumulative_did_reads": 2,
+      "fixture": "expired-no-status"
+    }
+  ],
+  "observed_date": "2026-12-02",
+  "result": "pass",
+  "runtime_metamodel_revision": "4150d223bab65e2f2aaa6909ef83be383f874b66",
+  "scope": "VCDM 2.0 JOSE presentation and embedded credential signature verification",
+  "transport": "in-memory EdcHttpClient response",
+  "upstream_revision": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6"
+}

@@ -1,0 +1,24 @@
+{
+  "control_source": "../controls/presentation_proof_roles.rs",
+  "control_source_sha256": "cc7ed6de6eebd4fd50702bd9e76afe232a138ce898d8cdec13cb80e978457030",
+  "evidence_class": "exploratory offline fixture control",
+  "observations": [
+    {
+      "embedded_issuer_proof_resolver_calls": 1,
+      "fixture": "status",
+      "holder_proof_resolver_calls": 1
+    },
+    {
+      "embedded_issuer_proof_resolver_calls": 1,
+      "fixture": "no-status",
+      "holder_proof_resolver_calls": 1
+    }
+  ],
+  "observed_date": "2026-12-02",
+  "resolver": "did:jwk",
+  "result": "pass",
+  "run_id": "spruceid-presentation-proof-roles-2026-12-02",
+  "rust_version": "1.89.0",
+  "scope": "local DID document resolver calls during outer and embedded proof verification",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93"
+}

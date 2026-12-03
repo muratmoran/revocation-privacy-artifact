@@ -1,0 +1,53 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :spi:core-spi:compileJava UP-TO-DATE
+> Task :spi:dataspace-protocol-spi:compileJava UP-TO-DATE
+> Task :spi:control-plane-spi:compileJava UP-TO-DATE
+> Task :spi:decentralized-claims-spi:compileJava UP-TO-DATE
+> Task :core:common:lib:jsonld-lib:compileJava UP-TO-DATE
+> Task :core:common:lib:core-lib:compileJava UP-TO-DATE
+> Task :extensions:common:crypto:jwt-verifiable-credentials:compileJava UP-TO-DATE
+> Task :extensions:common:iam:verifiable-credentials:compileJava UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-service:compileJava UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-transform:compileJava UP-TO-DATE
+> Task :vc-unlinkability-edc-runner:compileJava UP-TO-DATE
+> Task :vc-unlinkability-edc-runner:processResources NO-SOURCE
+> Task :vc-unlinkability-edc-runner:classes UP-TO-DATE
+> Task :vc-unlinkability-edc-runner:jar UP-TO-DATE
+> Task :spi:control-plane-spi:processResources NO-SOURCE
+> Task :spi:control-plane-spi:classes UP-TO-DATE
+> Task :spi:control-plane-spi:jar UP-TO-DATE
+> Task :spi:core-spi:processResources NO-SOURCE
+> Task :spi:core-spi:classes UP-TO-DATE
+> Task :spi:core-spi:jar UP-TO-DATE
+> Task :spi:dataspace-protocol-spi:processResources NO-SOURCE
+> Task :spi:dataspace-protocol-spi:classes UP-TO-DATE
+> Task :spi:dataspace-protocol-spi:jar UP-TO-DATE
+> Task :spi:decentralized-claims-spi:processResources NO-SOURCE
+> Task :spi:decentralized-claims-spi:classes UP-TO-DATE
+> Task :spi:decentralized-claims-spi:jar UP-TO-DATE
+> Task :core:common:lib:core-lib:processResources NO-SOURCE
+> Task :core:common:lib:core-lib:classes UP-TO-DATE
+> Task :core:common:lib:core-lib:jar UP-TO-DATE
+> Task :core:common:lib:jsonld-lib:processResources UP-TO-DATE
+> Task :core:common:lib:jsonld-lib:classes UP-TO-DATE
+> Task :core:common:lib:jsonld-lib:jar UP-TO-DATE
+> Task :extensions:common:crypto:jwt-verifiable-credentials:processResources NO-SOURCE
+> Task :extensions:common:crypto:jwt-verifiable-credentials:classes UP-TO-DATE
+> Task :extensions:common:crypto:jwt-verifiable-credentials:jar UP-TO-DATE
+> Task :extensions:common:iam:verifiable-credentials:processResources UP-TO-DATE
+> Task :extensions:common:iam:verifiable-credentials:classes UP-TO-DATE
+> Task :extensions:common:iam:verifiable-credentials:jar UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-service:processResources NO-SOURCE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-service:classes UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-service:jar UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-transform:processResources UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-transform:classes UP-TO-DATE
+> Task :extensions:common:iam:decentralized-claims:decentralized-claims-transform:jar UP-TO-DATE
+> Task :vc-unlinkability-edc-runner:startScripts UP-TO-DATE
+> Task :vc-unlinkability-edc-runner:installDist UP-TO-DATE
+
+BUILD SUCCESSFUL in 5s
+27 actionable tasks: 27 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.1/userguide/configuration_cache_enabling.html
+{"implementation":"eclipse-edc","status":"prepared","upstream_commit":"311eb8621ea1a0c7b71fb18d978f73ab8fc412d6","runner":"/var/folders/zr/rgx2v1n152164ll74ykm7h000000gn/T//vc-unlinkability-edc-501/connector/vc-unlinkability-edc-runner/build/install/vc-unlinkability-edc-runner/bin/vc-unlinkability-edc-runner"}

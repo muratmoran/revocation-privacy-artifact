@@ -1,0 +1,418 @@
+{
+  "by_cell": {
+    "baseline": {
+      "failed_attempts": 0,
+      "failed_scheduled_events": 0,
+      "issuer_origin_gets": 85,
+      "native_checks": 140,
+      "on_demand_issuer_fallback_gets": 0,
+      "outage_connection_resets": 0,
+      "reissue_first_correct_accept_delay_seconds": {
+        "maximum": 0.13384294509887695,
+        "median": 0.13120293617248535
+      },
+      "revocation_first_correct_rejection_delay_seconds": {
+        "maximum": 0.3875291347503662,
+        "median": 0.38288283348083496,
+        "minimum": 0.37694215774536133
+      },
+      "revocation_stale_accepts": 5,
+      "runs": 5,
+      "scheduled_events": 80,
+      "successful_scheduled_events": 80
+    },
+    "issuer-outage": {
+      "failed_attempts": 70,
+      "failed_scheduled_events": 35,
+      "issuer_origin_gets": 50,
+      "native_checks": 140,
+      "on_demand_issuer_fallback_gets": 0,
+      "outage_connection_resets": 70,
+      "reissue_first_correct_accept_delay_seconds": {
+        "maximum": 0.13895082473754883,
+        "median": 0.13688993453979492
+      },
+      "revocation_first_correct_rejection_delay_seconds": {
+        "maximum": 3.3910610675811768,
+        "median": 3.3830997943878174,
+        "minimum": 3.3816680908203125
+      },
+      "revocation_stale_accepts": 65,
+      "runs": 5,
+      "scheduled_events": 80,
+      "successful_scheduled_events": 45
+    }
+  },
+  "claim_boundary": "Ten signed controlled-localhost runs exercise one unchanged native EDC status component behind an experimental scheduled mirror. The opaque TLS issuer path has either no outage or a 3.25-second connection outage spanning revocation. This is not a product-default policy, Internet/mobile outage, cross-stack resilience result, packet-loss experiment, or availability SLA.",
+  "classification": "completed-signed-native-edc-scheduled-mirror-outage-recovery-mechanism-study",
+  "design": {
+    "cells": {
+      "baseline": {
+        "outage_end_seconds": 0.0,
+        "outage_start_seconds": 0.0
+      },
+      "issuer-outage": {
+        "outage_end_seconds": 5.25,
+        "outage_start_seconds": 2.0
+      }
+    },
+    "lifecycle": {
+      "reissued_offset_seconds": 6.25,
+      "revoked_offset_seconds": 2.25,
+      "valid_offset_seconds": 0.0
+    },
+    "replicates_per_cell": 5,
+    "retrieval": {
+      "interval_seconds": 0.5,
+      "maximum_attempts_per_event": 2,
+      "on_demand_fallback": false,
+      "presentation_independent": true,
+      "retry_delay_seconds": 0.1,
+      "scheduled_ticks": 16
+    },
+    "verification": {
+      "cache_validity_ms": 1,
+      "check_interval_seconds": 0.25,
+      "checks_per_run": 28,
+      "first_check_seconds": 1.125,
+      "last_check_seconds": 7.875,
+      "native_component": "org.eclipse.edc.iam.verifiablecredentials.revocation.bitstring.BitstringStatusListRevocationService",
+      "status_index_by_phase": {
+        "reissued": 7,
+        "revoked": 3,
+        "valid": 3
+      }
+    }
+  },
+  "inputs": {
+    "signed_plan_index": {
+      "path": "experiments/evidence/edc-outage-recovery-plan/index.json",
+      "sha256": "974a2f3a395d016115605677064ce2b104bd6425109395d16e90b3a1198a86c4"
+    }
+  },
+  "paired_delay_increase_seconds": {
+    "maximum": 3.008371114730835,
+    "median": 3.0002169609069824,
+    "minimum": 2.9955570697784424,
+    "values": [
+      3.008371114730835,
+      3.004725933074951,
+      2.9955570697784424,
+      2.999053955078125,
+      3.0002169609069824
+    ]
+  },
+  "predeclared_mechanism_decision": {
+    "all_baseline_revocation_bounds_pass": true,
+    "all_outage_recovery_bounds_pass": true,
+    "all_paired_delay_increases_pass": true,
+    "mechanism_success": true,
+    "no_on_demand_issuer_fallback_pass": true,
+    "outage_intervention_observed": true,
+    "post_recovery_decisions_pass": true
+  },
+  "runs": [
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "baseline",
+      "failed_attempts": 0,
+      "failed_scheduled_events": 0,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-001/run.json",
+          "sha256": "50cf44f69e4b61155750f7c309304d213f600c1bd6dfc11e6d3f33b676af76b8"
+        },
+        "scheduler_sha256": "44c61b460bce8fe67b31aa4a14b489369371b86659162903328a5aafe32458c7"
+      },
+      "issuer_origin_gets": 17,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 1,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 0,
+      "recovery_after_outage_end_seconds": null,
+      "reissue_first_correct_accept_delay_seconds": 0.13384294509887695,
+      "replicate": 1,
+      "revocation_first_correct_rejection_delay_seconds": 0.3826899528503418,
+      "revocation_stale_accepts": 1,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 16
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "baseline",
+      "failed_attempts": 0,
+      "failed_scheduled_events": 0,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-002/run.json",
+          "sha256": "f30a5b4bf7c8ecc2911d7c3838c78361d4ae5247357a46a61dc6d8c81731f9a1"
+        },
+        "scheduler_sha256": "a358b1aced76a12d3d6ca9fb13789c386a1f037017e230987dafa376303f9cfa"
+      },
+      "issuer_origin_gets": 17,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 2,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 0,
+      "recovery_after_outage_end_seconds": null,
+      "reissue_first_correct_accept_delay_seconds": 0.1325550079345703,
+      "replicate": 2,
+      "revocation_first_correct_rejection_delay_seconds": 0.37694215774536133,
+      "revocation_stale_accepts": 1,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 16
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "baseline",
+      "failed_attempts": 0,
+      "failed_scheduled_events": 0,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-003/run.json",
+          "sha256": "2dd9c19d1190b65c5d7e17be845d2239f3489a8c3e6c7322654fb0532096995a"
+        },
+        "scheduler_sha256": "75fd836acb5a1642367f2939576451468b3ca3e6ae475fc48ed0e045877c31fe"
+      },
+      "issuer_origin_gets": 17,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 3,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 0,
+      "recovery_after_outage_end_seconds": null,
+      "reissue_first_correct_accept_delay_seconds": 0.1254580020904541,
+      "replicate": 3,
+      "revocation_first_correct_rejection_delay_seconds": 0.38719677925109863,
+      "revocation_stale_accepts": 1,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 16
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "baseline",
+      "failed_attempts": 0,
+      "failed_scheduled_events": 0,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-004/run.json",
+          "sha256": "8eaf5078d2fe261fa8b963841ee88637aaa36ab6f7da93ed85b988941574c8d7"
+        },
+        "scheduler_sha256": "036749bd1e58221be7333a76fb5223a9b6903c7303a605824e9409ecd8216e8e"
+      },
+      "issuer_origin_gets": 17,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 4,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 0,
+      "recovery_after_outage_end_seconds": null,
+      "reissue_first_correct_accept_delay_seconds": 0.12990212440490723,
+      "replicate": 4,
+      "revocation_first_correct_rejection_delay_seconds": 0.3875291347503662,
+      "revocation_stale_accepts": 1,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 16
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "baseline",
+      "failed_attempts": 0,
+      "failed_scheduled_events": 0,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-005/run.json",
+          "sha256": "107a489f2df276eeb235042c947ea4e88438fe60db45e686efbf3626d04d1dd7"
+        },
+        "scheduler_sha256": "22fb1cb95f81695f4a8eecbe5750686ef2a6a49a1284ab1f7059af4a87defff7"
+      },
+      "issuer_origin_gets": 17,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 5,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 0,
+      "recovery_after_outage_end_seconds": null,
+      "reissue_first_correct_accept_delay_seconds": 0.13120293617248535,
+      "replicate": 5,
+      "revocation_first_correct_rejection_delay_seconds": 0.38288283348083496,
+      "revocation_stale_accepts": 1,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 16
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "issuer-outage",
+      "failed_attempts": 14,
+      "failed_scheduled_events": 7,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-006/run.json",
+          "sha256": "a24658e9a861e9494801bec6d7623b8aa066490515cf297459c55c990cfe3693"
+        },
+        "scheduler_sha256": "4a66863f36177f104ab9b728b95729b256e25c711393628685d7801841323094"
+      },
+      "issuer_origin_gets": 10,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 6,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 14,
+      "recovery_after_outage_end_seconds": 0.3951401710510254,
+      "reissue_first_correct_accept_delay_seconds": 0.13138508796691895,
+      "replicate": 1,
+      "revocation_first_correct_rejection_delay_seconds": 3.3910610675811768,
+      "revocation_stale_accepts": 13,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 9
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "issuer-outage",
+      "failed_attempts": 14,
+      "failed_scheduled_events": 7,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-007/run.json",
+          "sha256": "fe2b4ff5087cb2d0a8347efb2094ee3e91f2fd10af8c7565538c00332a12a3be"
+        },
+        "scheduler_sha256": "ecd84f8c3b7ee6c956eca81d2b48b1a497dfa94ec7bab111b259cca7b08ee62d"
+      },
+      "issuer_origin_gets": 10,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 7,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 14,
+      "recovery_after_outage_end_seconds": 0.39113283157348633,
+      "reissue_first_correct_accept_delay_seconds": 0.13895082473754883,
+      "replicate": 2,
+      "revocation_first_correct_rejection_delay_seconds": 3.3816680908203125,
+      "revocation_stale_accepts": 13,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 9
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "issuer-outage",
+      "failed_attempts": 14,
+      "failed_scheduled_events": 7,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-008/run.json",
+          "sha256": "f884e1ec557b5a19cbd33908b87aa0f016b2ce50006fadd26e27d4cc171846d1"
+        },
+        "scheduler_sha256": "69b06cc66f26f4fe90cc97531315480f3663de236a7ed1316b03b96fc7e11ea1"
+      },
+      "issuer_origin_gets": 10,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 8,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 14,
+      "recovery_after_outage_end_seconds": 0.392672061920166,
+      "reissue_first_correct_accept_delay_seconds": 0.1378171443939209,
+      "replicate": 3,
+      "revocation_first_correct_rejection_delay_seconds": 3.382753849029541,
+      "revocation_stale_accepts": 13,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 9
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "issuer-outage",
+      "failed_attempts": 14,
+      "failed_scheduled_events": 7,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-009/run.json",
+          "sha256": "31bd623c3dff638eeae587a06e13cdb22cfc57db15681247f75f3c43d5489391"
+        },
+        "scheduler_sha256": "07b33e906d2a7da150d91c480fcfe4c1d224b0475d20be0bdbb6b5ff281133cf"
+      },
+      "issuer_origin_gets": 10,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 9,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 14,
+      "recovery_after_outage_end_seconds": 0.3937201499938965,
+      "reissue_first_correct_accept_delay_seconds": 0.1289200782775879,
+      "replicate": 4,
+      "revocation_first_correct_rejection_delay_seconds": 3.386583089828491,
+      "revocation_stale_accepts": 13,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 9
+    },
+    {
+      "all_post_recovery_pre_reissue_checks_reject": true,
+      "all_post_reissue_refresh_checks_accept": true,
+      "cell": "issuer-outage",
+      "failed_attempts": 14,
+      "failed_scheduled_events": 7,
+      "inputs": {
+        "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+        "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+        "run": {
+          "path": "experiments/evidence/edc-outage-recovery-result/run-010/run.json",
+          "sha256": "07e2f6bdc6410a5af6deb1f63f92efb3b2c257e52acb26b0de538147e806ae27"
+        },
+        "scheduler_sha256": "b334a0d48074d161216b30b88c9f4c79ba805c4527904111806c38a25a48da3f"
+      },
+      "issuer_origin_gets": 10,
+      "mirror_gets": 28,
+      "native_checks": 28,
+      "on_demand_issuer_fallback_gets": 0,
+      "ordinal": 10,
+      "origin_gets_equal_successful_scheduler_events": true,
+      "outage_connection_resets": 14,
+      "recovery_after_outage_end_seconds": 0.39258575439453125,
+      "reissue_first_correct_accept_delay_seconds": 0.13688993453979492,
+      "replicate": 5,
+      "revocation_first_correct_rejection_delay_seconds": 3.3830997943878174,
+      "revocation_stale_accepts": 13,
+      "scheduled_events": 16,
+      "successful_scheduled_events": 9
+    }
+  ],
+  "schema": "vc-unlinkability.edc-outage-recovery-summary/v1",
+  "source_sha256": "c5aaaeaa76850f9be8b56870963be4dbd20b580bfa402fbe63e620cd0665842b"
+}

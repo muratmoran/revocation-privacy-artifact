@@ -1,0 +1,833 @@
+{
+  "by_interval_seconds_and_stack": {
+    "10": {
+      "edc": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.15384615384615383,
+          "estimate": 0.05555555555555558
+        },
+        "control_windows": 120,
+        "control_windows_with_fetch": 26,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 0.7692307692307692,
+          "run_cluster_bootstrap_95": [
+            0.36363636363636365,
+            1.272727272727273
+          ]
+        },
+        "independent_run_clusters": 5,
+        "log_fetch_likelihood_ratio": {
+          "estimate": -0.2623642644674911,
+          "run_cluster_bootstrap_95": [
+            -1.0116009116784799,
+            0.24116205681688824
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": 0.5327485830028734,
+          "bootstrap_distribution_95th_percentile": 0.20377661238703057,
+          "estimate": 0.06549716600574682
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 0.21666666666666667,
+          "run_cluster_bootstrap_95": [
+            0.175,
+            0.275
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.27777777777777773,
+          "run_cluster_bootstrap_95": [
+            0.15384615384615383,
+            0.3888888888888889
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": -0.05555555555555558,
+          "run_cluster_bootstrap_95": [
+            -0.1794871794871795,
+            0.05555555555555558
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.16666666666666666,
+          "run_cluster_bootstrap_95": [
+            0.1,
+            0.25
+          ]
+        },
+        "saturation_warning": null,
+        "status_windows": 60,
+        "status_windows_with_fetch": 10
+      },
+      "procivis": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.15384615384615383,
+          "estimate": 0.05555555555555558
+        },
+        "control_windows": 120,
+        "control_windows_with_fetch": 26,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 0.7692307692307692,
+          "run_cluster_bootstrap_95": [
+            0.36363636363636365,
+            1.272727272727273
+          ]
+        },
+        "independent_run_clusters": 5,
+        "log_fetch_likelihood_ratio": {
+          "estimate": -0.2623642644674911,
+          "run_cluster_bootstrap_95": [
+            -1.0116009116784799,
+            0.24116205681688824
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": 0.5327485830028734,
+          "bootstrap_distribution_95th_percentile": 0.20377661238703057,
+          "estimate": 0.06549716600574682
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 0.21666666666666667,
+          "run_cluster_bootstrap_95": [
+            0.175,
+            0.275
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.27777777777777773,
+          "run_cluster_bootstrap_95": [
+            0.15384615384615383,
+            0.3888888888888889
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": -0.05555555555555558,
+          "run_cluster_bootstrap_95": [
+            -0.1794871794871795,
+            0.05555555555555558
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.16666666666666666,
+          "run_cluster_bootstrap_95": [
+            0.1,
+            0.25
+          ]
+        },
+        "saturation_warning": null,
+        "status_windows": 60,
+        "status_windows_with_fetch": 10
+      },
+      "spruceid": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.15384615384615383,
+          "estimate": 0.05555555555555558
+        },
+        "control_windows": 120,
+        "control_windows_with_fetch": 26,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 0.7692307692307692,
+          "run_cluster_bootstrap_95": [
+            0.36363636363636365,
+            1.272727272727273
+          ]
+        },
+        "independent_run_clusters": 5,
+        "log_fetch_likelihood_ratio": {
+          "estimate": -0.2623642644674911,
+          "run_cluster_bootstrap_95": [
+            -1.0116009116784799,
+            0.24116205681688824
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": 0.5327485830028734,
+          "bootstrap_distribution_95th_percentile": 0.20377661238703057,
+          "estimate": 0.06549716600574682
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 0.21666666666666667,
+          "run_cluster_bootstrap_95": [
+            0.175,
+            0.275
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.27777777777777773,
+          "run_cluster_bootstrap_95": [
+            0.15384615384615383,
+            0.3888888888888889
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": -0.05555555555555558,
+          "run_cluster_bootstrap_95": [
+            -0.1794871794871795,
+            0.05555555555555558
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.16666666666666666,
+          "run_cluster_bootstrap_95": [
+            0.1,
+            0.25
+          ]
+        },
+        "saturation_warning": null,
+        "status_windows": 60,
+        "status_windows_with_fetch": 10
+      }
+    },
+    "2": {
+      "edc": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.0,
+          "estimate": 0.0
+        },
+        "control_windows": 120,
+        "control_windows_with_fetch": 120,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "independent_run_clusters": 5,
+        "log_fetch_likelihood_ratio": {
+          "estimate": 0.0,
+          "run_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": null,
+          "bootstrap_distribution_95th_percentile": 0.0,
+          "estimate": 0.0
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.3333333333333333,
+          "run_cluster_bootstrap_95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": 0.0,
+          "run_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "saturation_warning": "Every run has q=b=1 at w=T; cluster resampling therefore collapses to zero uncertainty. This is a scoring-window saturation result, not evidence that unobserved phases have zero variance.",
+        "status_windows": 60,
+        "status_windows_with_fetch": 60
+      },
+      "procivis": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.0,
+          "estimate": 0.0
+        },
+        "control_windows": 120,
+        "control_windows_with_fetch": 120,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "independent_run_clusters": 5,
+        "log_fetch_likelihood_ratio": {
+          "estimate": 0.0,
+          "run_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": null,
+          "bootstrap_distribution_95th_percentile": 0.0,
+          "estimate": 0.0
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.3333333333333333,
+          "run_cluster_bootstrap_95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": 0.0,
+          "run_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "saturation_warning": "Every run has q=b=1 at w=T; cluster resampling therefore collapses to zero uncertainty. This is a scoring-window saturation result, not evidence that unobserved phases have zero variance.",
+        "status_windows": 60,
+        "status_windows_with_fetch": 60
+      },
+      "spruceid": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.0,
+          "estimate": 0.0
+        },
+        "control_windows": 120,
+        "control_windows_with_fetch": 120,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "independent_run_clusters": 5,
+        "log_fetch_likelihood_ratio": {
+          "estimate": 0.0,
+          "run_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": null,
+          "bootstrap_distribution_95th_percentile": 0.0,
+          "estimate": 0.0
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.3333333333333333,
+          "run_cluster_bootstrap_95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": 0.0,
+          "run_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 1.0,
+          "run_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "saturation_warning": "Every run has q=b=1 at w=T; cluster resampling therefore collapses to zero uncertainty. This is a scoring-window saturation result, not evidence that unobserved phases have zero variance.",
+        "status_windows": 60,
+        "status_windows_with_fetch": 60
+      }
+    },
+    "5": {
+      "edc": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.03771661569826701,
+          "estimate": 0.014925373134328346
+        },
+        "control_windows": 1680,
+        "control_windows_with_fetch": 655,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 1.0687022900763359,
+          "run_cluster_bootstrap_95": [
+            0.9467416115042231,
+            1.2019230769230769
+          ]
+        },
+        "independent_run_clusters": 70,
+        "log_fetch_likelihood_ratio": {
+          "estimate": 0.06644509940815276,
+          "run_cluster_bootstrap_95": [
+            -0.054729072886203003,
+            0.18392283816092841
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": 0.4916951264268428,
+          "bootstrap_distribution_95th_percentile": 0.041334441450390974,
+          "estimate": 0.0166097471463144
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 0.3898809523809524,
+          "run_cluster_bootstrap_95": [
+            0.36547619047619045,
+            0.4154761904761905
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.34825870646766166,
+          "run_cluster_bootstrap_95": [
+            0.32128423057790073,
+            0.37537537537537535
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": 0.014925373134328346,
+          "run_cluster_bootstrap_95": [
+            -0.012049102755432564,
+            0.04204204204204204
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.4166666666666667,
+          "run_cluster_bootstrap_95": [
+            0.37976190476190474,
+            0.45476190476190476
+          ]
+        },
+        "saturation_warning": null,
+        "status_windows": 840,
+        "status_windows_with_fetch": 350
+      },
+      "procivis": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.03644797879390316,
+          "estimate": 0.013585155732273035
+        },
+        "control_windows": 1680,
+        "control_windows_with_fetch": 657,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 1.0624048706240488,
+          "run_cluster_bootstrap_95": [
+            0.9400278940027895,
+            1.1962032768316673
+          ]
+        },
+        "independent_run_clusters": 70,
+        "log_fetch_likelihood_ratio": {
+          "estimate": 0.06053508427776201,
+          "run_cluster_bootstrap_95": [
+            -0.061845729687313195,
+            0.17915260498472055
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": 0.4924336920962162,
+          "bootstrap_distribution_95th_percentile": 0.039977258081703736,
+          "estimate": 0.015132615807567666
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 0.39107142857142857,
+          "run_cluster_bootstrap_95": [
+            0.36607142857142855,
+            0.4166666666666667
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.34691848906560635,
+          "run_cluster_bootstrap_95": [
+            0.31973434535104356,
+            0.3742575716314263
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": 0.013585155732273035,
+          "run_cluster_bootstrap_95": [
+            -0.013598987982289756,
+            0.040924238298092996
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.4154761904761905,
+          "run_cluster_bootstrap_95": [
+            0.37857142857142856,
+            0.4535714285714285
+          ]
+        },
+        "saturation_warning": null,
+        "status_windows": 840,
+        "status_windows_with_fetch": 349
+      },
+      "spruceid": {
+        "absolute_posterior_advantage_at_experimental_prior": {
+          "bootstrap_distribution_95th_percentile": 0.03644797879390316,
+          "estimate": 0.013585155732273035
+        },
+        "control_windows": 1680,
+        "control_windows_with_fetch": 657,
+        "experimental_event_prior": 0.3333333333333333,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": 1.0624048706240488,
+          "run_cluster_bootstrap_95": [
+            0.9400278940027895,
+            1.1962032768316673
+          ]
+        },
+        "independent_run_clusters": 70,
+        "log_fetch_likelihood_ratio": {
+          "estimate": 0.06053508427776201,
+          "run_cluster_bootstrap_95": [
+            -0.061845729687313195,
+            0.17915260498472055
+          ]
+        },
+        "maximum_posterior_advantage_over_all_non_degenerate_priors": {
+          "attaining_prior": 0.4924336920962162,
+          "bootstrap_distribution_95th_percentile": 0.039977258081703736,
+          "estimate": 0.015132615807567666
+        },
+        "null_window_fetch_probability_b": {
+          "estimate": 0.39107142857142857,
+          "run_cluster_bootstrap_95": [
+            0.36607142857142855,
+            0.4166666666666667
+          ]
+        },
+        "posterior_event_probability_after_fetch": {
+          "estimate": 0.34691848906560635,
+          "run_cluster_bootstrap_95": [
+            0.31973434535104356,
+            0.3742575716314263
+          ]
+        },
+        "posterior_minus_prior_signed_shift": {
+          "estimate": 0.013585155732273035,
+          "run_cluster_bootstrap_95": [
+            -0.013598987982289756,
+            0.040924238298092996
+          ]
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.4154761904761905,
+          "run_cluster_bootstrap_95": [
+            0.37857142857142856,
+            0.4535714285714285
+          ]
+        },
+        "saturation_warning": null,
+        "status_windows": 840,
+        "status_windows_with_fetch": 349
+      }
+    }
+  },
+  "claim_boundary": "Post-result secondary analysis of already admitted controlled-localhost pilot and scheduled-policy runs. It exposes a metric boundary and quantifies direct/native pilot plus 2/5/10-second scheduled cells; it does not replace the preregistered five-second TOST, turn five-run extension cells into equivalence tests, establish product defaults, or support a causal direct-versus-cache effect, deployed-network result, or general VC-unlinkability claim.",
+  "classification": "completed-post-result-exploratory-policy-and-interval-event-inference",
+  "inputs": {
+    "interval_result": {
+      "path": "experiments/evidence/scheduled-interval-sweep-result/interval-sweep-summary.json",
+      "sha256": "7fcfcfb49527c49e1a3d73af3244b99eb9deac5fc8668da07bba4372ad1b40e4"
+    },
+    "pilot_result": {
+      "path": "experiments/evidence/cross-stack-pilot/result.json",
+      "sha256": "39f960c42363c1ecadf4c3988ff1a03e0a28fca8babfcbd2cb0493c3f6ee5cf4"
+    },
+    "primary_result": {
+      "path": "experiments/evidence/scheduled-confirmatory-result/progress-summary.json",
+      "sha256": "6a9827337b70f44d5546f5b4588a492061d8223cf966126ddad0c93cca087f21"
+    }
+  },
+  "method": {
+    "bootstrap_confidence": 0.95,
+    "bootstrap_replicates": 100000,
+    "direct_native_handling": "three signed pilot runs per implementation-policy composition; policy is confounded with stack, and zero background-fetch cells are reported as empirical point boundaries without a finite cluster-bootstrap interval, causal cache contrast, or equivalence claim",
+    "event_prior": "fixed by every signed schedule at 12 presentation and 24 null windows (pi=1/3)",
+    "five_second_handling": "completed 70-seed primary result used as a reference, not added to the paired extension inference",
+    "stack_handling": "each stack is reported separately; matched executions are not pooled as independent replications",
+    "two_ten_second_handling": "five fresh schedule seeds paired within stack",
+    "uncertainty": "nonparametric percentile bootstrap over independent signed schedule runs"
+  },
+  "metric_result": {
+    "absolute_difference_insufficiency": "For any fixed 0<epsilon<1, choose b=delta and q=delta+epsilon. Then |q-b|=epsilon, but as delta tends to zero q/b is unbounded and Pr[E=1|F=1] tends to one for every fixed pi>0.",
+    "bounded_background_corollary": "if |q-b|<=epsilon and b>=beta>0, then |q/b-1|<=epsilon/beta",
+    "consequence": "An absolute q-b equivalence margin is a useful schedule-association endpoint but is not by itself an unlinkability guarantee. Report q/b (or log(q/b)) and a background-rate or posterior bound as well.",
+    "posterior_odds_identity": "posterior odds / prior odds = q/b for an observed fetch",
+    "prior_robust_advantage_formula": "max over 0<pi<1 of |Pr[E=1|F=1]-pi| = |sqrt(q/b)-1|/(sqrt(q/b)+1)"
+  },
+  "observer_mapping": "q and b use origin-confirmed fetch-in-window labels. The frozen issuer-path TLS localiser matched every scheduled fetch in these admitted cells, so the observed fetch set is also available to that passive view.",
+  "paired_two_ten_second_contrasts": {
+    "edc": {
+      "interpretation": "descriptive five-pair post-confirmatory contrast; not an equivalence test",
+      "paired_schedule_seeds": 5,
+      "ten_minus_two_second_log_likelihood_ratio": {
+        "estimate": -0.2623642644674911,
+        "paired_run_cluster_bootstrap_95": [
+          -1.0116009116784799,
+          0.24116205681688824
+        ]
+      },
+      "ten_minus_two_second_prior_robust_advantage": {
+        "estimate": 0.06549716600574682,
+        "paired_run_cluster_bootstrap_95": [
+          0.0,
+          0.2476429769397715
+        ]
+      },
+      "ten_minus_two_second_signed_posterior_shift": {
+        "estimate": -0.05555555555555558,
+        "paired_run_cluster_bootstrap_95": [
+          -0.1794871794871795,
+          0.05555555555555558
+        ]
+      }
+    },
+    "procivis": {
+      "interpretation": "descriptive five-pair post-confirmatory contrast; not an equivalence test",
+      "paired_schedule_seeds": 5,
+      "ten_minus_two_second_log_likelihood_ratio": {
+        "estimate": -0.2623642644674911,
+        "paired_run_cluster_bootstrap_95": [
+          -1.0116009116784799,
+          0.24116205681688824
+        ]
+      },
+      "ten_minus_two_second_prior_robust_advantage": {
+        "estimate": 0.06549716600574682,
+        "paired_run_cluster_bootstrap_95": [
+          0.0,
+          0.2476429769397715
+        ]
+      },
+      "ten_minus_two_second_signed_posterior_shift": {
+        "estimate": -0.05555555555555558,
+        "paired_run_cluster_bootstrap_95": [
+          -0.1794871794871795,
+          0.05555555555555558
+        ]
+      }
+    },
+    "spruceid": {
+      "interpretation": "descriptive five-pair post-confirmatory contrast; not an equivalence test",
+      "paired_schedule_seeds": 5,
+      "ten_minus_two_second_log_likelihood_ratio": {
+        "estimate": -0.2623642644674911,
+        "paired_run_cluster_bootstrap_95": [
+          -1.0116009116784799,
+          0.24116205681688824
+        ]
+      },
+      "ten_minus_two_second_prior_robust_advantage": {
+        "estimate": 0.06549716600574682,
+        "paired_run_cluster_bootstrap_95": [
+          0.0,
+          0.2476429769397715
+        ]
+      },
+      "ten_minus_two_second_signed_posterior_shift": {
+        "estimate": -0.05555555555555558,
+        "paired_run_cluster_bootstrap_95": [
+          -0.1794871794871795,
+          0.05555555555555558
+        ]
+      }
+    }
+  },
+  "pilot_direct_and_native_cache_composition_decomposition": {
+    "cells": {
+      "procivis_native_cache": {
+        "absolute_risk_difference_q_minus_b": 0.08333333333333333,
+        "control_windows": 72,
+        "control_windows_with_fetch": 0,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": "positive-infinity",
+          "reason": "q>0 and b=0 in the admitted pilot windows"
+        },
+        "implementation": "procivis",
+        "independent_run_clusters": 3,
+        "inside_primary_point_margin_without_an_equivalence_test": true,
+        "null_window_fetch_probability_b": {
+          "estimate": 0.0,
+          "window_level_wilson_95_descriptive_only": [
+            0.0,
+            0.05065117259645781
+          ]
+        },
+        "policy": "native_cache",
+        "posterior_event_probability_after_fetch_at_experimental_prior": {
+          "absolute_advantage": 0.6666666666666667,
+          "estimate": 1.0,
+          "experimental_prior": 0.3333333333333333
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 0.08333333333333333,
+          "window_level_wilson_95_descriptive_only": [
+            0.02874861133599338,
+            0.2182669124927263
+          ]
+        },
+        "prior_robust_posterior_advantage": {
+          "attained": false,
+          "reason": "the q/b likelihood-ratio limit is positive infinity",
+          "supremum": 1.0
+        },
+        "revocation_correctness": {
+          "correct": 0,
+          "presentations": 12,
+          "rate": 0.0
+        },
+        "run_cluster_pattern": [
+          [
+            1,
+            12,
+            0,
+            24
+          ],
+          [
+            1,
+            12,
+            0,
+            24
+          ],
+          [
+            1,
+            12,
+            0,
+            24
+          ]
+        ],
+        "status_windows": 36,
+        "status_windows_with_fetch": 3,
+        "uncertainty_boundary": "Three run clusters have the same zero-background pattern, so cluster resampling is degenerate and no finite likelihood-ratio interval or equivalence test is reported. Wilson intervals treat windows as independent and are retained only as the original descriptive pilot calibration."
+      },
+      "spruceid_direct": {
+        "absolute_risk_difference_q_minus_b": 1.0,
+        "control_windows": 72,
+        "control_windows_with_fetch": 0,
+        "fetch_likelihood_ratio_q_over_b": {
+          "estimate": "positive-infinity",
+          "reason": "q>0 and b=0 in the admitted pilot windows"
+        },
+        "implementation": "spruceid",
+        "independent_run_clusters": 3,
+        "inside_primary_point_margin_without_an_equivalence_test": false,
+        "null_window_fetch_probability_b": {
+          "estimate": 0.0,
+          "window_level_wilson_95_descriptive_only": [
+            0.0,
+            0.05065117259645781
+          ]
+        },
+        "policy": "direct",
+        "posterior_event_probability_after_fetch_at_experimental_prior": {
+          "absolute_advantage": 0.6666666666666667,
+          "estimate": 1.0,
+          "experimental_prior": 0.3333333333333333
+        },
+        "presentation_conditioned_fetch_probability_q": {
+          "estimate": 1.0,
+          "window_level_wilson_95_descriptive_only": [
+            0.9035813714055363,
+            1.0
+          ]
+        },
+        "prior_robust_posterior_advantage": {
+          "attained": false,
+          "reason": "the q/b likelihood-ratio limit is positive infinity",
+          "supremum": 1.0
+        },
+        "revocation_correctness": {
+          "correct": 12,
+          "presentations": 12,
+          "rate": 1.0
+        },
+        "run_cluster_pattern": [
+          [
+            12,
+            12,
+            0,
+            24
+          ],
+          [
+            12,
+            12,
+            0,
+            24
+          ],
+          [
+            12,
+            12,
+            0,
+            24
+          ]
+        ],
+        "status_windows": 36,
+        "status_windows_with_fetch": 36,
+        "uncertainty_boundary": "Three run clusters have the same zero-background pattern, so cluster resampling is degenerate and no finite likelihood-ratio interval or equivalence test is reported. Wilson intervals treat windows as independent and are retained only as the original descriptive pilot calibration."
+      }
+    },
+    "finding": "Across the SpruceID-direct and Procivis-300-second-cache compositions, observed presentation exposure differs from 36/36 to 3/36, but neither creates background cover: every observed pilot fetch remains presentation-specific at the empirical point, while revoked rejection differs from 12/12 to 0/12. Exposure frequency, conditional fetch informativeness, and freshness are therefore distinct endpoints; the cross-stack contrast does not identify a causal cache effect.",
+    "margin_warning": "The native-cache point q-b=3/36 is inside +/-0.10, yet b=0 makes its empirical fetch likelihood ratio infinite. With only three clusters and policy confounded with implementation, this is a mechanism illustration, not an equivalence result or causal policy comparison.",
+    "raw_analysis_inputs": [
+      {
+        "bytes": 34484,
+        "path": "experiments/evidence/cross-stack-pilot/procivis-native-cache/analysis.json",
+        "sha256": "e3ac348eae9ae49c09393c842ffd326ae6e527869a10a017c4c09a4d8bc9f340"
+      },
+      {
+        "bytes": 34487,
+        "path": "experiments/evidence/cross-stack-pilot/replication-b/procivis-native-cache/analysis.json",
+        "sha256": "caf9f862a033eaad818d943b8ea6057f50534c3b99fde112cde10c312233b3d9"
+      },
+      {
+        "bytes": 44044,
+        "path": "experiments/evidence/cross-stack-pilot/replication-b/spruceid-direct/analysis.json",
+        "sha256": "c6d676e483ec5ef7871665f1d3de4bba275dbe659f404c3cd8c0b4a931488b16"
+      },
+      {
+        "bytes": 34491,
+        "path": "experiments/evidence/cross-stack-pilot/replication-c/procivis-native-cache/analysis.json",
+        "sha256": "6a27e4cb464c1daa61d350053f26dcfe0585398b1cd880c634e25f658128724f"
+      },
+      {
+        "bytes": 44048,
+        "path": "experiments/evidence/cross-stack-pilot/replication-c/spruceid-direct/analysis.json",
+        "sha256": "6467ae1d1e2c4942d46ce9e4389e7a22fc4dd1473bf255def09b95774cb34340"
+      },
+      {
+        "bytes": 44051,
+        "path": "experiments/evidence/cross-stack-pilot/spruceid-direct/analysis.json",
+        "sha256": "a46e20ab6ab4d54173350087f2437eef9fbc09899c697ee94f08443e67204b66"
+      }
+    ]
+  },
+  "schema": "vc-unlinkability.bayesian-event-inference/v2",
+  "source_sha256": {
+    "analyzer": "8fedc1cc2402afd6f8c46f3bd33bba24cdd69955d9892f4432a327e8d7fb2e73"
+  }
+}

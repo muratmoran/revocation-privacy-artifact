@@ -1,0 +1,430 @@
+{
+  "adapter": "eclipse-edc",
+  "audience_condition": "held constant at matching expected audience",
+  "audience_effect_test": false,
+  "background_cover": {
+    "analysis_tier_observations": [],
+    "completed_requests": 0,
+    "enabled": false,
+    "offset_ms": null,
+    "schedule_independent_of_presentation_conditions": true,
+    "scheduled_windows": [],
+    "seed": null,
+    "transport": "none"
+  },
+  "cache": {
+    "configured_validity_ms": 1
+  },
+  "claim_boundary": "Randomized calibration for the native EDC validation-service endpoint only. The merged output is an analysis-tier file and the origin view is retained separately. No passive TLS capture is performed. It is not a complete two-party DCP run, does not test audience impact, and is not a privacy result.",
+  "classification": "randomized-single-stack-calibration-not-privacy-evidence",
+  "counts": {
+    "no_status_presentation_origin_gets": 0,
+    "no_status_presentation_trials": 4,
+    "null_origin_gets": 0,
+    "null_trials": 4,
+    "presentation_accepts": 8,
+    "status_presentation_origin_gets": 4,
+    "status_presentation_trials": 4
+  },
+  "full_dcp_exchange": false,
+  "integrity": {
+    "analysis_and_origin_views_separated": true,
+    "manifest_signature": "unsigned-calibration"
+  },
+  "origin": {
+    "adapter_correlation_headers_forwarded": false,
+    "cache_control": "public, max-age=0, must-revalidate",
+    "correlation_transport": "offline local trial windows and origin request IDs",
+    "ground_truth_identifiers_embedded_in_signed_objects": false,
+    "observer_view_path": "experiments/evidence/edc-cache-crossover-result/pair-005/cache-1/origin.jsonl",
+    "observer_view_sha256": "1def7638f31046c5452e0ad9d6298c67f2dc59881cd0ea9a099661309540179d",
+    "passive_tls_capture": false,
+    "run_or_trial_ids_in_status_url": false,
+    "status_url": "http://127.0.0.1:18089/status/1",
+    "tls_transport": false,
+    "total_status_gets": 4
+  },
+  "privacy_finding": false,
+  "result": "completed-calibration",
+  "run_completed_at": "2026-07-14T13:46:48.972588+00:00",
+  "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+  "run_started_at": "2026-07-14T13:46:43.190402+00:00",
+  "schedule": {
+    "conditions": {
+      "null": 4,
+      "presentation_no_status": 4,
+      "presentation_status": 4
+    },
+    "interval_ms": 500.0,
+    "plan_sha256": "ddaf149c3f412cf5350e2069fa7f161c2e58b3ac8d5195f37948e739e0ba0d80",
+    "seed": "edc-cache-crossover-005-5dcf9d18fc4109434e97922c5f40bf0f",
+    "settle_ms": 75.0,
+    "trials": 12
+  },
+  "schema": "vc-unlinkability.edc-randomized-pilot/v1",
+  "scope": "native-in-process-status-presentation-versus-no-status-presentation-versus-null",
+  "source_sha256": {
+    "admission_adapter": "f8d644061503705e1e9841b2cdfb07967ad19e998e88747ed60c1a5f8a343c17",
+    "controlled_origin": "f38ad1b33f6f52f9fb6a4e8c2831b40b3e6291be568ccd5421525f7973539b1a",
+    "pilot_runner": "d63483dd3bed11cca269d021cff81fb3b19c504c10f23e929f5e33ffcdca011e",
+    "pilot_shell": "52315232324a5535fc4d19d29de4b9abbbf019c04dfc6ca88aa38384508e8de5"
+  },
+  "status_representation_boundary": "application/vc+jwt with the pinned parser's legacy vc claim",
+  "transport": {
+    "jitter_ms_per_proxy_read": 0.0,
+    "latency_ms_per_proxy_read": 0.0,
+    "packet_loss_injected": false,
+    "profile": "direct-localhost",
+    "rate_bytes_per_second": 0.0,
+    "seed": "edc-transparent-proxy-1",
+    "tls_terminated_by_impairment_layer": false,
+    "transparent_to_tls": false
+  },
+  "trials": [
+    {
+      "adapter_duration_ms": 114.239,
+      "condition": "presentation_no_status",
+      "decision": "accept",
+      "duration_ms": 169.627,
+      "ended_at": "2026-07-14T13:46:43.570167+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": false,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036803,
+        "nonce": "P74YGaISG7ljw26PGq_IPOJZrte50ige",
+        "presentation_sha256": "dc2d06290d4ddf04b2cc71b452301de1f7b1d5ba98216fff5dd70d1f08f40991",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 0,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 10.146,
+      "scheduled_offset_ms": 0.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:43.400557+00:00",
+      "trial_id": "f455a6b8-4da0-4153-bb55-64e0ae843ec6",
+      "verification_key_resolutions": 3
+    },
+    {
+      "adapter_duration_ms": null,
+      "condition": "null",
+      "decision": null,
+      "duration_ms": 77.445,
+      "ended_at": "2026-07-14T13:46:43.978012+00:00",
+      "execution_scope": "no-verifier-invocation",
+      "fresh_presentation": null,
+      "ordinal": 1,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 10.181,
+      "scheduled_offset_ms": 500.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:43.900595+00:00",
+      "trial_id": "49982b47-e621-4622-9ae0-249252626364",
+      "verification_key_resolutions": null
+    },
+    {
+      "adapter_duration_ms": 65.388,
+      "condition": "presentation_no_status",
+      "decision": "accept",
+      "duration_ms": 119.234,
+      "ended_at": "2026-07-14T13:46:44.515935+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": false,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036804,
+        "nonce": "2XiH-LdM-ym2p0dsEQyAeRe_9ME3Vv-L",
+        "presentation_sha256": "a0e0ab57ac2fcf8ae9b3caf99b37eca3ffd054c949e0d2c011fffbc08f874c45",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 2,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 6.3,
+      "scheduled_offset_ms": 1000.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:44.396717+00:00",
+      "trial_id": "1915e1a1-e96e-4548-9586-9638cf182410",
+      "verification_key_resolutions": 3
+    },
+    {
+      "adapter_duration_ms": null,
+      "condition": "null",
+      "decision": null,
+      "duration_ms": 79.978,
+      "ended_at": "2026-07-14T13:46:44.977235+00:00",
+      "execution_scope": "no-verifier-invocation",
+      "fresh_presentation": null,
+      "ordinal": 3,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 6.872,
+      "scheduled_offset_ms": 1500.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:44.897292+00:00",
+      "trial_id": "10209344-eccd-4f22-874f-1fe01b1beadb",
+      "verification_key_resolutions": null
+    },
+    {
+      "adapter_duration_ms": 121.051,
+      "condition": "presentation_status",
+      "decision": "accept",
+      "duration_ms": 175.989,
+      "ended_at": "2026-07-14T13:46:45.569533+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": true,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036805,
+        "nonce": "ysz6tohDiE3gjUEpJRQtimEvSbK0Wt41",
+        "presentation_sha256": "96286879ab2fe6444f45f808202dda1722a6baac1cc1f55a2e3c4b5a3a7b5f82",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 4,
+      "origin_gets": 1,
+      "origin_observed_at": [
+        "2026-07-14T13:46:45.517321+00:00"
+      ],
+      "origin_request_ids": [
+        "934c5a4cadcb4c558bf177bfb112f7f9"
+      ],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 3.134,
+      "scheduled_offset_ms": 2000.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:45.393559+00:00",
+      "trial_id": "7ae9881e-207a-487d-ba67-8835b2419aea",
+      "verification_key_resolutions": 4
+    },
+    {
+      "adapter_duration_ms": 69.967,
+      "condition": "presentation_status",
+      "decision": "accept",
+      "duration_ms": 124.889,
+      "ended_at": "2026-07-14T13:46:46.024693+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": true,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036805,
+        "nonce": "FWNLJBJS4PBgYpjQXTBU5tHvNf-uHlt0",
+        "presentation_sha256": "fc6e06b46585eb9deb95ac799544d1f794dbec21ee550bb5a45745b2444bea5b",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 5,
+      "origin_gets": 1,
+      "origin_observed_at": [
+        "2026-07-14T13:46:46.002108+00:00"
+      ],
+      "origin_request_ids": [
+        "f412abf1b7114dcabb63c65435e7edcf"
+      ],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 9.39,
+      "scheduled_offset_ms": 2500.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:45.899816+00:00",
+      "trial_id": "4df6c7c4-018a-42b3-adb1-68729c09279c",
+      "verification_key_resolutions": 4
+    },
+    {
+      "adapter_duration_ms": 64.508,
+      "condition": "presentation_no_status",
+      "decision": "accept",
+      "duration_ms": 117.338,
+      "ended_at": "2026-07-14T13:46:46.512339+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": false,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036806,
+        "nonce": "AS3jvonxMLfZQIIXJEnauq9y39GmZgIa",
+        "presentation_sha256": "878bfaee449ddbfd67efc10fefbcee60b39047b18028f5830e790b284147d3b2",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 6,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 4.584,
+      "scheduled_offset_ms": 3000.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:46.395018+00:00",
+      "trial_id": "4f468858-7cd0-48b7-9349-d6b24c6c0e15",
+      "verification_key_resolutions": 3
+    },
+    {
+      "adapter_duration_ms": 67.534,
+      "condition": "presentation_status",
+      "decision": "accept",
+      "duration_ms": 121.032,
+      "ended_at": "2026-07-14T13:46:47.021443+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": true,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036806,
+        "nonce": "5jbCVOMNyu1TxP4Elp5liRt6_C35Ey12",
+        "presentation_sha256": "7ff0c9a59aa22e423514120f16b46b565dab96fbe3d2bd8d98f0284f3b3cdccf",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 7,
+      "origin_gets": 1,
+      "origin_observed_at": [
+        "2026-07-14T13:46:47.001143+00:00"
+      ],
+      "origin_request_ids": [
+        "a72e411c7dbc4c729938af5e7a94f963"
+      ],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 9.99,
+      "scheduled_offset_ms": 3500.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:46.900426+00:00",
+      "trial_id": "1fe9a3d8-8aee-45ff-aac2-4f5af731f786",
+      "verification_key_resolutions": 4
+    },
+    {
+      "adapter_duration_ms": 66.473,
+      "condition": "presentation_status",
+      "decision": "accept",
+      "duration_ms": 120.913,
+      "ended_at": "2026-07-14T13:46:47.514573+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": true,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036807,
+        "nonce": "z9dc26pKqYcj1LuRs3R-ZjbuviYa5-7Z",
+        "presentation_sha256": "6b10ffafa89f168e916a582f5ea025ecdcee23e6766ea5ae37440d971715a0dd",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 8,
+      "origin_gets": 1,
+      "origin_observed_at": [
+        "2026-07-14T13:46:47.493814+00:00"
+      ],
+      "origin_request_ids": [
+        "a2ea3d186159437dae484ace34f061bc"
+      ],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 3.235,
+      "scheduled_offset_ms": 4000.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:47.393676+00:00",
+      "trial_id": "7694ea91-e1b9-4c59-b06f-d2bf3f4b1dcd",
+      "verification_key_resolutions": 4
+    },
+    {
+      "adapter_duration_ms": 66.369,
+      "condition": "presentation_no_status",
+      "decision": "accept",
+      "duration_ms": 120.224,
+      "ended_at": "2026-07-14T13:46:48.015559+00:00",
+      "execution_scope": "native-in-process-presentation-validation",
+      "fresh_presentation": {
+        "credential_has_status": false,
+        "ground_truth_identifiers_embedded": false,
+        "issued_at": 1784036807,
+        "nonce": "7nCPxOJ9Kg3ZkQu7BCfbVG80ZRYhPE-O",
+        "presentation_sha256": "0660ab6cdbd5a461ccbbf494cdbb703379d3f384f48e15bd3f7ec230031759d0",
+        "signature_preflight": {
+          "credential": true,
+          "inner_presentation": true,
+          "outer_presentation": true
+        }
+      },
+      "ordinal": 9,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 4.905,
+      "scheduled_offset_ms": 4500.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:47.895351+00:00",
+      "trial_id": "45a8cc9a-dc84-4746-a98f-83788b43c325",
+      "verification_key_resolutions": 3
+    },
+    {
+      "adapter_duration_ms": null,
+      "condition": "null",
+      "decision": null,
+      "duration_ms": 85.136,
+      "ended_at": "2026-07-14T13:46:48.485533+00:00",
+      "execution_scope": "no-verifier-invocation",
+      "fresh_presentation": null,
+      "ordinal": 10,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 10.062,
+      "scheduled_offset_ms": 5000.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:48.400512+00:00",
+      "trial_id": "5aff42ad-aed5-4627-a307-a8934ae3b5b2",
+      "verification_key_resolutions": null
+    },
+    {
+      "adapter_duration_ms": null,
+      "condition": "null",
+      "decision": null,
+      "duration_ms": 78.315,
+      "ended_at": "2026-07-14T13:46:48.970231+00:00",
+      "execution_scope": "no-verifier-invocation",
+      "fresh_presentation": null,
+      "ordinal": 11,
+      "origin_gets": 0,
+      "origin_observed_at": [],
+      "origin_request_ids": [],
+      "run_id": "11b46efb-d8f1-42c1-89bf-b7e259ee4b84",
+      "schedule_lateness_ms": 1.49,
+      "scheduled_offset_ms": 5500.0,
+      "schema": "vc-unlinkability.edc-randomized-trial/v1",
+      "started_at": "2026-07-14T13:46:48.891942+00:00",
+      "trial_id": "8dd9bb7a-b10c-451a-80ca-e9019482cad7",
+      "verification_key_resolutions": null
+    }
+  ],
+  "upstream_commit": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6"
+}

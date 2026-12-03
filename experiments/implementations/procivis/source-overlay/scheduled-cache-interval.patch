@@ -1,0 +1,26 @@
+diff --git a/apps/core-server/tests/procivis_presentation_control.rs b/apps/core-server/tests/procivis_presentation_control.rs
+--- a/apps/core-server/tests/procivis_presentation_control.rs
++++ b/apps/core-server/tests/procivis_presentation_control.rs
+@@ -630,16 +630,18 @@ async fn procivis_signed_randomized_native_cache_pilot() {
+         .collect();
+     assert_eq!(credential_ids.len(), 4);
+ 
+-    let cache_config = r#"
++    let cache_refresh_after =
++        env::var("VC_SIGNED_CACHE_REFRESH_AFTER").unwrap_or_else(|_| "300".to_string());
++    let cache_config = format!(r#"
+ cacheEntities:
+   STATUS_LIST_CREDENTIAL:
+     cacheType: DB
+-    refreshAfter: 300
++    refreshAfter: {cache_refresh_after}
+     cacheRefreshTimeout: 86400
+     cacheSize: 1000
+-"#;
++"#);
+     let (context, organisation, _, verifier_identifier, verifier_key) =
+-        TestContext::new_with_did(Some(cache_config.to_string())).await;
++        TestContext::new_with_did(Some(cache_config)).await;
+     let claim_id = Uuid::new_v4();
+     let claims = vec![(claim_id, "cat1", true, "STRING", false)];
+     let credential_schema = create_credential_schema_with_claims(

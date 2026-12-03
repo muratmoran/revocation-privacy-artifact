@@ -1,0 +1,2658 @@
+{
+  "attempt_audit": {
+    "all_30_planned_stack_runs_eventually_admitted": true,
+    "by_cell": {
+      "t02000ms": {
+        "completed_attempts": 17,
+        "failed_attempts": [
+          {
+            "admitted": false,
+            "at": "2026-07-13T18:20:45.034799+00:00",
+            "exit_code": 127,
+            "note": "The batch log path was reused by the successful retry, so the original failure text is not retained.",
+            "ordinal": 1,
+            "stack": "spruceid"
+          },
+          {
+            "admitted": false,
+            "at": "2026-07-13T18:22:42.999783+00:00",
+            "exit_code": 2,
+            "note": "The batch log path was reused by the successful retry, so the original failure text is not retained.",
+            "ordinal": 1,
+            "stack": "spruceid"
+          }
+        ],
+        "ledger": {
+          "bytes": 14822,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/progress.jsonl",
+          "sha256": "59b5ae6c50a50c5aeaf42b2f30ac057375f7971b2ba2ba7c25164379cafc81d3"
+        },
+        "successful_attempts": 15
+      },
+      "t10000ms": {
+        "completed_attempts": 15,
+        "failed_attempts": [],
+        "ledger": {
+          "bytes": 13050,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/progress.jsonl",
+          "sha256": "b3e13ad0a14975f31bdd66f4d0b865f20b31c45160281d775fefc10b5b83ef27"
+        },
+        "successful_attempts": 15
+      }
+    },
+    "failed_pre_admission_attempts": 2
+  },
+  "by_extension_interval_and_stack": {
+    "10": {
+      "edc": {
+        "control_window_fetch_probability": 0.21666666666666667,
+        "control_windows": 120,
+        "control_windows_with_fetch": 26,
+        "equivalence_test_performed": false,
+        "fetch_localisation": {
+          "matched": 49,
+          "precision": 1.0,
+          "predicted": 49,
+          "recall": 1.0
+        },
+        "presentation_latency_ms_median_of_run_medians_and_p95s": {
+          "median": 4.282500000000001,
+          "p95": 34.823549999999955
+        },
+        "presentation_localisation": {
+          "matched": 2,
+          "precision": 0.04081632653061224,
+          "predicted": 49,
+          "recall": 0.03333333333333333
+        },
+        "response_body_byte_rate_per_second_including_bootstrap": 144.47329842931939,
+        "response_body_bytes_including_one_bootstrap_per_run": 68986,
+        "revocation_correctness_rate": 0.85,
+        "revocation_refresh_delay_seconds": {
+          "all_runs_within_bound": true,
+          "maximum": 8.483943939208984,
+          "median": 3.1147541999816895,
+          "minimum": 1.7278048992156982,
+          "predeclared_upper_bound": 10.5
+        },
+        "revoked_correct": 17,
+        "revoked_presentations": 20,
+        "runs": 5,
+        "scheduled_fetch_rate_per_second": 0.10261780104712041,
+        "scheduled_fetches_in_observation_blocks": 49,
+        "stale_revoked_acceptances": 3,
+        "status_minus_control_fetch_probability": {
+          "confidence_interval_90": [
+            -0.18587910454337064,
+            0.08587910454337062
+          ],
+          "estimate": -0.05,
+          "interpretation": "descriptive small-cell interval; not an equivalence test",
+          "runs": 5,
+          "standard_error_clustered_by_run": 0.0637377439199098
+        },
+        "status_window_fetch_probability": 0.16666666666666666,
+        "status_windows": 60,
+        "status_windows_with_fetch": 10
+      },
+      "procivis": {
+        "control_window_fetch_probability": 0.21666666666666667,
+        "control_windows": 120,
+        "control_windows_with_fetch": 26,
+        "equivalence_test_performed": false,
+        "fetch_localisation": {
+          "matched": 49,
+          "precision": 1.0,
+          "predicted": 49,
+          "recall": 1.0
+        },
+        "presentation_latency_ms_median_of_run_medians_and_p95s": {
+          "median": 40.2125,
+          "p95": 43.43685
+        },
+        "presentation_localisation": {
+          "matched": 3,
+          "precision": 0.061224489795918366,
+          "predicted": 49,
+          "recall": 0.05
+        },
+        "response_body_byte_rate_per_second_including_bootstrap": 194.83769633507853,
+        "response_body_bytes_including_one_bootstrap_per_run": 93035,
+        "revocation_correctness_rate": 0.85,
+        "revocation_refresh_delay_seconds": {
+          "all_runs_within_bound": true,
+          "maximum": 8.476420879364014,
+          "median": 3.0941388607025146,
+          "minimum": 1.7272019386291504,
+          "predeclared_upper_bound": 10.5
+        },
+        "revoked_correct": 17,
+        "revoked_presentations": 20,
+        "runs": 5,
+        "scheduled_fetch_rate_per_second": 0.10261780104712041,
+        "scheduled_fetches_in_observation_blocks": 49,
+        "stale_revoked_acceptances": 3,
+        "status_minus_control_fetch_probability": {
+          "confidence_interval_90": [
+            -0.18587910454337064,
+            0.08587910454337062
+          ],
+          "estimate": -0.05,
+          "interpretation": "descriptive small-cell interval; not an equivalence test",
+          "runs": 5,
+          "standard_error_clustered_by_run": 0.0637377439199098
+        },
+        "status_window_fetch_probability": 0.16666666666666666,
+        "status_windows": 60,
+        "status_windows_with_fetch": 10
+      },
+      "spruceid": {
+        "control_window_fetch_probability": 0.21666666666666667,
+        "control_windows": 120,
+        "control_windows_with_fetch": 26,
+        "equivalence_test_performed": false,
+        "fetch_localisation": {
+          "matched": 49,
+          "precision": 1.0,
+          "predicted": 49,
+          "recall": 1.0
+        },
+        "presentation_latency_ms_median_of_run_medians_and_p95s": {
+          "median": 101.9345,
+          "p95": 104.90390000000001
+        },
+        "presentation_localisation": {
+          "matched": 3,
+          "precision": 0.061224489795918366,
+          "predicted": 49,
+          "recall": 0.05
+        },
+        "response_body_byte_rate_per_second_including_bootstrap": 151.80732984293195,
+        "response_body_bytes_including_one_bootstrap_per_run": 72488,
+        "revocation_correctness_rate": 0.85,
+        "revocation_refresh_delay_seconds": {
+          "all_runs_within_bound": true,
+          "maximum": 8.486387252807617,
+          "median": 3.0975751876831055,
+          "minimum": 1.7279202938079834,
+          "predeclared_upper_bound": 10.5
+        },
+        "revoked_correct": 17,
+        "revoked_presentations": 20,
+        "runs": 5,
+        "scheduled_fetch_rate_per_second": 0.10261780104712041,
+        "scheduled_fetches_in_observation_blocks": 49,
+        "stale_revoked_acceptances": 3,
+        "status_minus_control_fetch_probability": {
+          "confidence_interval_90": [
+            -0.18587910454337064,
+            0.08587910454337062
+          ],
+          "estimate": -0.05,
+          "interpretation": "descriptive small-cell interval; not an equivalence test",
+          "runs": 5,
+          "standard_error_clustered_by_run": 0.0637377439199098
+        },
+        "status_window_fetch_probability": 0.16666666666666666,
+        "status_windows": 60,
+        "status_windows_with_fetch": 10
+      }
+    },
+    "2": {
+      "edc": {
+        "control_window_fetch_probability": 1.0,
+        "control_windows": 120,
+        "control_windows_with_fetch": 120,
+        "equivalence_test_performed": false,
+        "fetch_localisation": {
+          "matched": 240,
+          "precision": 1.0,
+          "predicted": 240,
+          "recall": 1.0
+        },
+        "presentation_latency_ms_median_of_run_medians_and_p95s": {
+          "median": 4.3645,
+          "p95": 34.128749999999954
+        },
+        "presentation_localisation": {
+          "matched": 24,
+          "precision": 0.1,
+          "predicted": 240,
+          "recall": 0.4
+        },
+        "response_body_byte_rate_per_second_including_bootstrap": 655.6335078534031,
+        "response_body_bytes_including_one_bootstrap_per_run": 313065,
+        "revocation_correctness_rate": 0.95,
+        "revocation_refresh_delay_seconds": {
+          "all_runs_within_bound": true,
+          "maximum": 1.9446547031402588,
+          "median": 1.156308889389038,
+          "minimum": 0.08897924423217773,
+          "predeclared_upper_bound": 2.5
+        },
+        "revoked_correct": 19,
+        "revoked_presentations": 20,
+        "runs": 5,
+        "scheduled_fetch_rate_per_second": 0.5026178010471204,
+        "scheduled_fetches_in_observation_blocks": 240,
+        "stale_revoked_acceptances": 1,
+        "status_minus_control_fetch_probability": {
+          "confidence_interval_90": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "interpretation": "descriptive small-cell interval; not an equivalence test",
+          "runs": 5,
+          "standard_error_clustered_by_run": 0.0
+        },
+        "status_window_fetch_probability": 1.0,
+        "status_windows": 60,
+        "status_windows_with_fetch": 60
+      },
+      "procivis": {
+        "control_window_fetch_probability": 1.0,
+        "control_windows": 120,
+        "control_windows_with_fetch": 120,
+        "equivalence_test_performed": false,
+        "fetch_localisation": {
+          "matched": 240,
+          "precision": 1.0,
+          "predicted": 240,
+          "recall": 1.0
+        },
+        "presentation_latency_ms_median_of_run_medians_and_p95s": {
+          "median": 40.7,
+          "p95": 43.16345
+        },
+        "presentation_localisation": {
+          "matched": 23,
+          "precision": 0.09583333333333334,
+          "predicted": 240,
+          "recall": 0.38333333333333336
+        },
+        "response_body_byte_rate_per_second_including_bootstrap": 884.6931937172775,
+        "response_body_bytes_including_one_bootstrap_per_run": 422441,
+        "revocation_correctness_rate": 0.95,
+        "revocation_refresh_delay_seconds": {
+          "all_runs_within_bound": true,
+          "maximum": 1.946678876876831,
+          "median": 1.1522722244262695,
+          "minimum": 0.09482598304748535,
+          "predeclared_upper_bound": 2.5
+        },
+        "revoked_correct": 19,
+        "revoked_presentations": 20,
+        "runs": 5,
+        "scheduled_fetch_rate_per_second": 0.5026178010471204,
+        "scheduled_fetches_in_observation_blocks": 240,
+        "stale_revoked_acceptances": 1,
+        "status_minus_control_fetch_probability": {
+          "confidence_interval_90": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "interpretation": "descriptive small-cell interval; not an equivalence test",
+          "runs": 5,
+          "standard_error_clustered_by_run": 0.0
+        },
+        "status_window_fetch_probability": 1.0,
+        "status_windows": 60,
+        "status_windows_with_fetch": 60
+      },
+      "spruceid": {
+        "control_window_fetch_probability": 1.0,
+        "control_windows": 120,
+        "control_windows_with_fetch": 120,
+        "equivalence_test_performed": false,
+        "fetch_localisation": {
+          "matched": 240,
+          "precision": 1.0,
+          "predicted": 240,
+          "recall": 1.0
+        },
+        "presentation_latency_ms_median_of_run_medians_and_p95s": {
+          "median": 104.6015,
+          "p95": 106.84545
+        },
+        "presentation_localisation": {
+          "matched": 23,
+          "precision": 0.09583333333333334,
+          "predicted": 240,
+          "recall": 0.38333333333333336
+        },
+        "response_body_byte_rate_per_second_including_bootstrap": 688.8544502617801,
+        "response_body_bytes_including_one_bootstrap_per_run": 328928,
+        "revocation_correctness_rate": 0.95,
+        "revocation_refresh_delay_seconds": {
+          "all_runs_within_bound": true,
+          "maximum": 1.956179141998291,
+          "median": 1.1649971008300781,
+          "minimum": 0.09207797050476074,
+          "predeclared_upper_bound": 2.5
+        },
+        "revoked_correct": 19,
+        "revoked_presentations": 20,
+        "runs": 5,
+        "scheduled_fetch_rate_per_second": 0.5026178010471204,
+        "scheduled_fetches_in_observation_blocks": 240,
+        "stale_revoked_acceptances": 1,
+        "status_minus_control_fetch_probability": {
+          "confidence_interval_90": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "interpretation": "descriptive small-cell interval; not an equivalence test",
+          "runs": 5,
+          "standard_error_clustered_by_run": 0.0
+        },
+        "status_window_fetch_probability": 1.0,
+        "status_windows": 60,
+        "status_windows_with_fetch": 60
+      }
+    }
+  },
+  "claim_boundary": "Completed fresh-seed paired two-/ten-second post-confirmatory robustness result on three controlled localhost experimental integrations. The five-second result is shown only as a separately completed reference point. Five-run extension intervals describe mechanism sensitivity and are not powered equivalence tests, product defaults, deployment evidence, global-observer results, or a general VC-unlinkability claim.",
+  "classification": "completed-post-confirmatory-paired-interval-robustness-result",
+  "design": {
+    "admitted_extension_stack_runs": 30,
+    "admitted_extension_windows": 1080,
+    "extension_intervals_seconds": [
+      2.0,
+      10.0
+    ],
+    "fresh_paired_seeds": 5,
+    "primary_five_second_runs_included_in_extension_inference": false,
+    "stacks": [
+      "spruceid",
+      "edc",
+      "procivis"
+    ]
+  },
+  "five_second_primary_reference_not_reanalyzed_as_extension": {
+    "edc": {
+      "control_window_fetch_probability": 0.3898809523809524,
+      "control_windows": 1680,
+      "control_windows_with_fetch": 655,
+      "equivalence_test_performed": false,
+      "fetch_localisation": {
+        "matched": 1334,
+        "precision": 1.0,
+        "predicted": 1334,
+        "recall": 1.0
+      },
+      "presentation_latency_ms_median_of_run_medians_and_p95s": {
+        "median": 4.47925,
+        "p95": 37.85649999999995
+      },
+      "presentation_localisation": {
+        "matched": 124,
+        "precision": 0.09295352323838081,
+        "predicted": 1334,
+        "recall": 0.14761904761904762
+      },
+      "response_body_byte_rate_per_second_including_bootstrap": 268.3500373971578,
+      "response_body_bytes_including_one_bootstrap_per_run": 1793920,
+      "revocation_correctness_rate": 0.9321428571428572,
+      "revocation_refresh_delay_seconds": {
+        "all_runs_within_bound": true,
+        "maximum": 4.9266581535339355,
+        "median": 1.9691885709762573,
+        "minimum": 0.10493898391723633,
+        "predeclared_upper_bound": 5.5
+      },
+      "revoked_correct": 261,
+      "revoked_presentations": 280,
+      "runs": 70,
+      "scheduled_fetch_rate_per_second": 0.19955123410620793,
+      "scheduled_fetches_in_observation_blocks": 1334,
+      "stale_revoked_acceptances": 19,
+      "status_minus_control_fetch_probability": {
+        "confidence_interval_90": [
+          -0.014958382611331433,
+          0.06852981118276
+        ],
+        "estimate": 0.026785714285714284,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 70,
+        "standard_error_clustered_by_run": 0.025037866914954854
+      },
+      "status_window_fetch_probability": 0.4166666666666667,
+      "status_windows": 840,
+      "status_windows_with_fetch": 350
+    },
+    "procivis": {
+      "control_window_fetch_probability": 0.39107142857142857,
+      "control_windows": 1680,
+      "control_windows_with_fetch": 657,
+      "equivalence_test_performed": false,
+      "fetch_localisation": {
+        "matched": 1334,
+        "precision": 1.0,
+        "predicted": 1334,
+        "recall": 1.0
+      },
+      "presentation_latency_ms_median_of_run_medians_and_p95s": {
+        "median": 41.3665,
+        "p95": 44.582625
+      },
+      "presentation_localisation": {
+        "matched": 121,
+        "precision": 0.09070464767616192,
+        "predicted": 1334,
+        "recall": 0.14404761904761904
+      },
+      "response_body_byte_rate_per_second_including_bootstrap": 362.0457741211668,
+      "response_body_bytes_including_one_bootstrap_per_run": 2420276,
+      "revocation_correctness_rate": 0.9214285714285714,
+      "revocation_refresh_delay_seconds": {
+        "all_runs_within_bound": true,
+        "maximum": 4.925891876220703,
+        "median": 1.960116982460022,
+        "minimum": 0.1011810302734375,
+        "predeclared_upper_bound": 5.5
+      },
+      "revoked_correct": 258,
+      "revoked_presentations": 280,
+      "runs": 70,
+      "scheduled_fetch_rate_per_second": 0.19955123410620793,
+      "scheduled_fetches_in_observation_blocks": 1334,
+      "stale_revoked_acceptances": 22,
+      "status_minus_control_fetch_probability": {
+        "confidence_interval_90": [
+          -0.017588879308851432,
+          0.06639840311837523
+        ],
+        "estimate": 0.0244047619047619,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 70,
+        "standard_error_clustered_by_run": 0.025187542146952638
+      },
+      "status_window_fetch_probability": 0.4154761904761905,
+      "status_windows": 840,
+      "status_windows_with_fetch": 349
+    },
+    "spruceid": {
+      "control_window_fetch_probability": 0.39107142857142857,
+      "control_windows": 1680,
+      "control_windows_with_fetch": 657,
+      "equivalence_test_performed": false,
+      "fetch_localisation": {
+        "matched": 1335,
+        "precision": 1.0,
+        "predicted": 1335,
+        "recall": 1.0
+      },
+      "presentation_latency_ms_median_of_run_medians_and_p95s": {
+        "median": 107.073,
+        "p95": 139.32352500000002
+      },
+      "presentation_localisation": {
+        "matched": 125,
+        "precision": 0.09363295880149813,
+        "predicted": 1335,
+        "recall": 0.1488095238095238
+      },
+      "response_body_byte_rate_per_second_including_bootstrap": 281.9566192969334,
+      "response_body_bytes_including_one_bootstrap_per_run": 1884880,
+      "revocation_correctness_rate": 0.9357142857142857,
+      "revocation_refresh_delay_seconds": {
+        "all_runs_within_bound": true,
+        "maximum": 4.923427104949951,
+        "median": 1.9574546813964844,
+        "minimum": 0.10582089424133301,
+        "predeclared_upper_bound": 5.5
+      },
+      "revoked_correct": 262,
+      "revoked_presentations": 280,
+      "runs": 70,
+      "scheduled_fetch_rate_per_second": 0.19970082273747194,
+      "scheduled_fetches_in_observation_blocks": 1335,
+      "stale_revoked_acceptances": 18,
+      "status_minus_control_fetch_probability": {
+        "confidence_interval_90": [
+          -0.017588879308851432,
+          0.06639840311837523
+        ],
+        "estimate": 0.0244047619047619,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 70,
+        "standard_error_clustered_by_run": 0.025187542146952638
+      },
+      "status_window_fetch_probability": 0.4154761904761905,
+      "status_windows": 840,
+      "status_windows_with_fetch": 349
+    }
+  },
+  "inputs": {
+    "extension_plan_index": {
+      "bytes": 2456,
+      "path": "experiments/evidence/scheduled-interval-sweep-plan/index.json",
+      "sha256": "7b171a503ba801edae0b77e681dbc62cf937e8be550ebd6c05ac0e27f4fde375"
+    },
+    "primary_result": {
+      "bytes": 1525049,
+      "path": "experiments/evidence/scheduled-confirmatory-result/progress-summary.json",
+      "sha256": "6a9827337b70f44d5546f5b4588a492061d8223cf966126ddad0c93cca087f21"
+    },
+    "primary_result_classification": "confirmatory-result"
+  },
+  "localisation_rule": {
+    "evaluation_match_tolerance_ms": 350.0,
+    "maximum_interpacket_cluster_gap_ms": 200.0,
+    "origin_endpoint_known_to_observer": true,
+    "server_to_client_byte_threshold": 975.5,
+    "trial_windows_available_to_localiser": false
+  },
+  "observer_input": "continuous issuer-path TLS packet transcripts without presentation windows",
+  "paired_extension_comparisons": {
+    "edc": {
+      "expected_interval_ratio_ten_over_two": 5.0,
+      "response_body_byte_rate_ratio_two_over_ten": 4.538094685878294,
+      "scheduled_fetch_rate_ratio_two_over_ten": 4.8979591836734695,
+      "ten_minus_two_second_refresh_delay": {
+        "confidence_interval_90": [
+          0.8166949154071368,
+          6.732179462797209
+        ],
+        "estimate": 3.774437189102173,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 5,
+        "standard_error_clustered_by_run": 1.387408463246777
+      },
+      "two_minus_ten_second_status_control_risk_difference": {
+        "confidence_interval_90": [
+          -0.08587910454337062,
+          0.18587910454337064
+        ],
+        "estimate": 0.05,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 5,
+        "standard_error_clustered_by_run": 0.0637377439199098
+      }
+    },
+    "procivis": {
+      "expected_interval_ratio_ten_over_two": 5.0,
+      "response_body_byte_rate_ratio_two_over_ten": 4.540667490729295,
+      "scheduled_fetch_rate_ratio_two_over_ten": 4.8979591836734695,
+      "ten_minus_two_second_refresh_delay": {
+        "confidence_interval_90": [
+          0.8105138730178054,
+          6.724524979673845
+        ],
+        "estimate": 3.7675194263458254,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 5,
+        "standard_error_clustered_by_run": 1.3870628847691202
+      },
+      "two_minus_ten_second_status_control_risk_difference": {
+        "confidence_interval_90": [
+          -0.08587910454337062,
+          0.18587910454337064
+        ],
+        "estimate": 0.05,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 5,
+        "standard_error_clustered_by_run": 0.0637377439199098
+      }
+    },
+    "spruceid": {
+      "expected_interval_ratio_ten_over_two": 5.0,
+      "response_body_byte_rate_ratio_two_over_ten": 4.53768899679947,
+      "scheduled_fetch_rate_ratio_two_over_ten": 4.8979591836734695,
+      "ten_minus_two_second_refresh_delay": {
+        "confidence_interval_90": [
+          0.8033097573625612,
+          6.7278879812848995
+        ],
+        "estimate": 3.7655988693237306,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 5,
+        "standard_error_clustered_by_run": 1.389541279870981
+      },
+      "two_minus_ten_second_status_control_risk_difference": {
+        "confidence_interval_90": [
+          -0.08587910454337062,
+          0.18587910454337064
+        ],
+        "estimate": 0.05,
+        "interpretation": "descriptive small-cell interval; not an equivalence test",
+        "runs": 5,
+        "standard_error_clustered_by_run": 0.0637377439199098
+      }
+    }
+  },
+  "payload_decryption_performed": false,
+  "predeclared_mechanism_checks": {
+    "edc": {
+      "extension_refresh_bounds_hold": true,
+      "intervals_seconds": [
+        2.0,
+        5.0,
+        10.0
+      ],
+      "primary_five_second_point_is_reference_only": true,
+      "response_body_byte_rates_per_second_including_bootstrap": [
+        655.6335078534031,
+        268.3500373971578,
+        144.47329842931939
+      ],
+      "retrieval_load_strictly_decreases_with_interval": true,
+      "scheduled_fetch_rates_per_second": [
+        0.5026178010471204,
+        0.19955123410620793,
+        0.10261780104712041
+      ]
+    },
+    "procivis": {
+      "extension_refresh_bounds_hold": true,
+      "intervals_seconds": [
+        2.0,
+        5.0,
+        10.0
+      ],
+      "primary_five_second_point_is_reference_only": true,
+      "response_body_byte_rates_per_second_including_bootstrap": [
+        884.6931937172775,
+        362.0457741211668,
+        194.83769633507853
+      ],
+      "retrieval_load_strictly_decreases_with_interval": true,
+      "scheduled_fetch_rates_per_second": [
+        0.5026178010471204,
+        0.19955123410620793,
+        0.10261780104712041
+      ]
+    },
+    "spruceid": {
+      "extension_refresh_bounds_hold": true,
+      "intervals_seconds": [
+        2.0,
+        5.0,
+        10.0
+      ],
+      "primary_five_second_point_is_reference_only": true,
+      "response_body_byte_rates_per_second_including_bootstrap": [
+        688.8544502617801,
+        281.9566192969334,
+        151.80732984293195
+      ],
+      "retrieval_load_strictly_decreases_with_interval": true,
+      "scheduled_fetch_rates_per_second": [
+        0.5026178010471204,
+        0.19970082273747194,
+        0.10261780104712041
+      ]
+    }
+  },
+  "run_level_extension_results": [
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 1.9683341185251872,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 78704,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/spruceid/analysis.json",
+          "sha256": "d86f409f62dcc77cf320b609d909a84b46dd89553795225e9813f66751650d90"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/spruceid/capture.json",
+          "sha256": "d35599d403a8db4eaefd00a1cfa3876b8e8a90de9236372f748eb2efda711489"
+        },
+        "origin": {
+          "bytes": 36696,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/spruceid/origin.jsonl",
+          "sha256": "d0b2cc43c0eb7d70283d523c4a2e7123d041c419e63c85aa51aef0ea6da5c8e9"
+        },
+        "transcript": {
+          "bytes": 185287,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/spruceid/packets.txt",
+          "sha256": "7a872ace7fc9eaf8b164277f2365224844b919754a7e869b82bdf1696b2f1293"
+        }
+      },
+      "ordinal": 1,
+      "presentation_latency_ms": {
+        "median": 105.894,
+        "p95": 505.38409999999936
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 42,
+        "matched_events": 6,
+        "mean_absolute_error_ms": 131.40761852264404,
+        "missed_events": 6,
+        "precision": 0.125,
+        "predicted_events": 48,
+        "recall": 0.5
+      },
+      "response_body_bytes": 65788,
+      "revocation_refresh_delay_seconds": 0.2202320098876953,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "4e2d9d53-a3d8-460c-b45a-47d2641c609d",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 1.9890467325846355,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 89013,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/edc/analysis.json",
+          "sha256": "41f5743020eb9497e9604edfb394eeb003e8af5481dcba7a649b3560e17bee38"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/edc/capture.json",
+          "sha256": "05226e8e5f8383bbe84569e68e47581ec84797948f93a7cb6c96ebff2e37d810"
+        },
+        "mirror": {
+          "bytes": 8844,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/edc/mirror.jsonl",
+          "sha256": "a480098b067c911e5604bb16b44208cd6f7dfc1a1f4820a170a9154f9efd27c2"
+        },
+        "origin": {
+          "bytes": 36304,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/edc/origin.jsonl",
+          "sha256": "f8274fc96a406669d22361114ed4cece628aee1dc0f699af4dccbe91ddbe6429"
+        },
+        "transcript": {
+          "bytes": 185199,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/edc/packets.txt",
+          "sha256": "a31f12c67eeffe334e82e8fddbc3ad7bbf67281ddd8685895fe9dce71ebc9803"
+        }
+      },
+      "ordinal": 1,
+      "presentation_latency_ms": {
+        "median": 4.3645,
+        "p95": 66.0109499999999
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 42,
+        "matched_events": 6,
+        "mean_absolute_error_ms": 146.99729283650717,
+        "missed_events": 6,
+        "precision": 0.125,
+        "predicted_events": 48,
+        "recall": 0.5
+      },
+      "response_body_bytes": 62616,
+      "revocation_refresh_delay_seconds": 0.21527600288391113,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "4e2d9d53-a3d8-460c-b45a-47d2641c609d",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.124538024266561,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 69175,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/procivis/analysis.json",
+          "sha256": "07366a40de61d43f6ca07bc8e16101e8d50da27e84f0d99c0cd519d4eb04f3cc"
+        },
+        "capture": {
+          "bytes": 1378,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/procivis/capture.json",
+          "sha256": "58ff42334ae29ae852995787b643108b5a36750f785a2207f19578f15e1dc551"
+        },
+        "mirror": {
+          "bytes": 8316,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/procivis/mirror.jsonl",
+          "sha256": "339d3e92ba25635b28bf951ec041119e83d8166d23fe56e4063a63fc2053a430"
+        },
+        "origin": {
+          "bytes": 36010,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/procivis/origin.jsonl",
+          "sha256": "b0d91622606c327da8d1cac7f6ffdc760f80a2772930a3b716eb5e9353073475"
+        },
+        "transcript": {
+          "bytes": 185140,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-001/procivis/packets.txt",
+          "sha256": "2028c854e6e3ed8787fbedc8b23ca7ecb5333ea3ee483d7b48ac02820155ac00"
+        }
+      },
+      "ordinal": 1,
+      "presentation_latency_ms": {
+        "median": 41.4015,
+        "p95": 46.154349999999994
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 42,
+        "matched_events": 6,
+        "mean_absolute_error_ms": 136.61344846089682,
+        "missed_events": 6,
+        "precision": 0.125,
+        "predicted_events": 48,
+        "recall": 0.5
+      },
+      "response_body_bytes": 84505,
+      "revocation_refresh_delay_seconds": 0.22336792945861816,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "4e2d9d53-a3d8-460c-b45a-47d2641c609d",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.109597126642863,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 78714,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/spruceid/analysis.json",
+          "sha256": "a2fa6f8f7001bea64b6c8f5a4c2725f0273132757d022f4dbe8bfac12bec3b33"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/spruceid/capture.json",
+          "sha256": "e647c8440edf13834a4186c859cc3cfaeb3223d8b41492df88dfcd4ac3c3f86d"
+        },
+        "origin": {
+          "bytes": 36696,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/spruceid/origin.jsonl",
+          "sha256": "ed627cfbaa937a6fe59ddc7ed177215533ac1d70fce5cf12bc8bb0a7cec95584"
+        },
+        "transcript": {
+          "bytes": 185504,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/spruceid/packets.txt",
+          "sha256": "d6e25ab496e3deab6d9f4d238a7226a4f0175ed2ad8a949cf268bf143b77855a"
+        }
+      },
+      "ordinal": 2,
+      "presentation_latency_ms": {
+        "median": 105.063,
+        "p95": 495.8925499999994
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 45,
+        "matched_events": 3,
+        "mean_absolute_error_ms": 137.2960408528646,
+        "missed_events": 9,
+        "precision": 0.0625,
+        "predicted_events": 48,
+        "recall": 0.25
+      },
+      "response_body_bytes": 65784,
+      "revocation_refresh_delay_seconds": 1.1649971008300781,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "d18fbea9-1d8b-45ff-b9e3-480b2d2923e1",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.0965784788131714,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 88948,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/edc/analysis.json",
+          "sha256": "3e733f666f499119ccb625fe471e9713ef00ccf025d75089ac0c57c99dbe2737"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/edc/capture.json",
+          "sha256": "d4c6222c956b356111f1b9c4dcad7ea22b78ea58492eec58dad4ed863dea182e"
+        },
+        "mirror": {
+          "bytes": 8841,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/edc/mirror.jsonl",
+          "sha256": "7e14cfb2cc6b1981c19b59751b95653c22b1ba48d88903fa1c1f0a2bda4f731b"
+        },
+        "origin": {
+          "bytes": 36303,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/edc/origin.jsonl",
+          "sha256": "8b1904cdd22b7b44f873210ca571a090d16bbf0426bb93b87f9e8aaed26aada7"
+        },
+        "transcript": {
+          "bytes": 184798,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/edc/packets.txt",
+          "sha256": "b47e0c585607e1794026406aa1c43067c12103f6d5e007dd71e90f5597967027"
+        }
+      },
+      "ordinal": 2,
+      "presentation_latency_ms": {
+        "median": 4.624499999999999,
+        "p95": 62.918499999999916
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 45,
+        "matched_events": 3,
+        "mean_absolute_error_ms": 118.98064613342285,
+        "missed_events": 9,
+        "precision": 0.0625,
+        "predicted_events": 48,
+        "recall": 0.25
+      },
+      "response_body_bytes": 62611,
+      "revocation_refresh_delay_seconds": 1.156308889389038,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "d18fbea9-1d8b-45ff-b9e3-480b2d2923e1",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.134367823600769,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 69175,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/procivis/analysis.json",
+          "sha256": "7cda50e33e2bf1e923ee02f82947803becc6c96926a651728db957542f489f42"
+        },
+        "capture": {
+          "bytes": 1378,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/procivis/capture.json",
+          "sha256": "bccbebef43b6390f10d1668065527ab986ccc4f45b1bb3308820b31b83f7f163"
+        },
+        "mirror": {
+          "bytes": 8315,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/procivis/mirror.jsonl",
+          "sha256": "e902a1ad2ca0d902afb3bbba22e069a70544efc120714d6ad554e6ecb975821d"
+        },
+        "origin": {
+          "bytes": 36008,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/procivis/origin.jsonl",
+          "sha256": "60e8846da13ff332c5df69a61f7854549e687c734426a465415c635bbd9ca2bd"
+        },
+        "transcript": {
+          "bytes": 184608,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-002/procivis/packets.txt",
+          "sha256": "b0ffed39f6ae41f4f70ea9591e0874820ca3a4428599d947eddffbc4eb3f1658"
+        }
+      },
+      "ordinal": 2,
+      "presentation_latency_ms": {
+        "median": 40.6855,
+        "p95": 48.111999999999995
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 45,
+        "matched_events": 3,
+        "mean_absolute_error_ms": 139.18121655782065,
+        "missed_events": 9,
+        "precision": 0.0625,
+        "predicted_events": 48,
+        "recall": 0.25
+      },
+      "response_body_bytes": 84477,
+      "revocation_refresh_delay_seconds": 1.1522722244262695,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "d18fbea9-1d8b-45ff-b9e3-480b2d2923e1",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.0796110232671103,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 78703,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/spruceid/analysis.json",
+          "sha256": "e15a9cab7f47fb811fc828a12263aed75a7f55728bfdfc1c998933f627fa4285"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/spruceid/capture.json",
+          "sha256": "f8688abfda7f3a46f14a8583457d27a21747a76114d4f0cc03aa8dab73019013"
+        },
+        "origin": {
+          "bytes": 36689,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/spruceid/origin.jsonl",
+          "sha256": "ee210d262852b67fb65705bf71648cb4503dc84f61da977c0082515fbe068235"
+        },
+        "transcript": {
+          "bytes": 185201,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/spruceid/packets.txt",
+          "sha256": "fb3d978868d0c4b6c9528c0c9d9404114a0c9f6561313bdadbe9b444fa9d8e0c"
+        }
+      },
+      "ordinal": 3,
+      "presentation_latency_ms": {
+        "median": 103.7795,
+        "p95": 106.30205000000001
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 45,
+        "matched_events": 3,
+        "mean_absolute_error_ms": 91.7983849843343,
+        "missed_events": 9,
+        "precision": 0.0625,
+        "predicted_events": 48,
+        "recall": 0.25
+      },
+      "response_body_bytes": 65784,
+      "revocation_refresh_delay_seconds": 1.2944450378417969,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "0e4cbf7a-3826-4565-b617-d44d2ac88ab4",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.048040429751078,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 89004,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/edc/analysis.json",
+          "sha256": "e8235511599a51eb0a3ab706d8a41e4d995131dd2ced83c670474cab85be2de2"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/edc/capture.json",
+          "sha256": "3b224f3688d9292bd815c253810fbae63f8cabe24e37b5920267acdf26160089"
+        },
+        "mirror": {
+          "bytes": 8842,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/edc/mirror.jsonl",
+          "sha256": "20d9987174fe667e669e04fa85ff0909434417e6dec1d03af2b1583a330956ff"
+        },
+        "origin": {
+          "bytes": 36307,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/edc/origin.jsonl",
+          "sha256": "3b712e87b9b67d0c73cdea9644a7b0ab659224d36b02550ff259de42a60381e6"
+        },
+        "transcript": {
+          "bytes": 184785,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/edc/packets.txt",
+          "sha256": "8ff98c9ea198e4551fc85774df61090bdf2e466d05c9a274b111abf534b0db6a"
+        }
+      },
+      "ordinal": 3,
+      "presentation_latency_ms": {
+        "median": 4.4905,
+        "p95": 33.95169999999996
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 45,
+        "matched_events": 3,
+        "mean_absolute_error_ms": 41.06036822001139,
+        "missed_events": 9,
+        "precision": 0.0625,
+        "predicted_events": 48,
+        "recall": 0.25
+      },
+      "response_body_bytes": 62611,
+      "revocation_refresh_delay_seconds": 1.2988770008087158,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "0e4cbf7a-3826-4565-b617-d44d2ac88ab4",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.1390865246454873,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 69168,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/procivis/analysis.json",
+          "sha256": "e056f40ac81c8a7d4530ddea76363caee9141b8b12d7ccbf311fdfd4032b465f"
+        },
+        "capture": {
+          "bytes": 1378,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/procivis/capture.json",
+          "sha256": "a60e97d2170c12fd4ac21a0f881d4728415b11862aa68c16d2473b4e572b2244"
+        },
+        "mirror": {
+          "bytes": 8313,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/procivis/mirror.jsonl",
+          "sha256": "2987750d549109f131a38b8a5ee9191f20d9dcc225c966b44ab599c86a1757dd"
+        },
+        "origin": {
+          "bytes": 36010,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/procivis/origin.jsonl",
+          "sha256": "261edb404891d1e7ac877813a42987411edf670591703645707ca6b8e6d84687"
+        },
+        "transcript": {
+          "bytes": 185821,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-003/procivis/packets.txt",
+          "sha256": "6c8666a6dfeeafdfd3966272f54eb36edc53d0f8d2d344829693e7ae2b403cdc"
+        }
+      },
+      "ordinal": 3,
+      "presentation_latency_ms": {
+        "median": 40.7635,
+        "p95": 42.9106
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 45,
+        "matched_events": 3,
+        "mean_absolute_error_ms": 97.07363446553548,
+        "missed_events": 9,
+        "precision": 0.0625,
+        "predicted_events": 48,
+        "recall": 0.25
+      },
+      "response_body_bytes": 84477,
+      "revocation_refresh_delay_seconds": 1.3025031089782715,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "0e4cbf7a-3826-4565-b617-d44d2ac88ab4",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.0365367333094277,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 78711,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/spruceid/analysis.json",
+          "sha256": "91dcdc24ec054a5a86dbe9666d3c378728bf3d643d4ab360d816bce9dcbe2cbe"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/spruceid/capture.json",
+          "sha256": "fcf50c3cdac42d3a82a11aac327c5bc030e55722d2575af272ff80a3b49d52ed"
+        },
+        "origin": {
+          "bytes": 36694,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/spruceid/origin.jsonl",
+          "sha256": "65f0a465eedc6660c29895261ded78e5a79dfdb977bbb8d0a08a7da086668f96"
+        },
+        "transcript": {
+          "bytes": 185706,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/spruceid/packets.txt",
+          "sha256": "f2e186deec80ee6ba3c3062fbb36d0f7b4908df74b467643ff73de4d76e4fd62"
+        }
+      },
+      "ordinal": 4,
+      "presentation_latency_ms": {
+        "median": 104.6015,
+        "p95": 106.84545
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 44,
+        "matched_events": 4,
+        "mean_absolute_error_ms": 67.71928071975708,
+        "missed_events": 8,
+        "precision": 0.08333333333333333,
+        "predicted_events": 48,
+        "recall": 0.3333333333333333
+      },
+      "response_body_bytes": 65788,
+      "revocation_refresh_delay_seconds": 0.09207797050476074,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "fe720d4c-f00b-4eb3-a996-eb42bd02f470",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.092162768046061,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 89015,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/edc/analysis.json",
+          "sha256": "bb10ca201e96f32496fc20c391c6e321593dc29ab222dae90b6b67b503ca67d7"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/edc/capture.json",
+          "sha256": "88d889e5873f7b4e5a85baead4b8832497b196262fd3a7177bb035fb16e30d2c"
+        },
+        "mirror": {
+          "bytes": 8844,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/edc/mirror.jsonl",
+          "sha256": "87576d7d3255ea82a0d3c8f855b5b33ac0dcaa800d2bacf7d79d92aa3f614faa"
+        },
+        "origin": {
+          "bytes": 36305,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/edc/origin.jsonl",
+          "sha256": "55fb726bf50b66044674c7e4703ce3f945f4e1d6f3728771fcfc7a732ce70682"
+        },
+        "transcript": {
+          "bytes": 185762,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/edc/packets.txt",
+          "sha256": "7e53db853475595b4595253acdde99a22bf54aca86e68d92fda7c7e024643b48"
+        }
+      },
+      "ordinal": 4,
+      "presentation_latency_ms": {
+        "median": 4.258,
+        "p95": 34.128749999999954
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 43,
+        "matched_events": 5,
+        "mean_absolute_error_ms": 150.88963508605957,
+        "missed_events": 7,
+        "precision": 0.10416666666666667,
+        "predicted_events": 48,
+        "recall": 0.4166666666666667
+      },
+      "response_body_bytes": 62616,
+      "revocation_refresh_delay_seconds": 0.08897924423217773,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "fe720d4c-f00b-4eb3-a996-eb42bd02f470",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.2147496541341147,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 69114,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/procivis/analysis.json",
+          "sha256": "2e3f72c0e74c93fa27f5219c585fe544394d4d2387a2276c7071d5ad4e202ae2"
+        },
+        "capture": {
+          "bytes": 1378,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/procivis/capture.json",
+          "sha256": "0f290340f337301f664786c8b084ae303a498fed2f96ac17e700364d4996a622"
+        },
+        "mirror": {
+          "bytes": 8315,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/procivis/mirror.jsonl",
+          "sha256": "cfe201bbbde55419909266fdb94cc87f78d0bd9cb7a9f13c5781e8f852e609b3"
+        },
+        "origin": {
+          "bytes": 36008,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/procivis/origin.jsonl",
+          "sha256": "17f80091f433fcb3cbaba256193a66312dc2331ad081fae677373b45f6d9f7be"
+        },
+        "transcript": {
+          "bytes": 185221,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-004/procivis/packets.txt",
+          "sha256": "b152dd27700c53baf162a17cfa533f28fb5537b83ba2e59f535d036ebc0b36da"
+        }
+      },
+      "ordinal": 4,
+      "presentation_latency_ms": {
+        "median": 40.7,
+        "p95": 42.23835
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 44,
+        "matched_events": 4,
+        "mean_absolute_error_ms": 67.98374652862549,
+        "missed_events": 8,
+        "precision": 0.08333333333333333,
+        "predicted_events": 48,
+        "recall": 0.3333333333333333
+      },
+      "response_body_bytes": 84505,
+      "revocation_refresh_delay_seconds": 0.09482598304748535,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "fe720d4c-f00b-4eb3-a996-eb42bd02f470",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.3746242125829062,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 78704,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/spruceid/analysis.json",
+          "sha256": "ffe323d9a0542aed751ce845c796d44282203bef8b1eb6cad2a8680bf79ce430"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/spruceid/capture.json",
+          "sha256": "390fe62f90f4448fe6dfc1d7f69e01f01c1df61055f26e097dbb4e01420dd2a0"
+        },
+        "origin": {
+          "bytes": 36694,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/spruceid/origin.jsonl",
+          "sha256": "f9ed157f192918306d28dee1ed77a294e89c2e5fc32a61b8f9bd20a10f560a37"
+        },
+        "transcript": {
+          "bytes": 184443,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/spruceid/packets.txt",
+          "sha256": "229dfb3e16db4b7c7d6696a49da250243f4aa446841659623e9c3ed73267fcb7"
+        }
+      },
+      "ordinal": 5,
+      "presentation_latency_ms": {
+        "median": 104.2005,
+        "p95": 105.71605
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 41,
+        "matched_events": 7,
+        "mean_absolute_error_ms": 203.63828114100866,
+        "missed_events": 5,
+        "precision": 0.14583333333333334,
+        "predicted_events": 48,
+        "recall": 0.5833333333333334
+      },
+      "response_body_bytes": 65784,
+      "revocation_refresh_delay_seconds": 1.956179141998291,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "bffe84a3-6d25-4bc3-9e84-80c0c9161f7c",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.058744430541992,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 89008,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/edc/analysis.json",
+          "sha256": "1c599e1751e81da56161744055aed4aae220d657261e1d5c822301835bb9a9d2"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/edc/capture.json",
+          "sha256": "8b78d1ace2f5968c776970fc2ac5a66d1754c3461422332b47ba17a95285a682"
+        },
+        "mirror": {
+          "bytes": 8843,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/edc/mirror.jsonl",
+          "sha256": "f860c14a35fc64b9edff8bf9456edb594be6546cdc5ae77ca33a517c0b94fbbc"
+        },
+        "origin": {
+          "bytes": 36305,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/edc/origin.jsonl",
+          "sha256": "9cfd6c10ba320c6fe44c70b4051e808de11d7ab9694cde086d32c871ea8e95db"
+        },
+        "transcript": {
+          "bytes": 185268,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/edc/packets.txt",
+          "sha256": "9d808440fd2cf79766551d670b2e8b23e54f7642d56cdd582d01543478038a5b"
+        }
+      },
+      "ordinal": 5,
+      "presentation_latency_ms": {
+        "median": 4.2445,
+        "p95": 33.69374999999996
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 41,
+        "matched_events": 7,
+        "mean_absolute_error_ms": 202.47203963143485,
+        "missed_events": 5,
+        "precision": 0.14583333333333334,
+        "predicted_events": 48,
+        "recall": 0.5833333333333334
+      },
+      "response_body_bytes": 62611,
+      "revocation_refresh_delay_seconds": 1.9446547031402588,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "bffe84a3-6d25-4bc3-9e84-80c0c9161f7c",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 24,
+      "fetch_localisation": {
+        "actual_events": 48,
+        "false_events": 0,
+        "matched_events": 48,
+        "mean_absolute_error_ms": 2.1381527185440063,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 48,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 69181,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/procivis/analysis.json",
+          "sha256": "f702567f49d02e1ce666eeec7ecd3d3846aef6b021d1678c521734410a7b2cbd"
+        },
+        "capture": {
+          "bytes": 1378,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/procivis/capture.json",
+          "sha256": "d57ec733ae9a5fdbef1b8e5821a4afc3e88e476f2f7821b54375b1956d4ecb50"
+        },
+        "mirror": {
+          "bytes": 8316,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/procivis/mirror.jsonl",
+          "sha256": "bdc3fbee67ee9f3b307e707aa215b9ed7ca187da27de97fa6b39f5f25b7c48f7"
+        },
+        "origin": {
+          "bytes": 36012,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/procivis/origin.jsonl",
+          "sha256": "2a3f93f9f7074d40bcb82ba630e60bfcd9774291f17a7b1a6aff5eb179bbd4c8"
+        },
+        "transcript": {
+          "bytes": 184879,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t02000ms/run-005/procivis/packets.txt",
+          "sha256": "452a2e7adfbdbacdbc39757af518ca8fc2caa387f7a6194198653b07b6ff3ce1"
+        }
+      },
+      "ordinal": 5,
+      "presentation_latency_ms": {
+        "median": 40.4465,
+        "p95": 43.16345
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 41,
+        "matched_events": 7,
+        "mean_absolute_error_ms": 203.7055832999093,
+        "missed_events": 5,
+        "precision": 0.14583333333333334,
+        "predicted_events": 48,
+        "recall": 0.5833333333333334
+      },
+      "response_body_bytes": 84477,
+      "revocation_refresh_delay_seconds": 1.946678876876831,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "bffe84a3-6d25-4bc3-9e84-80c0c9161f7c",
+      "scheduled_fetches_in_observation_block": 48,
+      "scheduled_interval_seconds": 2.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 12
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 5,
+      "fetch_localisation": {
+        "actual_events": 9,
+        "false_events": 0,
+        "matched_events": 9,
+        "mean_absolute_error_ms": 1.932223637898763,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 9,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 52291,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/spruceid/analysis.json",
+          "sha256": "20d729f8785f55ff8019be520d04dd90beb139a3f5b65d3e62320b882bdb62c3"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/spruceid/capture.json",
+          "sha256": "c83365cb06ed218786d41a3486db60a73b611c683f2937aa6592cf7722939637"
+        },
+        "origin": {
+          "bytes": 7489,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/spruceid/origin.jsonl",
+          "sha256": "bd44575645e15cb29e165f3bee2ce56835f5735e6002b4fc154d3239ad9ba0c4"
+        },
+        "transcript": {
+          "bytes": 37671,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/spruceid/packets.txt",
+          "sha256": "97677ee1a141a10092230ec407e7897bc3b885029ac015cd51272081dba86321"
+        }
+      },
+      "ordinal": 1,
+      "presentation_latency_ms": {
+        "median": 103.83250000000001,
+        "p95": 478.6835499999994
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 7,
+        "matched_events": 2,
+        "mean_absolute_error_ms": 131.2640905380249,
+        "missed_events": 10,
+        "precision": 0.2222222222222222,
+        "predicted_events": 9,
+        "recall": 0.16666666666666666
+      },
+      "response_body_bytes": 13424,
+      "revocation_refresh_delay_seconds": 3.0975751876831055,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "4e2d9d53-a3d8-460c-b45a-47d2641c609d",
+      "scheduled_fetches_in_observation_block": 9,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 4
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 5,
+      "fetch_localisation": {
+        "actual_events": 9,
+        "false_events": 0,
+        "matched_events": 9,
+        "mean_absolute_error_ms": 1.9749800364176433,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 9,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 62745,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/edc/analysis.json",
+          "sha256": "a5838dcd3308a529dfcdf6abfd203ffe3801a53dc88817ce5a5c07a5793a891e"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/edc/capture.json",
+          "sha256": "10f7b2c037c28fc1dac36599fd27502ecdaaf25c90b8a0a5933df0105aa7a37f"
+        },
+        "mirror": {
+          "bytes": 8842,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/edc/mirror.jsonl",
+          "sha256": "02398b1183e5b84899c6abba555f1782f683937a0c79f43b323a2a431fc9b5f5"
+        },
+        "origin": {
+          "bytes": 7409,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/edc/origin.jsonl",
+          "sha256": "1a274973c25e3c5ec013cc97fb0441921855cdab6f5778987aa19b190a5527ef"
+        },
+        "transcript": {
+          "bytes": 37588,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/edc/packets.txt",
+          "sha256": "32e4c621fb2289846283bb2189889bbbbd4a5cc176c10c946bd3ecfbc4e474dc"
+        }
+      },
+      "ordinal": 1,
+      "presentation_latency_ms": {
+        "median": 4.4325,
+        "p95": 64.1388499999999
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 7,
+        "matched_events": 2,
+        "mean_absolute_error_ms": 131.82687759399414,
+        "missed_events": 10,
+        "precision": 0.2222222222222222,
+        "predicted_events": 9,
+        "recall": 0.16666666666666666
+      },
+      "response_body_bytes": 12776,
+      "revocation_refresh_delay_seconds": 3.1147541999816895,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "4e2d9d53-a3d8-460c-b45a-47d2641c609d",
+      "scheduled_fetches_in_observation_block": 9,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 4
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 5,
+      "fetch_localisation": {
+        "actual_events": 9,
+        "false_events": 0,
+        "matched_events": 9,
+        "mean_absolute_error_ms": 2.102004157172309,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 9,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 43030,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/procivis/analysis.json",
+          "sha256": "97ac3304a811657f2ab7047b15c447081827a82ed2d8c9b531628cefa4fbbbc5"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/procivis/capture.json",
+          "sha256": "716d2b12d0e45a04b4470e008ef3ac52d8427ad07bc95ef275ce3186dfd1d9b6"
+        },
+        "mirror": {
+          "bytes": 8314,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/procivis/mirror.jsonl",
+          "sha256": "edcf3d5f19af761977c7a124c74242bc2d4531f4aa0ef496abdda75892a873c6"
+        },
+        "origin": {
+          "bytes": 7349,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/procivis/origin.jsonl",
+          "sha256": "868ba9477181140330d4f7eb80bfa36cf1e246edff5cf9a68e1047d44cf029fd"
+        },
+        "transcript": {
+          "bytes": 37699,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-001/procivis/packets.txt",
+          "sha256": "64845398a2c02fdf69fbe44eaf564c28439d92c203b16a724764d21bd7f88d94"
+        }
+      },
+      "ordinal": 1,
+      "presentation_latency_ms": {
+        "median": 39.864000000000004,
+        "p95": 45.63929999999999
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 7,
+        "matched_events": 2,
+        "mean_absolute_error_ms": 133.9266300201416,
+        "missed_events": 10,
+        "precision": 0.2222222222222222,
+        "predicted_events": 9,
+        "recall": 0.16666666666666666
+      },
+      "response_body_bytes": 17231,
+      "revocation_refresh_delay_seconds": 3.0941388607025146,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "4e2d9d53-a3d8-460c-b45a-47d2641c609d",
+      "scheduled_fetches_in_observation_block": 9,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 4
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 4,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.041196823120117,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 52962,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/spruceid/analysis.json",
+          "sha256": "5d1647d684f0d41763eaeb2cc03dd1659feb39cafd8fcddfb2acf3e0f4cf0221"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/spruceid/capture.json",
+          "sha256": "80f115b7c876aaefdea78c41ebcf4b083175c27920929fb0f26581fbaf2383f0"
+        },
+        "origin": {
+          "bytes": 8239,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/spruceid/origin.jsonl",
+          "sha256": "7ccc0187ee2dd1234d5087209bd6e9f82de5f9dd7ebdbe45628b02223000b35e"
+        },
+        "transcript": {
+          "bytes": 41725,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/spruceid/packets.txt",
+          "sha256": "485e2a692e1b5a07a1f528062d4b0cec59e61d111b0f5142b254d1bbd2e54dae"
+        }
+      },
+      "ordinal": 2,
+      "presentation_latency_ms": {
+        "median": 101.22200000000001,
+        "p95": 493.5444999999994
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 9,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 338.0470275878906,
+        "missed_events": 11,
+        "precision": 0.1,
+        "predicted_events": 10,
+        "recall": 0.08333333333333333
+      },
+      "response_body_bytes": 14764,
+      "revocation_refresh_delay_seconds": 7.788872957229614,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "d18fbea9-1d8b-45ff-b9e3-480b2d2923e1",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 2
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 4,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.024412155151367,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 63366,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/edc/analysis.json",
+          "sha256": "52d04dd8391cec917f64b332084e1347bd83d6cddfc0b8ec836c354e3af0c63a"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/edc/capture.json",
+          "sha256": "ea889b80ac570c931a9a617e728254fc4d0b6c891d1666d00a8c38a77573d6a0"
+        },
+        "mirror": {
+          "bytes": 8843,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/edc/mirror.jsonl",
+          "sha256": "f63cc9cbdbf0b10179fab26a9118836736fe45b8b5a1e721778766f65a02bd4b"
+        },
+        "origin": {
+          "bytes": 8151,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/edc/origin.jsonl",
+          "sha256": "b6eab018dd4989752d716a1e46b3c5dceaf2ca512d92a70d02758e7e68222d42"
+        },
+        "transcript": {
+          "bytes": 41473,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/edc/packets.txt",
+          "sha256": "3f05b165ea358dafada7c3de0e4874a4d8ebd49506f3303d8aaae1b4081d3de5"
+        }
+      },
+      "ordinal": 2,
+      "presentation_latency_ms": {
+        "median": 4.1205,
+        "p95": 63.6873499999999
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14050,
+      "revocation_refresh_delay_seconds": 7.792835712432861,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "d18fbea9-1d8b-45ff-b9e3-480b2d2923e1",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 2
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 4,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.364826202392578,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 43711,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/procivis/analysis.json",
+          "sha256": "c628c968c957dc3e55020e6cca9b0ff815fe557c010c02b263318ced84405ac6"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/procivis/capture.json",
+          "sha256": "6723e5a17059c4bfddbdc3da9e6dba2b34a5dd0ffb4dc81bf78951cb10793ea4"
+        },
+        "mirror": {
+          "bytes": 8314,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/procivis/mirror.jsonl",
+          "sha256": "70b5975f8e4a93489ab5ddb2950c526da1d02373fd397a33c1e6b11c0a531e4b"
+        },
+        "origin": {
+          "bytes": 8084,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/procivis/origin.jsonl",
+          "sha256": "9a25c323882280ab592f2ead51f6bf2703dbc5ec47c26bb8b7b600346ca9bf30"
+        },
+        "transcript": {
+          "bytes": 41353,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-002/procivis/packets.txt",
+          "sha256": "12da1529e023f209ccfeb11902516dbeabfa94c033056fa051a7ac156ac1cd57"
+        }
+      },
+      "ordinal": 2,
+      "presentation_latency_ms": {
+        "median": 39.4875,
+        "p95": 45.9747
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 9,
+        "matched_events": 1,
+        "mean_absolute_error_ms": 336.33899688720703,
+        "missed_events": 11,
+        "precision": 0.1,
+        "predicted_events": 10,
+        "recall": 0.08333333333333333
+      },
+      "response_body_bytes": 18937,
+      "revocation_refresh_delay_seconds": 7.7896318435668945,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "d18fbea9-1d8b-45ff-b9e3-480b2d2923e1",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 2
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 8,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 1.9855260848999023,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 52963,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/spruceid/analysis.json",
+          "sha256": "b1d567f4db31aa54f5eaef6ab10fed03038243da2a5f045b359381185ca9dcd4"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/spruceid/capture.json",
+          "sha256": "b5ee3daaf1e8994019be65387e78f723e58bde4079013766146a0e8dbc131bb0"
+        },
+        "origin": {
+          "bytes": 8238,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/spruceid/origin.jsonl",
+          "sha256": "b3e20f23585b378f14723df2bd934b7a3f67e207b73708564d6e0a8919f1a23b"
+        },
+        "transcript": {
+          "bytes": 41434,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/spruceid/packets.txt",
+          "sha256": "95c613a5768c15f4786815a3c06259847a9fca02e2ec4b7762954a33a9e53092"
+        }
+      },
+      "ordinal": 3,
+      "presentation_latency_ms": {
+        "median": 101.9345,
+        "p95": 104.48169999999999
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14764,
+      "revocation_refresh_delay_seconds": 8.486387252807617,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "0e4cbf7a-3826-4565-b617-d44d2ac88ab4",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 1
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 8,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.0053863525390625,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 63357,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/edc/analysis.json",
+          "sha256": "1310ebf55c4c0a9b6ac432a60037a59f881d605d83ee58529421dc71a707ea7e"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/edc/capture.json",
+          "sha256": "4778405cb99201e2d31de43377565a2f283fb333ba97adc85a73d77221e4007d"
+        },
+        "mirror": {
+          "bytes": 8842,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/edc/mirror.jsonl",
+          "sha256": "35eedf5284777003de51fe74b6415a6c2f745ffff9dc514eed9b56e1b8c57a91"
+        },
+        "origin": {
+          "bytes": 8150,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/edc/origin.jsonl",
+          "sha256": "aa2a462f249110031998fdbe0ccc250dda78b8d8b24af48bfbdfd23a79ef9511"
+        },
+        "transcript": {
+          "bytes": 41817,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/edc/packets.txt",
+          "sha256": "f0c60a3581b55b1389e2eb381cd5ad0056d2de30e45cad7d6ddb16ca1a5a3731"
+        }
+      },
+      "ordinal": 3,
+      "presentation_latency_ms": {
+        "median": 4.361,
+        "p95": 34.01074999999995
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14050,
+      "revocation_refresh_delay_seconds": 8.483943939208984,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "0e4cbf7a-3826-4565-b617-d44d2ac88ab4",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 1
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 8,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.080535888671875,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 43714,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/procivis/analysis.json",
+          "sha256": "f70723b76dc25fb27a4d7e4cd37a216698de9ed0d6ece2ab46e875ac4163bdbd"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/procivis/capture.json",
+          "sha256": "a5a0b8cbf3ede1f4c3eefc43818ac236c01742a2f906be51282cb76cf643b95c"
+        },
+        "mirror": {
+          "bytes": 8313,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/procivis/mirror.jsonl",
+          "sha256": "b89fedd28403f78331d1f811c5ede0d13fa9b7e0e818b91b6322dae6716aa3e4"
+        },
+        "origin": {
+          "bytes": 8083,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/procivis/origin.jsonl",
+          "sha256": "e9185fc253d825482b4f1255419cb262edfb5b6feac0816b36836604429ab711"
+        },
+        "transcript": {
+          "bytes": 41461,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-003/procivis/packets.txt",
+          "sha256": "104429a888d0e28b8fe24805a509edd6c8e51814fd33e695688f8b4c665e26e7"
+        }
+      },
+      "ordinal": 3,
+      "presentation_latency_ms": {
+        "median": 41.1125,
+        "p95": 43.43685
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 18937,
+      "revocation_refresh_delay_seconds": 8.476420879364014,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "0e4cbf7a-3826-4565-b617-d44d2ac88ab4",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 1
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 4,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.2365570068359375,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 52965,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/spruceid/analysis.json",
+          "sha256": "c99e641a44ecd2b40cbc1f6ca1f92606aed07fffe25857f9dbd8f35c7c9092c8"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/spruceid/capture.json",
+          "sha256": "8027ea55aa1c536583270fa31ffbc1fc8a580da9eb33295dc9da2a4fbd9d3e28"
+        },
+        "origin": {
+          "bytes": 8239,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/spruceid/origin.jsonl",
+          "sha256": "4811e6664c2a6c7e5b56c06fc02050f4dcc88c2716729297910a2c83b77b51c3"
+        },
+        "transcript": {
+          "bytes": 41481,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/spruceid/packets.txt",
+          "sha256": "f7ca2a641bfae65a911441cea8b6a03fbaefa9c6b4d2b8f7158b98c75c62d480"
+        }
+      },
+      "ordinal": 4,
+      "presentation_latency_ms": {
+        "median": 101.945,
+        "p95": 104.05395
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14768,
+      "revocation_refresh_delay_seconds": 2.455169916152954,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "fe720d4c-f00b-4eb3-a996-eb42bd02f470",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 2
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 4,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 1.9714593887329102,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 63353,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/edc/analysis.json",
+          "sha256": "25214e49e0bca78ae74dbd2e5987ba1d40dcc25f1190c240ceebce0d1fe54499"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/edc/capture.json",
+          "sha256": "fb06aef6b55b8f59d371fb2fc17ac72d8cf806f8d40285d81a007fb0da220c60"
+        },
+        "mirror": {
+          "bytes": 8844,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/edc/mirror.jsonl",
+          "sha256": "b355aba8994c34979ced52a1832770d0d2986420b2e910f92e59e96a7e67bf8c"
+        },
+        "origin": {
+          "bytes": 8150,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/edc/origin.jsonl",
+          "sha256": "a4ab42593092c21709edae0c3a880dddaf1fe253eb885534114eda02b83350fe"
+        },
+        "transcript": {
+          "bytes": 41457,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/edc/packets.txt",
+          "sha256": "16ccd44ab7ac3194747122c24aa5e0a6be18d3de688924e49003e6d0593710fd"
+        }
+      },
+      "ordinal": 4,
+      "presentation_latency_ms": {
+        "median": 4.282500000000001,
+        "p95": 34.322499999999955
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14055,
+      "revocation_refresh_delay_seconds": 2.4569430351257324,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "fe720d4c-f00b-4eb3-a996-eb42bd02f470",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 2
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 4,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 1.848602294921875,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 43722,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/procivis/analysis.json",
+          "sha256": "572d7ef3b8d7a7435bdb4cadba55f4b35a9657314726b99b10b529643a704967"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/procivis/capture.json",
+          "sha256": "69048721b386bcda1f10a76f90cf899880c9c4846bc88f86e5031c162411883a"
+        },
+        "mirror": {
+          "bytes": 8314,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/procivis/mirror.jsonl",
+          "sha256": "0f5116a0d77a7200ec81480f29599420aca5ca1eda9d712b3d329ddc404f1111"
+        },
+        "origin": {
+          "bytes": 8085,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/procivis/origin.jsonl",
+          "sha256": "84a2ade3ee2e50da80cc80817727d66849d02bf201468f37ed49b2f143c1b23d"
+        },
+        "transcript": {
+          "bytes": 41693,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-004/procivis/packets.txt",
+          "sha256": "96cf96b7e4876f765770c7145243bb72b77c66e1e093127740585d3d39b45dca"
+        }
+      },
+      "ordinal": 4,
+      "presentation_latency_ms": {
+        "median": 40.7175,
+        "p95": 42.9781
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 18965,
+      "revocation_refresh_delay_seconds": 2.4698517322540283,
+      "revoked_correct": 3,
+      "revoked_presentations": 4,
+      "run_id": "fe720d4c-f00b-4eb3-a996-eb42bd02f470",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 1,
+      "status_windows": 12,
+      "status_windows_with_fetch": 2
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 5,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.1654367446899414,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "spruceid",
+      "inputs": {
+        "analysis": {
+          "bytes": 52957,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/spruceid/analysis.json",
+          "sha256": "02aa20d3531afcb25862faa542e13c7b66df06e01114474bc933d5b29a251942"
+        },
+        "capture": {
+          "bytes": 1368,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/spruceid/capture.json",
+          "sha256": "a09e94044d849d733cb6de51d9b327fdac750f78a539b9d81c34e03e6c3db599"
+        },
+        "origin": {
+          "bytes": 8238,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/spruceid/origin.jsonl",
+          "sha256": "47c26d01413127d90902b1f6d7b6155dc04034c17e1a52526f2135b0e17188d2"
+        },
+        "transcript": {
+          "bytes": 41411,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/spruceid/packets.txt",
+          "sha256": "f16092a7a49dc761e5e48969da9c109181bb527fe2fbc87c50297d977f6ae717"
+        }
+      },
+      "ordinal": 5,
+      "presentation_latency_ms": {
+        "median": 99.412,
+        "p95": 104.90390000000001
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14768,
+      "revocation_refresh_delay_seconds": 1.7279202938079834,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "bffe84a3-6d25-4bc3-9e84-80c0c9161f7c",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 1
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 5,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 2.034640312194824,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "edc",
+      "inputs": {
+        "analysis": {
+          "bytes": 63415,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/edc/analysis.json",
+          "sha256": "8400c58d0ddcf0c74c9e42d918602cce91fbce65d61c5c74d56bfd9f3bf13145"
+        },
+        "capture": {
+          "bytes": 1363,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/edc/capture.json",
+          "sha256": "cfa55970af6c6693e19b3dcb8d88b339747f0885a9db1150185c9057dc67e52d"
+        },
+        "mirror": {
+          "bytes": 8842,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/edc/mirror.jsonl",
+          "sha256": "b4a9032501a06d3e485eb5cfb49ecf80d0d1e4a2f3094a139c3c19cf5c125185"
+        },
+        "origin": {
+          "bytes": 8151,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/edc/origin.jsonl",
+          "sha256": "f02e2891e523c0dec525492fec0ba616507de115229188da08f4bba5ce573c2a"
+        },
+        "transcript": {
+          "bytes": 41453,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/edc/packets.txt",
+          "sha256": "78abd68a081f08b22fcfde7c2e6a6e2fb9641f5fbc7896f40cd51e133988c825"
+        }
+      },
+      "ordinal": 5,
+      "presentation_latency_ms": {
+        "median": 4.279,
+        "p95": 34.823549999999955
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 14055,
+      "revocation_refresh_delay_seconds": 1.7278048992156982,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "bffe84a3-6d25-4bc3-9e84-80c0c9161f7c",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 1
+    },
+    {
+      "control_windows": 24,
+      "control_windows_with_fetch": 5,
+      "fetch_localisation": {
+        "actual_events": 10,
+        "false_events": 0,
+        "matched_events": 10,
+        "mean_absolute_error_ms": 1.9596099853515625,
+        "missed_events": 0,
+        "precision": 1.0,
+        "predicted_events": 10,
+        "recall": 1.0
+      },
+      "implementation": "procivis",
+      "inputs": {
+        "analysis": {
+          "bytes": 43711,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/procivis/analysis.json",
+          "sha256": "f35b649431fb6ba1ad04bd06554d620b6a449b1edb71d4425e4f4fd660ffd4f8"
+        },
+        "capture": {
+          "bytes": 1373,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/procivis/capture.json",
+          "sha256": "b75810f1d34fe55c6f619d1327c8382e207656b03e62cff8cd4784f5e34d8305"
+        },
+        "mirror": {
+          "bytes": 8313,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/procivis/mirror.jsonl",
+          "sha256": "d67b70b7d0adf89c76ca63002a44307200fb4dfe6a6e071adbcc998c4d7100a0"
+        },
+        "origin": {
+          "bytes": 8085,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/procivis/origin.jsonl",
+          "sha256": "4026b2baafef58e1dc3966b80cc623f665632cec71b864ccb4834475a45f9337"
+        },
+        "transcript": {
+          "bytes": 41390,
+          "path": "experiments/evidence/scheduled-interval-sweep-result/t10000ms/run-005/procivis/packets.txt",
+          "sha256": "cea042129db77a0c324a84aefdf0803fa729d820ccd0ed3a0662b7a4372260c9"
+        }
+      },
+      "ordinal": 5,
+      "presentation_latency_ms": {
+        "median": 40.2125,
+        "p95": 42.858599999999996
+      },
+      "presentation_localisation": {
+        "actual_events": 12,
+        "false_events": 10,
+        "matched_events": 0,
+        "mean_absolute_error_ms": null,
+        "missed_events": 12,
+        "precision": 0.0,
+        "predicted_events": 10,
+        "recall": 0.0
+      },
+      "response_body_bytes": 18965,
+      "revocation_refresh_delay_seconds": 1.7272019386291504,
+      "revoked_correct": 4,
+      "revoked_presentations": 4,
+      "run_id": "bffe84a3-6d25-4bc3-9e84-80c0c9161f7c",
+      "scheduled_fetches_in_observation_block": 10,
+      "scheduled_interval_seconds": 10.0,
+      "stale_revoked_acceptances": 0,
+      "status_windows": 12,
+      "status_windows_with_fetch": 1
+    }
+  ],
+  "schema": "vc-unlinkability.scheduled-interval-extension-result/v1",
+  "source_sha256": {
+    "analyzer": "a8494aee2340272da89e520f6d34146abc226a79e9a318c04c1923bc2ff97133",
+    "plan_auditor": "6e600da4f7a7affa465247efbd2c35d0f4382973234ff6d188858814b9da8602",
+    "scheduled_run_analyzer": "b07906029674594f485c5b50c0b2397b469e00deb1a237e7d449f77e339f35aa"
+  }
+}

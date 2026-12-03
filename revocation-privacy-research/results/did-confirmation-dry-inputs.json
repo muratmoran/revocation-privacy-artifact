@@ -1,0 +1,114 @@
+{
+  "period_ms": 250,
+  "presentation_offset_ms": 15,
+  "runs": [
+    {
+      "order": [
+        "direct",
+        "cache",
+        "scheduled"
+      ],
+      "phase_ms": 0,
+      "run": 0,
+      "windows": [
+        "no-status",
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "no-status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "empty",
+        "status",
+        "empty",
+        "status",
+        "no-status",
+        "empty",
+        "status",
+        "empty",
+        "empty",
+        "no-status",
+        "no-status"
+      ]
+    },
+    {
+      "order": [
+        "cache",
+        "scheduled",
+        "direct"
+      ],
+      "phase_ms": 125,
+      "run": 1,
+      "windows": [
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "no-status",
+        "empty",
+        "empty",
+        "status",
+        "status",
+        "status",
+        "empty",
+        "empty",
+        "no-status",
+        "no-status",
+        "no-status",
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "order": [
+        "cache",
+        "direct",
+        "scheduled"
+      ],
+      "phase_ms": 249,
+      "run": 2,
+      "windows": [
+        "no-status",
+        "status",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "status",
+        "status",
+        "empty",
+        "no-status",
+        "no-status",
+        "no-status",
+        "empty",
+        "status",
+        "status",
+        "empty",
+        "empty",
+        "status",
+        "empty",
+        "no-status",
+        "no-status",
+        "empty"
+      ]
+    }
+  ],
+  "seed": 202612021,
+  "study": "dry-run",
+  "window_ms": 125
+}

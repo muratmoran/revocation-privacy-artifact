@@ -1,0 +1,51 @@
+{
+  "cache": {
+    "difference": 0.4583333333333333,
+    "outside_interval": 0,
+    "ratio": null,
+    "total_gets": 33,
+    "windows_with_get": {
+      "empty": 0,
+      "no-status": 19,
+      "status": 14
+    }
+  },
+  "direct": {
+    "difference": 1.0,
+    "outside_interval": 0,
+    "ratio": null,
+    "total_gets": 72,
+    "windows_with_get": {
+      "empty": 0,
+      "no-status": 36,
+      "status": 36
+    }
+  },
+  "scheduled": {
+    "bootstrap": {
+      "difference": {
+        "defined_draws": 10000,
+        "percentile_95": [
+          -0.08333333333333331,
+          0.22222222222222218
+        ]
+      },
+      "ratio": {
+        "defined_draws": 10000,
+        "percentile_95": [
+          0.7777777777777778,
+          2.0
+        ]
+      }
+    },
+    "difference": 0.055555555555555525,
+    "outside_interval": 0,
+    "ratio": 1.1818181818181817,
+    "total_gets": 48,
+    "windows_with_get": {
+      "empty": 22,
+      "no-status": 16,
+      "status": 10
+    }
+  }
+}

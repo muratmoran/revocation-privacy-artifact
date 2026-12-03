@@ -1,0 +1,716 @@
+{
+  "claim_boundary": "Prospective same-stack configuration crossover at the pinned EDC native validation-service boundary. It isolates configured cache validity for exposure and request multiplicity, but is plaintext localhost, does not include lifecycle transitions, and is not a product-default, deployed-network, or general unlinkability experiment.",
+  "classification": "prospectively-frozen-same-stack-cache-crossover-plan",
+  "design": {
+    "cache_validity_ms": [
+      1,
+      3000
+    ],
+    "conditions_per_arm": {
+      "null": 4,
+      "presentation_no_status": 4,
+      "presentation_status": 4
+    },
+    "independent_schedule_pairs": 30,
+    "order_control": "cache-arm execution order independently randomized within every pair",
+    "origin_cache_control": "public, max-age=0, must-revalidate",
+    "pairing": "identical randomized condition schedule within pair; fresh native process and fixtures per arm",
+    "settle_ms": 75,
+    "transport": "plaintext controlled localhost origin; origin-confirmed events",
+    "trial_interval_ms": 500,
+    "trials_per_arm": 12
+  },
+  "implementation": "eclipse-edc-native-validation-service",
+  "integrity": {
+    "public_key_path": "study-plan-public-key.pem",
+    "public_key_sha256": "51fed03d1053922b8b542e1dfb9eba2928badb4dd92e6a657b546006f68528ee",
+    "signature_algorithm": "Ed25519",
+    "signature_path": "study-plan.ed25519"
+  },
+  "pairs": [
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-001/cache-1/origin.jsonl",
+          "result_path": "pair-001/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-001/cache-3000/origin.jsonl",
+          "result_path": "pair-001/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 1,
+      "pair_id": "0bc4864a-c177-c5eb-f7ad-9d27106f0721",
+      "schedule_seed": "edc-cache-crossover-001-a287dbf3810c47c1aea22a5815469968"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-002/cache-1/origin.jsonl",
+          "result_path": "pair-002/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-002/cache-3000/origin.jsonl",
+          "result_path": "pair-002/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 2,
+      "pair_id": "fca0ed47-1988-eccc-fe9a-9063d21d3ca2",
+      "schedule_seed": "edc-cache-crossover-002-c1bde80abb63ddfa6c79fe3ad8ee462d"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-003/cache-1/origin.jsonl",
+          "result_path": "pair-003/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-003/cache-3000/origin.jsonl",
+          "result_path": "pair-003/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 3,
+      "pair_id": "64de614a-0c3a-3789-7b3a-1527105914c6",
+      "schedule_seed": "edc-cache-crossover-003-3b36063d7e5a8103ef46a24b6b65e55f"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-004/cache-1/origin.jsonl",
+          "result_path": "pair-004/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-004/cache-3000/origin.jsonl",
+          "result_path": "pair-004/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 4,
+      "pair_id": "06ebeed5-cc4f-111f-5645-1067aebb44b9",
+      "schedule_seed": "edc-cache-crossover-004-685465f2aa7561e0446d52ff7bcbd4ba"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-005/cache-1/origin.jsonl",
+          "result_path": "pair-005/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-005/cache-3000/origin.jsonl",
+          "result_path": "pair-005/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 5,
+      "pair_id": "7341ecb7-2356-e73d-cf8e-b0eac04c65d2",
+      "schedule_seed": "edc-cache-crossover-005-5dcf9d18fc4109434e97922c5f40bf0f"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-006/cache-1/origin.jsonl",
+          "result_path": "pair-006/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-006/cache-3000/origin.jsonl",
+          "result_path": "pair-006/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 6,
+      "pair_id": "f044f6a8-2e4c-356d-04a3-27f5acb4ef01",
+      "schedule_seed": "edc-cache-crossover-006-0b360ab9132dd41373b7a53669e72142"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-007/cache-1/origin.jsonl",
+          "result_path": "pair-007/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-007/cache-3000/origin.jsonl",
+          "result_path": "pair-007/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 7,
+      "pair_id": "bcfbe914-75cf-f848-8aa7-c606da9df038",
+      "schedule_seed": "edc-cache-crossover-007-45236edf630cd406b4f8e947759e03ee"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-008/cache-1/origin.jsonl",
+          "result_path": "pair-008/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-008/cache-3000/origin.jsonl",
+          "result_path": "pair-008/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 8,
+      "pair_id": "ff33fc45-7358-c9ac-bdf2-ae50993e62c3",
+      "schedule_seed": "edc-cache-crossover-008-a11fcc1db9e280a0cafad7f3ae7c4005"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-009/cache-1/origin.jsonl",
+          "result_path": "pair-009/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-009/cache-3000/origin.jsonl",
+          "result_path": "pair-009/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 9,
+      "pair_id": "92cf3a15-9737-3d2f-1ca9-765989e36700",
+      "schedule_seed": "edc-cache-crossover-009-a4b297fc5e527d4ccebb7bde083235ff"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-010/cache-1/origin.jsonl",
+          "result_path": "pair-010/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-010/cache-3000/origin.jsonl",
+          "result_path": "pair-010/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 10,
+      "pair_id": "5a2c8dfd-d68a-e427-2879-7f0c8faef59f",
+      "schedule_seed": "edc-cache-crossover-010-46a7963fcf4dfebbf66621e7c614100b"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-011/cache-1/origin.jsonl",
+          "result_path": "pair-011/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-011/cache-3000/origin.jsonl",
+          "result_path": "pair-011/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 11,
+      "pair_id": "d19fff30-b20f-9ac2-ae91-782543162d5d",
+      "schedule_seed": "edc-cache-crossover-011-dafcb4644e6bd9be291ce8c5271351c6"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-012/cache-1/origin.jsonl",
+          "result_path": "pair-012/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-012/cache-3000/origin.jsonl",
+          "result_path": "pair-012/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 12,
+      "pair_id": "f3e3eda0-f392-5633-dbe0-2d0b390a1898",
+      "schedule_seed": "edc-cache-crossover-012-526ebb7a21f84436baa161d5769fd8b9"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-013/cache-1/origin.jsonl",
+          "result_path": "pair-013/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-013/cache-3000/origin.jsonl",
+          "result_path": "pair-013/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 13,
+      "pair_id": "0fcac2a5-a724-ae47-ef9c-af655499ca70",
+      "schedule_seed": "edc-cache-crossover-013-d4c11123638a7e0ac9b9b91058a8ccbc"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-014/cache-1/origin.jsonl",
+          "result_path": "pair-014/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-014/cache-3000/origin.jsonl",
+          "result_path": "pair-014/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 14,
+      "pair_id": "12f7b299-c960-5d26-52e2-610222385331",
+      "schedule_seed": "edc-cache-crossover-014-930c722ba5bf3748495efd537e4eba68"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-015/cache-1/origin.jsonl",
+          "result_path": "pair-015/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-015/cache-3000/origin.jsonl",
+          "result_path": "pair-015/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 15,
+      "pair_id": "44d9726c-32bc-3b1b-dc5d-a650db8287c8",
+      "schedule_seed": "edc-cache-crossover-015-82d1190b8573692119a033b41ad88085"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-016/cache-1/origin.jsonl",
+          "result_path": "pair-016/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-016/cache-3000/origin.jsonl",
+          "result_path": "pair-016/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 16,
+      "pair_id": "5cb2eed9-411e-d54e-8679-b4496d1f54b1",
+      "schedule_seed": "edc-cache-crossover-016-cccc0533a058811ddd89f1415728f08d"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-017/cache-1/origin.jsonl",
+          "result_path": "pair-017/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-017/cache-3000/origin.jsonl",
+          "result_path": "pair-017/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 17,
+      "pair_id": "b17306a1-de81-4067-753b-4afac762bb86",
+      "schedule_seed": "edc-cache-crossover-017-f356b248f3bed85bdc0336e1d050703a"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-018/cache-1/origin.jsonl",
+          "result_path": "pair-018/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-018/cache-3000/origin.jsonl",
+          "result_path": "pair-018/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 18,
+      "pair_id": "072672d8-3bde-96bc-7139-6bafd7a9108f",
+      "schedule_seed": "edc-cache-crossover-018-7432b57f7d44aa2a0781a8498d817da5"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-019/cache-1/origin.jsonl",
+          "result_path": "pair-019/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-019/cache-3000/origin.jsonl",
+          "result_path": "pair-019/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 19,
+      "pair_id": "9e03f348-7067-ea60-e2bc-42f3f8464606",
+      "schedule_seed": "edc-cache-crossover-019-d90f4b904e2a15c3b9d71c38f29c5eb2"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-020/cache-1/origin.jsonl",
+          "result_path": "pair-020/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-020/cache-3000/origin.jsonl",
+          "result_path": "pair-020/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 20,
+      "pair_id": "df0e0058-7c8d-9176-39c2-2ee92d0c8e4c",
+      "schedule_seed": "edc-cache-crossover-020-9687f62b1bbafc0d31f63cd60d99e0a5"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-021/cache-1/origin.jsonl",
+          "result_path": "pair-021/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-021/cache-3000/origin.jsonl",
+          "result_path": "pair-021/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 21,
+      "pair_id": "2c6a8f02-69b7-1277-aa42-51fcde49247b",
+      "schedule_seed": "edc-cache-crossover-021-576bdd4dbb2c63990b9a33e156f33f6c"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-022/cache-1/origin.jsonl",
+          "result_path": "pair-022/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-022/cache-3000/origin.jsonl",
+          "result_path": "pair-022/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 22,
+      "pair_id": "a3add7fe-32c2-5271-633a-7030f553b92c",
+      "schedule_seed": "edc-cache-crossover-022-efa10d397c37dcedf8da6c3d86212ff9"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-023/cache-1/origin.jsonl",
+          "result_path": "pair-023/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-023/cache-3000/origin.jsonl",
+          "result_path": "pair-023/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        1,
+        3000
+      ],
+      "ordinal": 23,
+      "pair_id": "78171974-8a5c-01a7-7e0c-1e5bab31078f",
+      "schedule_seed": "edc-cache-crossover-023-3127125f3f82613d7e8773802f6b1201"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-024/cache-1/origin.jsonl",
+          "result_path": "pair-024/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-024/cache-3000/origin.jsonl",
+          "result_path": "pair-024/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 24,
+      "pair_id": "49ee6af7-d28f-4a3e-5896-a7ab3bd3c26e",
+      "schedule_seed": "edc-cache-crossover-024-04315a97cfaa6bea754f1de2c199c864"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-025/cache-1/origin.jsonl",
+          "result_path": "pair-025/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-025/cache-3000/origin.jsonl",
+          "result_path": "pair-025/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 25,
+      "pair_id": "9d6d36f1-81fc-1423-2939-07058f5f1aef",
+      "schedule_seed": "edc-cache-crossover-025-7d96158e92c44bde8830dcae9fe70e5b"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-026/cache-1/origin.jsonl",
+          "result_path": "pair-026/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-026/cache-3000/origin.jsonl",
+          "result_path": "pair-026/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 26,
+      "pair_id": "d694325b-e121-5044-8eed-1457067c091e",
+      "schedule_seed": "edc-cache-crossover-026-f5c34b9706ccd72501d3c2ed5cdbc2c9"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-027/cache-1/origin.jsonl",
+          "result_path": "pair-027/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-027/cache-3000/origin.jsonl",
+          "result_path": "pair-027/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 27,
+      "pair_id": "24d87fc2-7e84-8d6a-96ae-ee83df51cd66",
+      "schedule_seed": "edc-cache-crossover-027-29f37639335b74609d3e204089084b07"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-028/cache-1/origin.jsonl",
+          "result_path": "pair-028/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-028/cache-3000/origin.jsonl",
+          "result_path": "pair-028/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 28,
+      "pair_id": "ba5be0ab-c4a1-5f80-43b6-e5601fe3d99e",
+      "schedule_seed": "edc-cache-crossover-028-4bd3fb1b54a960128a41a85988e65b4b"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-029/cache-1/origin.jsonl",
+          "result_path": "pair-029/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-029/cache-3000/origin.jsonl",
+          "result_path": "pair-029/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 29,
+      "pair_id": "c6c3d5eb-411b-a407-8e0f-992f639fad86",
+      "schedule_seed": "edc-cache-crossover-029-a800a2771b1959353a43a0ead2298e54"
+    },
+    {
+      "arms": [
+        {
+          "cache_validity_ms": 1,
+          "origin_path": "pair-030/cache-1/origin.jsonl",
+          "result_path": "pair-030/cache-1/analysis.json"
+        },
+        {
+          "cache_validity_ms": 3000,
+          "origin_path": "pair-030/cache-3000/origin.jsonl",
+          "result_path": "pair-030/cache-3000/analysis.json"
+        }
+      ],
+      "execution_order_cache_validity_ms": [
+        3000,
+        1
+      ],
+      "ordinal": 30,
+      "pair_id": "0e236aac-7073-b961-6b72-7f967a453f3a",
+      "schedule_seed": "edc-cache-crossover-030-b9f67de8c7f14127f05796fcc8137c76"
+    }
+  ],
+  "power_rationale": "The earlier one-seed calibration estimated a 0.50 exposure difference. Thirty independent paired schedule seeds are retained to estimate the run-cluster distribution and test a deliberately smaller 0.25 minimum effect without treating the four windows within a run as independent replications.",
+  "primary_endpoint": {
+    "bootstrap_replicates": 100000,
+    "decision": "lower endpoint of the two-sided 95% nonparametric paired-cluster bootstrap interval exceeds 0.25",
+    "estimand": "paired mean difference q_1ms-q_3000ms in status-presentation windows containing at least one origin GET",
+    "family": "single primary endpoint",
+    "minimum_mean_reduction": 0.25
+  },
+  "schema": "vc-unlinkability.edc-cache-crossover-plan/v1",
+  "secondary_endpoints": {
+    "background_boundary": "report b per arm and fetch-conditioned posterior at the experimental prior; no finite LR interval when b=0",
+    "freshness": "not measured in this experiment; requires a signed lifecycle crossover",
+    "pair_consistency": "number of pairs with q_1ms>q_3000ms",
+    "request_multiplicity": "paired mean difference in origin GETs per status presentation"
+  },
+  "source_sha256": {
+    "admission_adapter": {
+      "path": "experiments/implementations/edc/runner/src/main/java/org/vcunlinkability/edc/AdmissionAdapter.java",
+      "sha256": "f8d644061503705e1e9841b2cdfb07967ad19e998e88747ed60c1a5f8a343c17"
+    },
+    "analyzer": {
+      "path": "experiments/common/analyze_edc_cache_crossover.py",
+      "sha256": "88cf05b9a7d7f1ef083507aac4623e7a644473fff32effffcf971e2e4dbaaed4"
+    },
+    "batch_runner": {
+      "path": "experiments/common/run_edc_cache_crossover_batch.py",
+      "sha256": "40f795f8aab3001f97885f3b21ebb7464be3b4d81d48053e488d737a06f9692a"
+    },
+    "checker": {
+      "path": "experiments/common/check_edc_cache_crossover.py",
+      "sha256": "c8175febefbe53c1abf6831249fea1040efdc0c03f6bbc885019308efa9873a9"
+    },
+    "controlled_origin": {
+      "path": "experiments/common/status_origin.py",
+      "sha256": "f38ad1b33f6f52f9fb6a4e8c2831b40b3e6291be568ccd5421525f7973539b1a"
+    },
+    "fixture_generator": {
+      "path": "experiments/implementations/edc/tests/make-fixtures.py",
+      "sha256": "0c8249f758e9932724df7d31ca7ee5a8273eb2b635e353c195f0e82e4397235d"
+    },
+    "freezer": {
+      "path": "experiments/common/freeze_edc_cache_crossover_plans.py",
+      "sha256": "0559c230acdff00c08297d7e4ad09e65edb1febe523747d3b8d8108665ef8aa9"
+    },
+    "native_shell": {
+      "path": "experiments/implementations/edc/tests/run-randomized-pilot.sh",
+      "sha256": "52315232324a5535fc4d19d29de4b9abbbf019c04dfc6ca88aa38384508e8de5"
+    },
+    "native_trial_runner": {
+      "path": "experiments/implementations/edc/tests/run-randomized-pilot.py",
+      "sha256": "d63483dd3bed11cca269d021cff81fb3b19c504c10f23e929f5e33ffcdca011e"
+    }
+  },
+  "upstream_commit": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6"
+}

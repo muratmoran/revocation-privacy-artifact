@@ -1,0 +1,229 @@
+{
+  "cells": {
+    "baseline": {
+      "outage_end_seconds": 0.0,
+      "outage_start_seconds": 0.0
+    },
+    "issuer-outage": {
+      "outage_end_seconds": 5.25,
+      "outage_start_seconds": 2.0
+    }
+  },
+  "claim_boundary": "Ten signed controlled-localhost runs exercise one unchanged native EDC status component behind an experimental scheduled mirror. The opaque TLS issuer path has either no outage or a 3.25-second connection outage spanning revocation. This is not a product-default policy, Internet/mobile outage, cross-stack resilience result, packet-loss experiment, or availability SLA.",
+  "classification": "signed-frozen-native-edc-scheduled-mirror-outage-recovery-plans-not-results",
+  "generated_at": "2026-07-14T18:32:52.580290+00:00",
+  "implementation": "eclipse-edc",
+  "lifecycle": {
+    "reissued_offset_seconds": 6.25,
+    "revoked_offset_seconds": 2.25,
+    "valid_offset_seconds": 0.0
+  },
+  "paired_by_replicate": true,
+  "predeclared_analysis": {
+    "failed_or_replaced_runs_permitted": 0,
+    "maximum_baseline_revocation_delay_seconds": 0.75,
+    "maximum_recovery_after_outage_end_seconds": 0.75,
+    "mechanism_replication_not_population_inference": true,
+    "mechanism_success_rule": "all five paired outage runs show at least 2.5 seconds more delay to first correct revoked rejection than baseline; every outage run recovers within 0.75 seconds after the outage ends; no on-demand issuer fallback occurs; and every post-recovery pre-reissue check rejects while every post-reissue-refresh check accepts",
+    "minimum_paired_delay_increase_seconds": 2.5,
+    "statistical_test": null
+  },
+  "replicates_per_cell": 5,
+  "retrieval": {
+    "interval_seconds": 0.5,
+    "maximum_attempts_per_event": 2,
+    "on_demand_fallback": false,
+    "presentation_independent": true,
+    "retry_delay_seconds": 0.1,
+    "scheduled_ticks": 16
+  },
+  "runs": [
+    {
+      "cell": "baseline",
+      "checks": "run-001/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-001/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 1,
+      "outage_end_seconds": 0.0,
+      "outage_start_seconds": 0.0,
+      "replicate": 1,
+      "run_id": "b551cbc0-3f0b-4bd4-b548-8d1480245e85",
+      "scheduler": "run-001/scheduler.jsonl",
+      "scheduler_sha256": "44c61b460bce8fe67b31aa4a14b489369371b86659162903328a5aafe32458c7"
+    },
+    {
+      "cell": "baseline",
+      "checks": "run-002/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-002/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 2,
+      "outage_end_seconds": 0.0,
+      "outage_start_seconds": 0.0,
+      "replicate": 2,
+      "run_id": "0f3c98b6-3482-4012-89cf-3a03f44f1d3a",
+      "scheduler": "run-002/scheduler.jsonl",
+      "scheduler_sha256": "a358b1aced76a12d3d6ca9fb13789c386a1f037017e230987dafa376303f9cfa"
+    },
+    {
+      "cell": "baseline",
+      "checks": "run-003/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-003/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 3,
+      "outage_end_seconds": 0.0,
+      "outage_start_seconds": 0.0,
+      "replicate": 3,
+      "run_id": "99954207-30cd-40cd-965b-1ab198e3c006",
+      "scheduler": "run-003/scheduler.jsonl",
+      "scheduler_sha256": "75fd836acb5a1642367f2939576451468b3ca3e6ae475fc48ed0e045877c31fe"
+    },
+    {
+      "cell": "baseline",
+      "checks": "run-004/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-004/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 4,
+      "outage_end_seconds": 0.0,
+      "outage_start_seconds": 0.0,
+      "replicate": 4,
+      "run_id": "9e26aa57-a841-4daf-b361-ae70a3311891",
+      "scheduler": "run-004/scheduler.jsonl",
+      "scheduler_sha256": "036749bd1e58221be7333a76fb5223a9b6903c7303a605824e9409ecd8216e8e"
+    },
+    {
+      "cell": "baseline",
+      "checks": "run-005/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-005/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 5,
+      "outage_end_seconds": 0.0,
+      "outage_start_seconds": 0.0,
+      "replicate": 5,
+      "run_id": "609b0e9d-a904-49d3-a7b4-b8fa6c15f7ca",
+      "scheduler": "run-005/scheduler.jsonl",
+      "scheduler_sha256": "22fb1cb95f81695f4a8eecbe5750686ef2a6a49a1284ab1f7059af4a87defff7"
+    },
+    {
+      "cell": "issuer-outage",
+      "checks": "run-006/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-006/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 6,
+      "outage_end_seconds": 5.25,
+      "outage_start_seconds": 2.0,
+      "replicate": 1,
+      "run_id": "e5fb22a8-60eb-4717-81f5-0284ce2545af",
+      "scheduler": "run-006/scheduler.jsonl",
+      "scheduler_sha256": "4a66863f36177f104ab9b728b95729b256e25c711393628685d7801841323094"
+    },
+    {
+      "cell": "issuer-outage",
+      "checks": "run-007/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-007/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 7,
+      "outage_end_seconds": 5.25,
+      "outage_start_seconds": 2.0,
+      "replicate": 2,
+      "run_id": "3618be60-771d-4d7e-8a9e-7c723ecae4a6",
+      "scheduler": "run-007/scheduler.jsonl",
+      "scheduler_sha256": "ecd84f8c3b7ee6c956eca81d2b48b1a497dfa94ec7bab111b259cca7b08ee62d"
+    },
+    {
+      "cell": "issuer-outage",
+      "checks": "run-008/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-008/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 8,
+      "outage_end_seconds": 5.25,
+      "outage_start_seconds": 2.0,
+      "replicate": 3,
+      "run_id": "310de9f5-9c6e-428f-9e46-136d37673168",
+      "scheduler": "run-008/scheduler.jsonl",
+      "scheduler_sha256": "69b06cc66f26f4fe90cc97531315480f3663de236a7ed1316b03b96fc7e11ea1"
+    },
+    {
+      "cell": "issuer-outage",
+      "checks": "run-009/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-009/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 9,
+      "outage_end_seconds": 5.25,
+      "outage_start_seconds": 2.0,
+      "replicate": 4,
+      "run_id": "7fb9de56-14c0-4fcb-9b07-ed1b512a715a",
+      "scheduler": "run-009/scheduler.jsonl",
+      "scheduler_sha256": "07b33e906d2a7da150d91c480fcfe4c1d224b0475d20be0bdbb6b5ff281133cf"
+    },
+    {
+      "cell": "issuer-outage",
+      "checks": "run-010/checks.jsonl",
+      "checks_sha256": "ea23954f177aee3021cf460e537c9a505f2400202aa01ed2cb60ef67cb986126",
+      "lifecycle": "run-010/lifecycle.jsonl",
+      "lifecycle_sha256": "d1cef1687adc72c04a5ed0827cbb6d4526e183cb400eeb1795de1b5f4d952678",
+      "ordinal": 10,
+      "outage_end_seconds": 5.25,
+      "outage_start_seconds": 2.0,
+      "replicate": 5,
+      "run_id": "43a8431a-3789-481f-afe0-f8cd592e4d9b",
+      "scheduler": "run-010/scheduler.jsonl",
+      "scheduler_sha256": "b334a0d48074d161216b30b88c9f4c79ba805c4527904111806c38a25a48da3f"
+    }
+  ],
+  "schema": "vc-unlinkability.edc-outage-recovery-plan/v1",
+  "source_paths": {
+    "adapter_prepare": "experiments/implementations/edc/prepare.sh",
+    "adapter_start": "experiments/implementations/edc/start.sh",
+    "adapter_stop": "experiments/implementations/edc/stop.sh",
+    "adapter_verify": "experiments/implementations/edc/verify.sh",
+    "admission_adapter": "experiments/implementations/edc/runner/src/main/java/org/vcunlinkability/edc/AdmissionAdapter.java",
+    "analyzer": "experiments/common/analyze_edc_outage_recovery_study.py",
+    "checker": "experiments/common/check_edc_outage_recovery_study.py",
+    "controlled_origin": "experiments/common/status_origin.py",
+    "fixture_generator": "experiments/implementations/edc/tests/make-scheduled-fixtures.py",
+    "lifecycle_controller": "experiments/common/run_lifecycle_controller.py",
+    "outage_proxy": "experiments/common/tcp_outage_proxy.py",
+    "plan_generator": "experiments/common/freeze_edc_outage_recovery_plans.py",
+    "resilient_retriever": "experiments/common/run_resilient_scheduled_retriever_jwt.py",
+    "runner": "experiments/common/run_edc_outage_recovery_study.py"
+  },
+  "source_sha256": {
+    "adapter_prepare": "8cfb9e8093c4c0aa496aa15de4a957780e721006c617f9fd118f209cf64e9dc9",
+    "adapter_start": "2ea4807b9e93da10a30838a704d2d4972d33b2738e9a7bb3bee5d91caac83273",
+    "adapter_stop": "f1294cd32f83109d39426c9f29a973d5aa572276ae16625abaf788cad3975782",
+    "adapter_verify": "f121ba2f780e023b4ef2034e3a7c77c9b1b9db1fe28db37cff4bd8da781305a9",
+    "admission_adapter": "f8d644061503705e1e9841b2cdfb07967ad19e998e88747ed60c1a5f8a343c17",
+    "analyzer": "c5aaaeaa76850f9be8b56870963be4dbd20b580bfa402fbe63e620cd0665842b",
+    "checker": "3b80fd9c0e45329aecfaf09fa9cf9226f79222ee3526bb65cf8508805f9cbbf6",
+    "controlled_origin": "f38ad1b33f6f52f9fb6a4e8c2831b40b3e6291be568ccd5421525f7973539b1a",
+    "fixture_generator": "35aa84a4134f744c26d5c73f70cd5a058e0b75e845deaa1cceb627764a25450d",
+    "lifecycle_controller": "42ee79aaa0563a661b6480b4de9b45d0dedc216364abd37641d8ed527a874cf2",
+    "outage_proxy": "aece0d03288f90d617b5e20f497d2894c22eec7a99f5b3cd8ce3d4d5389afead",
+    "plan_generator": "44fe8b5c636fc4d289bf6d12cfdc03ea7d10df255524666250c0656999950797",
+    "resilient_retriever": "a57897a0b71bec8d31d7532e48848cfcc3b2e1f14e2f326250a6f6d2ababdbf3",
+    "runner": "531a9fec56c78211f3387d9afefa9302555b8055bd28cb83282c32b971867d49"
+  },
+  "upstream_commit": "311eb8621ea1a0c7b71fb18d978f73ab8fc412d6",
+  "verification": {
+    "cache_validity_ms": 1,
+    "check_interval_seconds": 0.25,
+    "checks_per_run": 28,
+    "first_check_seconds": 1.125,
+    "last_check_seconds": 7.875,
+    "native_component": "org.eclipse.edc.iam.verifiablecredentials.revocation.bitstring.BitstringStatusListRevocationService",
+    "status_index_by_phase": {
+      "reissued": 7,
+      "revoked": 3,
+      "valid": 3
+    }
+  }
+}

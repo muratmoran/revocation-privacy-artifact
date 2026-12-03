@@ -1,0 +1,88 @@
+{
+  "cache_ttl_windows": 3,
+  "control_source": "../controls/did_document_policies.rs",
+  "control_source_sha256": "269a762cf972303e4752132a3ddd2c6fb2f03ecc1ec286826584e308a4e3a796",
+  "empty_windows": 6,
+  "evidence_class": "exploratory loopback fixture control",
+  "key_lifecycle": [
+    {
+      "event": "initial",
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "refresh_attempts": 1,
+      "refresh_succeeded": true,
+      "window": 0
+    },
+    {
+      "event": "old_key_removed",
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "refresh_attempts": 0,
+      "refresh_succeeded": null,
+      "window": 1
+    },
+    {
+      "event": "refreshed",
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "refresh_attempts": 1,
+      "refresh_succeeded": true,
+      "window": 3
+    },
+    {
+      "event": "unavailable",
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "refresh_attempts": 1,
+      "refresh_succeeded": false,
+      "window": 6
+    },
+    {
+      "event": "maximum_age",
+      "new_key_accepted": false,
+      "old_key_accepted": false,
+      "refresh_attempts": 1,
+      "refresh_succeeded": false,
+      "window": 9
+    },
+    {
+      "event": "recovered",
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "refresh_attempts": 1,
+      "refresh_succeeded": true,
+      "window": 12
+    }
+  ],
+  "observed_date": "2026-12-02",
+  "policies": [
+    {
+      "empty_windows_with_get": 0,
+      "policy": "direct",
+      "presentation_windows_with_get": 6,
+      "total_gets": 6
+    },
+    {
+      "empty_windows_with_get": 0,
+      "policy": "cache",
+      "presentation_windows_with_get": 3,
+      "total_gets": 3
+    },
+    {
+      "empty_windows_with_get": 2,
+      "policy": "scheduled",
+      "presentation_windows_with_get": 2,
+      "total_gets": 4
+    }
+  ],
+  "presentation_windows": 6,
+  "refresh_interval_windows": 3,
+  "result": "pass",
+  "run_id": "spruceid-did-document-policies-2026-12-02",
+  "rust_version": "1.89.0",
+  "scheduled_max_age_windows": 6,
+  "status_source": "verified signed list preloaded before the workload",
+  "time_model": "logical windows, with refresh before proof verification on scheduled ticks",
+  "transport": "loopback HTTP",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93"
+}

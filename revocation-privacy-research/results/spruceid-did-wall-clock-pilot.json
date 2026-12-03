@@ -1,0 +1,1228 @@
+{
+  "analysis_source_sha256": "4a9056fc639e67801dec9b3ca9539350bc8a5e67175d32f2932f652f0dec11c2",
+  "commands": "../controls/README.md#reproduce-the-wall-clock-did-pilot",
+  "control_source": "../controls/did_wall_clock_pilot.rs",
+  "control_source_sha256": "e4e594eabd51717b5290bedc7b5c53200b17141e673ca601a8c0a359c26178fe",
+  "evidence_class": "exploratory matched loopback wall-clock pilot and logical key-removal control",
+  "fixture_source_sha256": "269a762cf972303e4752132a3ddd2c6fb2f03ecc1ec286826584e308a4e3a796",
+  "input_sha256": "6bc5ccd8a8a01e349e979f5bdf203731570a589dab04164fbab62bf22527d77c",
+  "key_removal": [
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "direct",
+      "proof_gets": 2,
+      "scheduled_gets": 0,
+      "window": 0
+    },
+    {
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "policy": "direct",
+      "proof_gets": 2,
+      "scheduled_gets": 0,
+      "window": 1
+    },
+    {
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "policy": "direct",
+      "proof_gets": 2,
+      "scheduled_gets": 0,
+      "window": 2
+    },
+    {
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "policy": "direct",
+      "proof_gets": 2,
+      "scheduled_gets": 0,
+      "window": 3
+    },
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "cache",
+      "proof_gets": 1,
+      "scheduled_gets": 0,
+      "window": 0
+    },
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "cache",
+      "proof_gets": 0,
+      "scheduled_gets": 0,
+      "window": 1
+    },
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "cache",
+      "proof_gets": 0,
+      "scheduled_gets": 0,
+      "window": 2
+    },
+    {
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "policy": "cache",
+      "proof_gets": 1,
+      "scheduled_gets": 0,
+      "window": 3
+    },
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "scheduled",
+      "proof_gets": 0,
+      "scheduled_gets": 1,
+      "window": 0
+    },
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "scheduled",
+      "proof_gets": 0,
+      "scheduled_gets": 0,
+      "window": 1
+    },
+    {
+      "new_key_accepted": false,
+      "old_key_accepted": true,
+      "policy": "scheduled",
+      "proof_gets": 0,
+      "scheduled_gets": 0,
+      "window": 2
+    },
+    {
+      "new_key_accepted": true,
+      "old_key_accepted": false,
+      "policy": "scheduled",
+      "proof_gets": 0,
+      "scheduled_gets": 1,
+      "window": 3
+    }
+  ],
+  "observed_date": "2026-12-02",
+  "prespecified_notes_sha256": "98e6f2ed46d0713bad9cc5fda45b92bbffb82e88f68b9085599fa1d43956643c",
+  "result": "pass",
+  "runs": [
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            26126,
+            901077,
+            1400918
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            31477,
+            906648,
+            1031780,
+            1155082,
+            1280533,
+            1406484
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            63351,
+            437187,
+            814003,
+            1188795
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            29750,
+            903750,
+            1029552,
+            1153143,
+            1279929,
+            1404673
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            62812,
+            436594,
+            813481,
+            1188189
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            24112,
+            900193,
+            1025862,
+            1150281,
+            1275989,
+            1400971
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            29218,
+            905526,
+            1031363,
+            1155545,
+            1281561,
+            1406655
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "cache",
+          "scheduled",
+          "direct"
+        ],
+        "phase_ms": 61,
+        "run": 0,
+        "windows": [
+          "no-status",
+          "empty",
+          "empty",
+          "empty",
+          "empty",
+          "empty",
+          "empty",
+          "no-status",
+          "status",
+          "no-status",
+          "status",
+          "status"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            327525,
+            702360,
+            1077132,
+            1452798
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            29981,
+            530398,
+            655673,
+            780011,
+            904525,
+            1154196
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            326950,
+            701735,
+            1076573,
+            1452269
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25496,
+            525281,
+            901072
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            31258,
+            531223,
+            656366,
+            781229,
+            906728,
+            1156528
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            26049,
+            525581,
+            650004,
+            775325,
+            900304,
+            1150161
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            31895,
+            531366,
+            655858,
+            780806,
+            905833,
+            1155527
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "scheduled",
+          "cache",
+          "direct"
+        ],
+        "phase_ms": 325,
+        "run": 1,
+        "windows": [
+          "status",
+          "empty",
+          "empty",
+          "empty",
+          "status",
+          "status",
+          "no-status",
+          "no-status",
+          "empty",
+          "no-status",
+          "empty",
+          "empty"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25652,
+            275159,
+            400261,
+            525039,
+            900787,
+            1400116
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            31317,
+            281029,
+            406092,
+            531079,
+            906314,
+            1405385
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            235679,
+            611359,
+            986565,
+            1361813
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            30035,
+            281740,
+            405415,
+            531089,
+            906911,
+            1406740
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            235093,
+            610775,
+            985981,
+            1360975
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            27676,
+            526749,
+            1401092
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            38489,
+            280907,
+            405758,
+            532729,
+            906865,
+            1406885
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "direct",
+          "scheduled",
+          "cache"
+        ],
+        "phase_ms": 233,
+        "run": 2,
+        "windows": [
+          "no-status",
+          "empty",
+          "status",
+          "no-status",
+          "status",
+          "empty",
+          "empty",
+          "status",
+          "empty",
+          "empty",
+          "empty",
+          "no-status"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            138001,
+            513218,
+            887932,
+            1262781
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            30325,
+            155404,
+            280749,
+            406579,
+            781271,
+            1405982
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            137423,
+            512648,
+            887337,
+            1262223
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25092,
+            775522,
+            1400467
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            30574,
+            154462,
+            279580,
+            405571,
+            781524,
+            1406279
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25185,
+            150318,
+            275603,
+            401059,
+            775951,
+            1400961
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            30664,
+            155969,
+            281205,
+            406949,
+            782014,
+            1407058
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "scheduled",
+          "cache",
+          "direct"
+        ],
+        "phase_ms": 135,
+        "run": 3,
+        "windows": [
+          "no-status",
+          "no-status",
+          "no-status",
+          "status",
+          "empty",
+          "empty",
+          "status",
+          "empty",
+          "empty",
+          "empty",
+          "empty",
+          "status"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25952,
+            775857
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            31892,
+            405444,
+            781421,
+            905410,
+            1030762,
+            1154722
+          ],
+          "proof_path_fetches": 2,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            47032,
+            421704,
+            797205,
+            1172071
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            30482,
+            406059,
+            780583,
+            906416,
+            1031036,
+            1154505
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            46517,
+            421131,
+            796640,
+            1171531
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            33351,
+            401470,
+            775928,
+            900957,
+            1026130,
+            1150175
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            46455,
+            407274,
+            781479,
+            906429,
+            1031870,
+            1155717
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "cache",
+          "scheduled",
+          "direct"
+        ],
+        "phase_ms": 44,
+        "run": 4,
+        "windows": [
+          "status",
+          "empty",
+          "empty",
+          "status",
+          "empty",
+          "empty",
+          "no-status",
+          "no-status",
+          "status",
+          "no-status",
+          "empty",
+          "empty"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            150052,
+            650764
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            155611,
+            405862,
+            656469,
+            780790,
+            905442,
+            1029653
+          ],
+          "proof_path_fetches": 2,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            299292,
+            674889,
+            1049865,
+            1424720
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            155626,
+            405170,
+            655228,
+            781140,
+            906427,
+            1031208
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            298690,
+            674272,
+            1049268,
+            1424141
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            151036,
+            401585,
+            650543,
+            774998,
+            900387,
+            1024889
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            156990,
+            407752,
+            655891,
+            780728,
+            906138,
+            1030282
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "cache",
+          "scheduled",
+          "direct"
+        ],
+        "phase_ms": 297,
+        "run": 5,
+        "windows": [
+          "empty",
+          "no-status",
+          "empty",
+          "status",
+          "empty",
+          "no-status",
+          "status",
+          "status",
+          "no-status",
+          "empty",
+          "empty",
+          "empty"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25916,
+            524691,
+            1025386
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            31825,
+            280100,
+            530048,
+            1030848,
+            1155635,
+            1404521
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25857,
+            275266,
+            524799,
+            1024529,
+            1150252,
+            1399927
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            31753,
+            280910,
+            530253,
+            1029959,
+            1155928,
+            1405159
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            318739,
+            692367,
+            1068345,
+            1443410
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            30102,
+            280456,
+            529759,
+            1029782,
+            1155106,
+            1404762
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            318216,
+            691806,
+            1067824,
+            1442818
+          ]
+        }
+      ],
+      "plan": {
+        "order": [
+          "cache",
+          "direct",
+          "scheduled"
+        ],
+        "phase_ms": 316,
+        "run": 6,
+        "windows": [
+          "status",
+          "empty",
+          "status",
+          "empty",
+          "no-status",
+          "empty",
+          "empty",
+          "empty",
+          "no-status",
+          "status",
+          "empty",
+          "no-status"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25308,
+            150341,
+            524915,
+            900111,
+            1149752,
+            1400363
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            30782,
+            155924,
+            530092,
+            905307,
+            1155144,
+            1405806
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25059,
+            524931,
+            1148912
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            30479,
+            154906,
+            530127,
+            903600,
+            1154161,
+            1404270
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            166091,
+            541286,
+            915856,
+            1291292
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            30221,
+            154520,
+            529850,
+            905325,
+            1154782,
+            1405500
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            165543,
+            540708,
+            915370,
+            1290833
+          ]
+        }
+      ],
+      "plan": {
+        "order": [
+          "direct",
+          "cache",
+          "scheduled"
+        ],
+        "phase_ms": 163,
+        "run": 7,
+        "windows": [
+          "status",
+          "status",
+          "empty",
+          "empty",
+          "no-status",
+          "empty",
+          "empty",
+          "no-status",
+          "empty",
+          "no-status",
+          "empty",
+          "status"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            352796,
+            727682,
+            1103284,
+            1477731
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            280159,
+            529624,
+            655066,
+            780415,
+            905589,
+            1280081
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            352227,
+            727113,
+            1102679,
+            1477142
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            275338,
+            775187,
+            1275899
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            280925,
+            529514,
+            655107,
+            780492,
+            905544,
+            1281376
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            275297,
+            525695,
+            648906,
+            775035,
+            900331,
+            1274932
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            280729,
+            530815,
+            654058,
+            780198,
+            905781,
+            1280271
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "scheduled",
+          "cache",
+          "direct"
+        ],
+        "phase_ms": 350,
+        "run": 8,
+        "windows": [
+          "empty",
+          "empty",
+          "status",
+          "empty",
+          "no-status",
+          "no-status",
+          "no-status",
+          "status",
+          "empty",
+          "empty",
+          "status",
+          "empty"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25190,
+            150336,
+            275758,
+            524351,
+            650900,
+            775809
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            30388,
+            155503,
+            281186,
+            529516,
+            656363,
+            781471
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25101,
+            525346
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            30538,
+            154959,
+            280273,
+            530588,
+            656211,
+            781065
+          ],
+          "proof_path_fetches": 2,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            244332,
+            619924,
+            994595,
+            1369387
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            29600,
+            154579,
+            279929,
+            529741,
+            654755,
+            780933
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            243761,
+            619397,
+            994007,
+            1368881
+          ]
+        }
+      ],
+      "plan": {
+        "order": [
+          "direct",
+          "cache",
+          "scheduled"
+        ],
+        "phase_ms": 242,
+        "run": 9,
+        "windows": [
+          "no-status",
+          "no-status",
+          "status",
+          "empty",
+          "no-status",
+          "status",
+          "status",
+          "empty",
+          "empty",
+          "empty",
+          "empty",
+          "empty"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            334614,
+            710025,
+            1085014,
+            1459830
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            405028,
+            529536,
+            655666,
+            780472,
+            1155135,
+            1405210
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            334065,
+            709476,
+            1084550,
+            1459286
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            399237,
+            775388,
+            1400246
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            404631,
+            530604,
+            655676,
+            780886,
+            1154506,
+            1405792
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            400372,
+            525060,
+            650474,
+            775023,
+            1150554,
+            1399641
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            405790,
+            530572,
+            656188,
+            780868,
+            1156276,
+            1405190
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "scheduled",
+          "cache",
+          "direct"
+        ],
+        "phase_ms": 332,
+        "run": 10,
+        "windows": [
+          "empty",
+          "empty",
+          "empty",
+          "no-status",
+          "no-status",
+          "status",
+          "status",
+          "empty",
+          "empty",
+          "status",
+          "empty",
+          "no-status"
+        ]
+      }
+    },
+    {
+      "arms": [
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            24783,
+            150593,
+            650369,
+            775166,
+            901023,
+            1275658
+          ],
+          "policy": "direct",
+          "proof_completed_us": [
+            30704,
+            156497,
+            656560,
+            781014,
+            906703,
+            1281645
+          ],
+          "proof_path_fetches": 6,
+          "refresh_start_us": []
+        },
+        {
+          "bootstrap_gets": 1,
+          "origin_arrival_us": [
+            55637,
+            430816,
+            805899,
+            1180513
+          ],
+          "policy": "scheduled",
+          "proof_completed_us": [
+            31011,
+            157206,
+            655213,
+            779289,
+            904899,
+            1280625
+          ],
+          "proof_path_fetches": 0,
+          "refresh_start_us": [
+            55041,
+            430276,
+            805317,
+            1179958
+          ]
+        },
+        {
+          "bootstrap_gets": 0,
+          "origin_arrival_us": [
+            25487,
+            650907,
+            1274897
+          ],
+          "policy": "cache",
+          "proof_completed_us": [
+            31016,
+            154765,
+            657195,
+            779757,
+            905323,
+            1280691
+          ],
+          "proof_path_fetches": 3,
+          "refresh_start_us": []
+        }
+      ],
+      "plan": {
+        "order": [
+          "direct",
+          "scheduled",
+          "cache"
+        ],
+        "phase_ms": 53,
+        "run": 11,
+        "windows": [
+          "status",
+          "status",
+          "empty",
+          "empty",
+          "empty",
+          "status",
+          "no-status",
+          "no-status",
+          "empty",
+          "empty",
+          "no-status",
+          "empty"
+        ]
+      }
+    }
+  ],
+  "rust_version": "1.89.0",
+  "transport": "loopback HTTP",
+  "upstream_revision": "89630368438c81b55335362b21621d3aadd48d93"
+}

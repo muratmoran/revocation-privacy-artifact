@@ -1,0 +1,59 @@
+{
+  "by_policy": {
+    "cache": {
+      "bootstrap_gets": 0,
+      "max_proof_finish_from_target_us": 39247,
+      "observed_gets": 20,
+      "outside_observation_interval": 0,
+      "proof_path_fetches": 20,
+      "proofs_completed": 36,
+      "timer_gets": 0,
+      "windows_with_get_empty": 0,
+      "windows_with_get_no-status": 10,
+      "windows_with_get_status": 10
+    },
+    "direct": {
+      "bootstrap_gets": 0,
+      "max_proof_finish_from_target_us": 35705,
+      "observed_gets": 36,
+      "outside_observation_interval": 0,
+      "proof_path_fetches": 36,
+      "proofs_completed": 36,
+      "timer_gets": 0,
+      "windows_with_get_empty": 0,
+      "windows_with_get_no-status": 18,
+      "windows_with_get_status": 18
+    },
+    "scheduled": {
+      "bootstrap_gets": 3,
+      "max_proof_finish_from_target_us": 34872,
+      "max_timer_lateness_us": 2786,
+      "observed_gets": 36,
+      "outside_observation_interval": 1,
+      "proof_path_fetches": 0,
+      "proofs_completed": 36,
+      "timer_gets": 36,
+      "windows_with_get_empty": 18,
+      "windows_with_get_no-status": 9,
+      "windows_with_get_status": 8
+    }
+  },
+  "plan_sha256": "e85575cb67dd61f8ee3fe63d57ee9e46de85ae2857104050bd66ddccefc4cea4",
+  "runs": 3,
+  "scheduled_hit_counts_by_run": [
+    [
+      7,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "study": "dry-run",
+  "trace_sha256": "9e7a103414e624492a488ab898e19a60bb289d24589b13c4d479865d25d3d779"
+}
